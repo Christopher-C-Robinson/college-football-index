@@ -15206,27 +15206,13 @@
         "401866475"
       ],
       "lastReadinessAttemptAt": "2026-11-29T07:55:46.861Z",
-      "lastPublishedAt": "2026-11-29T08:02:19.492Z",
-      "snapshotGeneratedAt": "2026-11-29T07:55:46.861Z",
-      "inputFingerprint": "af4f02cb20a3eaeca47ad13f451ff47c149ac16dcccdc4170d6c105dd8c936f6",
-      "lastStatsAttemptAt": "2026-11-29T08:40:36.018Z",
-      "stagedMissingRequiredBoxIds": [
-        "401866475"
-      ]
+      "lastPublishedAt": "2026-11-29T08:41:56.333Z",
+      "snapshotGeneratedAt": "2026-11-29T08:40:36.018Z",
+      "inputFingerprint": "b341472591c9ea081f05fb230a77f63585fde36a2e5124a8d813932ed9c363cf",
+      "lastStatsAttemptAt": "2026-11-29T08:40:36.018Z"
     }
   },
-  "pendingPublication": {
-    "snapshotGeneratedAt": "2026-11-29T08:40:36.018Z",
-    "inputFingerprint": "b341472591c9ea081f05fb230a77f63585fde36a2e5124a8d813932ed9c363cf",
-    "dayKeys": [
-      "2026:2026-11-28"
-    ],
-    "dayKinds": {
-      "2026:2026-11-28": "stats-retry"
-    },
-    "kind": "stats-retry",
-    "stagedAt": "2026-11-29T08:40:36.018Z"
-  },
+  "pendingPublication": null,
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
