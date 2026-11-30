@@ -3,9 +3,9 @@
     "season": 2026,
     "schemaVersion": 2,
     "modelVersion": "2.0.0",
-    "generatedAt": "2026-11-29T08:40:36.018Z",
-    "asOf": "2026-11-29",
-    "gitCommit": "f4b983912c72ed667662bc15834779bc57f764fb",
+    "generatedAt": "2026-11-30T02:21:54.992Z",
+    "asOf": "2026-11-30",
+    "gitCommit": "a5ce71eaa7395bfacc53722ab8915c9b417f592f",
     "resultsThrough": "2026-11-29",
     "provider": "CollegeFootballData.com API",
     "seasonTypes": [
@@ -18,7 +18,7 @@
     "starter": false,
     "completeD1": true,
     "includesStats": true,
-    "apiCalls": 3,
+    "apiCalls": 5,
     "statsBatchFetchedAt": {
       "regular:1": "2026-10-08T21:54:45.848Z",
       "regular:2": "2026-10-08T21:54:45.848Z",
@@ -30,11 +30,12 @@
       "regular:8": "2026-11-02T01:15:57.744Z",
       "regular:9": "2026-11-23T02:21:52.897Z",
       "regular:10": "2026-11-09T02:20:03.190Z",
-      "regular:11": "2026-11-23T02:21:52.897Z",
+      "regular:11": "2026-11-30T02:21:54.992Z",
       "regular:12": "2026-11-22T08:18:02.049Z",
-      "regular:13": "2026-11-29T08:40:36.018Z"
+      "regular:13": "2026-11-30T02:21:54.992Z"
     },
     "statsBatchKeysFetched": [
+      "regular:11",
       "regular:13"
     ],
     "schedulesPrefetched": true,
@@ -43,8 +44,8 @@
       "scheduledGames": 1627,
       "completedGames": 1619,
       "ratedGames": 1550,
-      "boxScoreGames": 1549,
-      "boxScoreCoverage": 0.9993548387096775,
+      "boxScoreGames": 1550,
+      "boxScoreCoverage": 1,
       "teams": 266
     },
     "gameStatusOverrides": {
@@ -74,9 +75,10 @@
     "refreshTrigger": {
       "kind": "delayed-statistics",
       "gameDays": [
+        "2026:2026-11-14",
         "2026:2026-11-28"
       ],
-      "confirmedAt": "2026-11-29T08:40:36.018Z"
+      "confirmedAt": "2026-11-30T02:21:54.992Z"
     }
   },
   "games": [
@@ -115165,46 +115167,6 @@
           "points": 16,
           "stats": [
             {
-              "category": "yardsPerRushAttempt",
-              "stat": "2.9"
-            },
-            {
-              "category": "rushingAttempts",
-              "stat": "34"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "99"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "4.2"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "18-34"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "143"
-            },
-            {
-              "category": "totalYards",
-              "stat": "242"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "1-2"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "6-17"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "18"
-            },
-            {
               "category": "rushingTDs",
               "stat": "0"
             },
@@ -115291,6 +115253,46 @@
             {
               "category": "totalPenaltiesYards",
               "stat": "8-75"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "2.9"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "34"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "99"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "4.2"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "18-34"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "143"
+            },
+            {
+              "category": "totalYards",
+              "stat": "242"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-2"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "6-17"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "18"
             }
           ]
         },
@@ -115658,7 +115660,7 @@
             },
             {
               "category": "tackles",
-              "stat": "40"
+              "stat": "41"
             },
             {
               "category": "sacks",
@@ -116240,7 +116242,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "4"
+              "stat": "3"
             },
             {
               "category": "possessionTime",
@@ -116370,7 +116372,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "20:55"
+              "stat": "20:41"
             },
             {
               "category": "interceptions",
@@ -116876,7 +116878,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "4"
+              "stat": "3"
             },
             {
               "category": "possessionTime",
@@ -117300,7 +117302,7 @@
             },
             {
               "category": "totalPenaltiesYards",
-              "stat": "5-35"
+              "stat": "4-35"
             },
             {
               "category": "yardsPerRushAttempt",
@@ -117356,42 +117358,6 @@
           "homeAway": "home",
           "points": 21,
           "stats": [
-            {
-              "category": "rushingAttempts",
-              "stat": "41"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "187"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "7.3"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "17-27"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "197"
-            },
-            {
-              "category": "totalYards",
-              "stat": "384"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "0-0"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "6-13"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "22"
-            },
             {
               "category": "rushingTDs",
               "stat": "1"
@@ -117483,6 +117449,42 @@
             {
               "category": "yardsPerRushAttempt",
               "stat": "4.6"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "41"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "187"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "7.3"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "17-27"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "197"
+            },
+            {
+              "category": "totalYards",
+              "stat": "384"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-0"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "6-13"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "22"
             }
           ]
         },
@@ -117749,6 +117751,38 @@
           "points": 12,
           "stats": [
             {
+              "category": "rushingYards",
+              "stat": "30"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "4.8"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "17-36"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "171"
+            },
+            {
+              "category": "totalYards",
+              "stat": "201"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-3"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "3-14"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "10"
+            },
+            {
               "category": "rushingTDs",
               "stat": "0"
             },
@@ -117790,7 +117824,7 @@
             },
             {
               "category": "tackles",
-              "stat": "34"
+              "stat": "35"
             },
             {
               "category": "sacks",
@@ -117831,38 +117865,6 @@
             {
               "category": "rushingAttempts",
               "stat": "16"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "30"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "4.8"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "17-36"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "171"
-            },
-            {
-              "category": "totalYards",
-              "stat": "201"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "0-3"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "3-14"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "10"
             }
           ]
         }
@@ -146910,7 +146912,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "11"
+              "stat": "10"
             },
             {
               "category": "possessionTime",
@@ -147557,7 +147559,7 @@
             },
             {
               "category": "puntReturnYards",
-              "stat": "41"
+              "stat": "42"
             },
             {
               "category": "puntReturnTDs",
@@ -147565,7 +147567,7 @@
             },
             {
               "category": "puntReturns",
-              "stat": "4"
+              "stat": "5"
             },
             {
               "category": "passingTDs",
@@ -147637,7 +147639,7 @@
             },
             {
               "category": "totalPenaltiesYards",
-              "stat": "11-98"
+              "stat": "11-99"
             },
             {
               "category": "yardsPerRushAttempt",
@@ -180925,7 +180927,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "7"
+              "stat": "6"
             },
             {
               "category": "possessionTime",
@@ -181192,7 +181194,7 @@
             },
             {
               "category": "tackles",
-              "stat": "27"
+              "stat": "28"
             },
             {
               "category": "sacks",
@@ -181208,7 +181210,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "27:22"
+              "stat": "32:50"
             },
             {
               "category": "interceptions",
@@ -181394,6 +181396,42 @@
           "points": 17,
           "stats": [
             {
+              "category": "rushingAttempts",
+              "stat": "46"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "146"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "9.2"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "12-23"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "211"
+            },
+            {
+              "category": "totalYards",
+              "stat": "357"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "3-4"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "8-15"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "19"
+            },
+            {
               "category": "rushingTDs",
               "stat": "2"
             },
@@ -181484,42 +181522,6 @@
             {
               "category": "yardsPerRushAttempt",
               "stat": "3.2"
-            },
-            {
-              "category": "rushingAttempts",
-              "stat": "46"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "146"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "9.2"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "12-23"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "211"
-            },
-            {
-              "category": "totalYards",
-              "stat": "357"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "3-4"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "8-15"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "19"
             }
           ]
         },
@@ -181750,7 +181752,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "5"
+              "stat": "4"
             },
             {
               "category": "possessionTime",
@@ -182005,7 +182007,7 @@
             },
             {
               "category": "tackles",
-              "stat": "45"
+              "stat": "46"
             },
             {
               "category": "sacks",
@@ -182089,6 +182091,54 @@
           "points": 35,
           "stats": [
             {
+              "category": "rushingTDs",
+              "stat": "2"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "3"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "1"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "6"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tackles",
+              "stat": "47"
+            },
+            {
+              "category": "sacks",
+              "stat": "1"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "2"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "3"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "32:07"
+            },
+            {
               "category": "interceptions",
               "stat": "2"
             },
@@ -182143,54 +182193,6 @@
             {
               "category": "firstDowns",
               "stat": "29"
-            },
-            {
-              "category": "rushingTDs",
-              "stat": "2"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "3"
-            },
-            {
-              "category": "kickingPoints",
-              "stat": "3"
-            },
-            {
-              "category": "fumblesRecovered",
-              "stat": "0"
-            },
-            {
-              "category": "totalFumbles",
-              "stat": "1"
-            },
-            {
-              "category": "tacklesForLoss",
-              "stat": "6"
-            },
-            {
-              "category": "defensiveTDs",
-              "stat": "0"
-            },
-            {
-              "category": "tackles",
-              "stat": "47"
-            },
-            {
-              "category": "sacks",
-              "stat": "1"
-            },
-            {
-              "category": "qbHurries",
-              "stat": "2"
-            },
-            {
-              "category": "passesDeflected",
-              "stat": "3"
-            },
-            {
-              "category": "possessionTime",
-              "stat": "32:07"
             }
           ]
         }
@@ -213412,42 +213414,6 @@
           "points": 31,
           "stats": [
             {
-              "category": "rushingTDs",
-              "stat": "3"
-            },
-            {
-              "category": "puntReturnYards",
-              "stat": "21"
-            },
-            {
-              "category": "puntReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturns",
-              "stat": "3"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "1"
-            },
-            {
-              "category": "kickReturnYards",
-              "stat": "45"
-            },
-            {
-              "category": "kickReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "kickReturns",
-              "stat": "2"
-            },
-            {
-              "category": "kickingPoints",
-              "stat": "7"
-            },
-            {
               "category": "interceptionYards",
               "stat": "0"
             },
@@ -213550,6 +213516,42 @@
             {
               "category": "firstDowns",
               "stat": "17"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "21"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "3"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "45"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "2"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "7"
             }
           ]
         },
@@ -214394,6 +214396,10 @@
           "points": 26,
           "stats": [
             {
+              "category": "firstDowns",
+              "stat": "18"
+            },
+            {
               "category": "rushingTDs",
               "stat": "0"
             },
@@ -214528,10 +214534,6 @@
             {
               "category": "thirdDownEff",
               "stat": "5-13"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "18"
             }
           ]
         }
@@ -214593,7 +214595,7 @@
             },
             {
               "category": "tackles",
-              "stat": "26"
+              "stat": "25"
             },
             {
               "category": "sacks",
@@ -214714,7 +214716,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "22:54"
+              "stat": "24:39"
             },
             {
               "category": "interceptions",
@@ -214786,6 +214788,26 @@
           "homeAway": "home",
           "points": 27,
           "stats": [
+            {
+              "category": "rushingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "36"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "2"
+            },
             {
               "category": "kickReturnYards",
               "stat": "81"
@@ -214893,26 +214915,6 @@
             {
               "category": "firstDowns",
               "stat": "19"
-            },
-            {
-              "category": "rushingTDs",
-              "stat": "1"
-            },
-            {
-              "category": "puntReturnYards",
-              "stat": "36"
-            },
-            {
-              "category": "puntReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturns",
-              "stat": "1"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "2"
             }
           ]
         },
@@ -215268,7 +215270,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "37:12"
+              "stat": "37:08"
             },
             {
               "category": "interceptions",
@@ -215543,7 +215545,7 @@
             },
             {
               "category": "tackles",
-              "stat": "36"
+              "stat": "37"
             },
             {
               "category": "sacks",
@@ -229771,7 +229773,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "5"
+              "stat": "4"
             },
             {
               "category": "possessionTime",
@@ -230511,7 +230513,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "41:36"
+              "stat": "42:08"
             },
             {
               "category": "interceptions",
@@ -255166,7 +255168,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "30:19"
+              "stat": "30:49"
             },
             {
               "category": "interceptions",
@@ -255376,66 +255378,6 @@
           "points": 35,
           "stats": [
             {
-              "category": "rushingTDs",
-              "stat": "3"
-            },
-            {
-              "category": "puntReturnYards",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturns",
-              "stat": "1"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "1"
-            },
-            {
-              "category": "kickingPoints",
-              "stat": "5"
-            },
-            {
-              "category": "interceptionYards",
-              "stat": "36"
-            },
-            {
-              "category": "interceptionTDs",
-              "stat": "1"
-            },
-            {
-              "category": "passesIntercepted",
-              "stat": "2"
-            },
-            {
-              "category": "fumblesRecovered",
-              "stat": "1"
-            },
-            {
-              "category": "totalFumbles",
-              "stat": "0"
-            },
-            {
-              "category": "tacklesForLoss",
-              "stat": "3"
-            },
-            {
-              "category": "defensiveTDs",
-              "stat": "1"
-            },
-            {
-              "category": "tackles",
-              "stat": "41"
-            },
-            {
-              "category": "sacks",
-              "stat": "2"
-            },
-            {
               "category": "qbHurries",
               "stat": "1"
             },
@@ -255502,6 +255444,66 @@
             {
               "category": "firstDowns",
               "stat": "26"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "5"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "36"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "1"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "1"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "3"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "1"
+            },
+            {
+              "category": "tackles",
+              "stat": "41"
+            },
+            {
+              "category": "sacks",
+              "stat": "2"
             }
           ]
         }
@@ -256092,6 +256094,42 @@
           "points": 35,
           "stats": [
             {
+              "category": "rushingAttempts",
+              "stat": "54"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "324"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "1.8"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "1-5"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "9"
+            },
+            {
+              "category": "totalYards",
+              "stat": "333"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "2-2"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "7-14"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "17"
+            },
+            {
               "category": "rushingTDs",
               "stat": "4"
             },
@@ -256174,42 +256212,6 @@
             {
               "category": "yardsPerRushAttempt",
               "stat": "6.0"
-            },
-            {
-              "category": "rushingAttempts",
-              "stat": "54"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "324"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "1.8"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "1-5"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "9"
-            },
-            {
-              "category": "totalYards",
-              "stat": "333"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "2-2"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "7-14"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "17"
             }
           ]
         },
@@ -256351,6 +256353,34 @@
           "points": 28,
           "stats": [
             {
+              "category": "rushingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "23"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "1"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "4"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
               "category": "totalFumbles",
               "stat": "1"
             },
@@ -256437,34 +256467,6 @@
             {
               "category": "firstDowns",
               "stat": "23"
-            },
-            {
-              "category": "rushingTDs",
-              "stat": "3"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "1"
-            },
-            {
-              "category": "kickReturnYards",
-              "stat": "23"
-            },
-            {
-              "category": "kickReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "kickReturns",
-              "stat": "1"
-            },
-            {
-              "category": "kickingPoints",
-              "stat": "4"
-            },
-            {
-              "category": "fumblesRecovered",
-              "stat": "0"
             }
           ]
         },
@@ -256731,6 +256733,10 @@
           "points": 8,
           "stats": [
             {
+              "category": "rushingTDs",
+              "stat": "0"
+            },
+            {
               "category": "passingTDs",
               "stat": "1"
             },
@@ -256837,10 +256843,6 @@
             {
               "category": "firstDowns",
               "stat": "11"
-            },
-            {
-              "category": "rushingTDs",
-              "stat": "0"
             }
           ]
         }
@@ -272146,7 +272148,7 @@
             },
             {
               "category": "tackles",
-              "stat": "25"
+              "stat": "26"
             },
             {
               "category": "sacks",
@@ -272319,7 +272321,7 @@
             },
             {
               "category": "yardsPerPass",
-              "stat": "7.2"
+              "stat": "6.4"
             },
             {
               "category": "completionAttempts",
@@ -272327,11 +272329,11 @@
             },
             {
               "category": "netPassingYards",
-              "stat": "151"
+              "stat": "135"
             },
             {
               "category": "totalYards",
-              "stat": "273"
+              "stat": "257"
             },
             {
               "category": "fourthDownEff",
@@ -272359,38 +272361,6 @@
           "homeAway": "away",
           "points": 14,
           "stats": [
-            {
-              "category": "rushingTDs",
-              "stat": "1"
-            },
-            {
-              "category": "puntReturnYards",
-              "stat": "20"
-            },
-            {
-              "category": "puntReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturns",
-              "stat": "2"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "1"
-            },
-            {
-              "category": "kickReturnYards",
-              "stat": "27"
-            },
-            {
-              "category": "kickReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "kickReturns",
-              "stat": "1"
-            },
             {
               "category": "kickingPoints",
               "stat": "2"
@@ -272437,7 +272407,7 @@
             },
             {
               "category": "totalPenaltiesYards",
-              "stat": "10-94"
+              "stat": "10-99"
             },
             {
               "category": "yardsPerRushAttempt",
@@ -272478,6 +272448,38 @@
             {
               "category": "firstDowns",
               "stat": "12"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "20"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "2"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "27"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "1"
             }
           ]
         },
@@ -272983,7 +272985,7 @@
             },
             {
               "category": "tackles",
-              "stat": "38"
+              "stat": "37"
             },
             {
               "category": "sacks",
@@ -273128,7 +273130,7 @@
             },
             {
               "category": "defensiveTDs",
-              "stat": "1"
+              "stat": "0"
             },
             {
               "category": "tackles",
@@ -273148,7 +273150,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "0:15"
+              "stat": "26:21"
             },
             {
               "category": "interceptions",
@@ -273156,11 +273158,11 @@
             },
             {
               "category": "fumblesLost",
-              "stat": "1"
+              "stat": "0"
             },
             {
               "category": "turnovers",
-              "stat": "3"
+              "stat": "2"
             },
             {
               "category": "totalPenaltiesYards",
@@ -292941,6 +292943,62 @@
           "points": 12,
           "stats": [
             {
+              "category": "interceptions",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "1"
+            },
+            {
+              "category": "turnovers",
+              "stat": "3"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "4-32"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "2.4"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "30"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "71"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "8.7"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "16-27"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "234"
+            },
+            {
+              "category": "totalYards",
+              "stat": "305"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-2"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "3-12"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "15"
+            },
+            {
               "category": "rushingTDs",
               "stat": "0"
             },
@@ -293007,62 +293065,6 @@
             {
               "category": "possessionTime",
               "stat": "29:50"
-            },
-            {
-              "category": "interceptions",
-              "stat": "2"
-            },
-            {
-              "category": "fumblesLost",
-              "stat": "1"
-            },
-            {
-              "category": "turnovers",
-              "stat": "3"
-            },
-            {
-              "category": "totalPenaltiesYards",
-              "stat": "4-32"
-            },
-            {
-              "category": "yardsPerRushAttempt",
-              "stat": "2.4"
-            },
-            {
-              "category": "rushingAttempts",
-              "stat": "30"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "71"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "8.7"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "16-27"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "234"
-            },
-            {
-              "category": "totalYards",
-              "stat": "305"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "0-2"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "3-12"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "15"
             }
           ]
         },
@@ -293123,7 +293125,7 @@
             },
             {
               "category": "fumblesRecovered",
-              "stat": "1"
+              "stat": "2"
             },
             {
               "category": "totalFumbles",
@@ -293151,7 +293153,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "4"
+              "stat": "3"
             },
             {
               "category": "possessionTime",
@@ -293228,62 +293230,6 @@
           "points": 24,
           "stats": [
             {
-              "category": "interceptions",
-              "stat": "2"
-            },
-            {
-              "category": "fumblesLost",
-              "stat": "0"
-            },
-            {
-              "category": "turnovers",
-              "stat": "2"
-            },
-            {
-              "category": "totalPenaltiesYards",
-              "stat": "7-64"
-            },
-            {
-              "category": "yardsPerRushAttempt",
-              "stat": "5.9"
-            },
-            {
-              "category": "rushingAttempts",
-              "stat": "50"
-            },
-            {
-              "category": "rushingYards",
-              "stat": "297"
-            },
-            {
-              "category": "yardsPerPass",
-              "stat": "5.0"
-            },
-            {
-              "category": "completionAttempts",
-              "stat": "9-23"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "114"
-            },
-            {
-              "category": "totalYards",
-              "stat": "411"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "0-1"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "10-17"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "21"
-            },
-            {
               "category": "rushingTDs",
               "stat": "2"
             },
@@ -293345,7 +293291,63 @@
             },
             {
               "category": "possessionTime",
-              "stat": "32:31"
+              "stat": "32:33"
+            },
+            {
+              "category": "interceptions",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "turnovers",
+              "stat": "2"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "7-64"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "5.9"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "50"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "297"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "5.0"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "9-23"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "114"
+            },
+            {
+              "category": "totalYards",
+              "stat": "411"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-1"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "10-17"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "21"
             }
           ]
         },
@@ -293418,7 +293420,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "27:14"
+              "stat": "27:27"
             },
             {
               "category": "interceptions",
@@ -293438,15 +293440,15 @@
             },
             {
               "category": "yardsPerRushAttempt",
-              "stat": "6.2"
+              "stat": "5.9"
             },
             {
               "category": "rushingAttempts",
-              "stat": "31"
+              "stat": "32"
             },
             {
               "category": "rushingYards",
-              "stat": "191"
+              "stat": "190"
             },
             {
               "category": "yardsPerPass",
@@ -293462,7 +293464,7 @@
             },
             {
               "category": "totalYards",
-              "stat": "405"
+              "stat": "404"
             },
             {
               "category": "fourthDownEff",
@@ -294292,6 +294294,277 @@
             {
               "category": "firstDowns",
               "stat": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 401866475,
+      "teams": [
+        {
+          "teamId": 189,
+          "team": "Bowling Green",
+          "conference": "Mid-American",
+          "homeAway": "home",
+          "points": 13,
+          "stats": [
+            {
+              "category": "rushingTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "75"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "3"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "-1"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "1"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "7"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "10"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "1"
+            },
+            {
+              "category": "tackles",
+              "stat": "36"
+            },
+            {
+              "category": "sacks",
+              "stat": "3"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "4"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "7"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "25:08"
+            },
+            {
+              "category": "interceptions",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "turnovers",
+              "stat": "0"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "8-39"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "3.6"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "37"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "134"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "5.5"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "7-13"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "71"
+            },
+            {
+              "category": "totalYards",
+              "stat": "205"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-1"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "1-10"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "11"
+            }
+          ]
+        },
+        {
+          "teamId": 113,
+          "team": "Massachusetts",
+          "conference": "Mid-American",
+          "homeAway": "away",
+          "points": 16,
+          "stats": [
+            {
+              "category": "rushingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "31"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "2"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "36"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "2"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "10"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "1"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "7"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tackles",
+              "stat": "23"
+            },
+            {
+              "category": "sacks",
+              "stat": "1"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "0"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "3"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "34:52"
+            },
+            {
+              "category": "interceptions",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "turnovers",
+              "stat": "0"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "7-52"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "3.5"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "44"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "153"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "2.5"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "7-22"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "56"
+            },
+            {
+              "category": "totalYards",
+              "stat": "209"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-1"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "7-19"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "13"
             }
           ]
         }
@@ -463671,7 +463944,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "4"
+              "stat": "3"
             },
             {
               "category": "possessionTime",
@@ -502655,30 +502928,6 @@
           "points": 3,
           "stats": [
             {
-              "category": "completionAttempts",
-              "stat": "15-22"
-            },
-            {
-              "category": "netPassingYards",
-              "stat": "215"
-            },
-            {
-              "category": "totalYards",
-              "stat": "291"
-            },
-            {
-              "category": "fourthDownEff",
-              "stat": "0-2"
-            },
-            {
-              "category": "thirdDownEff",
-              "stat": "4-13"
-            },
-            {
-              "category": "firstDowns",
-              "stat": "17"
-            },
-            {
               "category": "rushingTDs",
               "stat": "0"
             },
@@ -502781,6 +503030,30 @@
             {
               "category": "yardsPerPass",
               "stat": "9.8"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "15-22"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "215"
+            },
+            {
+              "category": "totalYards",
+              "stat": "291"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-2"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "4-13"
+            },
+            {
+              "category": "firstDowns",
+              "stat": "17"
             }
           ]
         }
@@ -503978,7 +504251,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "28:46"
+              "stat": "28:57"
             },
             {
               "category": "interceptions",
@@ -520797,7 +521070,7 @@
             },
             {
               "category": "tackles",
-              "stat": "47"
+              "stat": "48"
             },
             {
               "category": "sacks",
@@ -525394,7 +525667,7 @@
             },
             {
               "category": "passesDeflected",
-              "stat": "5"
+              "stat": "4"
             },
             {
               "category": "possessionTime",
@@ -531136,42 +531409,6 @@
           "points": 41,
           "stats": [
             {
-              "category": "rushingTDs",
-              "stat": "3"
-            },
-            {
-              "category": "puntReturnYards",
-              "stat": "5"
-            },
-            {
-              "category": "puntReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturns",
-              "stat": "1"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "2"
-            },
-            {
-              "category": "kickReturnYards",
-              "stat": "119"
-            },
-            {
-              "category": "kickReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "kickReturns",
-              "stat": "4"
-            },
-            {
-              "category": "kickingPoints",
-              "stat": "11"
-            },
-            {
               "category": "interceptionYards",
               "stat": "0"
             },
@@ -531274,6 +531511,42 @@
             {
               "category": "firstDowns",
               "stat": "19"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "5"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "2"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "119"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "4"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "11"
             }
           ]
         }
@@ -531690,7 +531963,7 @@
             },
             {
               "category": "firstDowns",
-              "stat": "20"
+              "stat": "19"
             }
           ]
         },
@@ -531735,7 +532008,7 @@
             },
             {
               "category": "firstDowns",
-              "stat": "19"
+              "stat": "18"
             },
             {
               "category": "rushingTDs",
@@ -532070,7 +532343,7 @@
             },
             {
               "category": "rushingYards",
-              "stat": "158"
+              "stat": "157"
             },
             {
               "category": "yardsPerPass",
@@ -532086,7 +532359,7 @@
             },
             {
               "category": "totalYards",
-              "stat": "608"
+              "stat": "607"
             },
             {
               "category": "fourthDownEff",
@@ -532114,6 +532387,26 @@
           "homeAway": "away",
           "points": 13,
           "stats": [
+            {
+              "category": "rushingTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "9"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "2"
+            },
             {
               "category": "kickReturnYards",
               "stat": "17"
@@ -532164,7 +532457,7 @@
             },
             {
               "category": "possessionTime",
-              "stat": "23:12"
+              "stat": "22:12"
             },
             {
               "category": "interceptions",
@@ -532221,26 +532514,6 @@
             {
               "category": "firstDowns",
               "stat": "12"
-            },
-            {
-              "category": "rushingTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturnYards",
-              "stat": "9"
-            },
-            {
-              "category": "puntReturnTDs",
-              "stat": "0"
-            },
-            {
-              "category": "puntReturns",
-              "stat": "1"
-            },
-            {
-              "category": "passingTDs",
-              "stat": "2"
             }
           ]
         },

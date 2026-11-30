@@ -9741,9 +9741,9 @@
     },
     "2026:2026-11-14": {
       "readinessAttempts": 1,
-      "statsAttempts": 6,
+      "statsAttempts": 7,
       "nextReadinessAt": "2026-11-15T08:47:47.058Z",
-      "nextStatsAt": "2026-11-30T02:21:52.897Z",
+      "nextStatsAt": "2026-12-07T02:21:54.992Z",
       "firstAllFinalSeenAt": "2026-11-15T07:55:27.743Z",
       "publishedAt": "2026-11-15T08:19:13.701Z",
       "baseline": false,
@@ -11634,7 +11634,10 @@
       "lastPublishedAt": "2026-11-23T02:23:15.112Z",
       "snapshotGeneratedAt": "2026-11-23T02:21:52.897Z",
       "inputFingerprint": "65683abd8cdbc11785cde1bef867b94dca9825129eb4cdd90bbf4cae6197c592",
-      "lastStatsAttemptAt": "2026-11-23T02:21:52.897Z"
+      "lastStatsAttemptAt": "2026-11-30T02:21:54.992Z",
+      "stagedMissingRequiredBoxIds": [
+        "401864538"
+      ]
     },
     "2026:2026-11-15": {
       "readinessAttempts": 1,
@@ -14197,9 +14200,9 @@
     },
     "2026:2026-11-28": {
       "readinessAttempts": 1,
-      "statsAttempts": 4,
+      "statsAttempts": 5,
       "nextReadinessAt": "2026-11-29T08:25:46.861Z",
-      "nextStatsAt": "2026-11-30T02:13:38.220Z",
+      "nextStatsAt": "2026-12-07T02:21:54.992Z",
       "firstAllFinalSeenAt": "2026-11-29T07:26:10.312Z",
       "publishedAt": "2026-11-29T08:02:19.492Z",
       "baseline": false,
@@ -15202,17 +15205,29 @@
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": [
-        "401866475"
-      ],
+      "missingRequiredBoxIds": [],
       "lastReadinessAttemptAt": "2026-11-29T07:55:46.861Z",
       "lastPublishedAt": "2026-11-29T08:41:56.333Z",
       "snapshotGeneratedAt": "2026-11-29T08:40:36.018Z",
       "inputFingerprint": "b341472591c9ea081f05fb230a77f63585fde36a2e5124a8d813932ed9c363cf",
-      "lastStatsAttemptAt": "2026-11-29T14:13:38.220Z"
+      "lastStatsAttemptAt": "2026-11-30T02:21:54.992Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-11-30T02:21:54.992Z",
+    "inputFingerprint": "1f93c6d57dc2e513a14d321a4e630ef044e7892f313b411a32483f131674a10d",
+    "dayKeys": [
+      "2026:2026-11-14",
+      "2026:2026-11-28"
+    ],
+    "dayKinds": {
+      "2026:2026-11-14": "stats-retry",
+      "2026:2026-11-28": "stats-retry"
+    },
+    "kind": "stats-retry",
+    "stagedAt": "2026-11-30T02:21:54.992Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
@@ -15221,8 +15236,8 @@
   "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-11-29T07:55:46.861Z",
   "quota": {
-    "checkedAt": "2026-11-29T14:13:38.220Z",
-    "remainingCalls": 857,
+    "checkedAt": "2026-11-30T02:21:54.992Z",
+    "remainingCalls": 853,
     "reserve": 50
   }
 }
