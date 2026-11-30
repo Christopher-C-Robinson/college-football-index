@@ -11631,13 +11631,10 @@
       ],
       "lastReadinessAttemptAt": "2026-11-15T08:17:47.058Z",
       "completedWithoutGamesAt": null,
-      "lastPublishedAt": "2026-11-23T02:23:15.112Z",
-      "snapshotGeneratedAt": "2026-11-23T02:21:52.897Z",
-      "inputFingerprint": "65683abd8cdbc11785cde1bef867b94dca9825129eb4cdd90bbf4cae6197c592",
-      "lastStatsAttemptAt": "2026-11-30T02:21:54.992Z",
-      "stagedMissingRequiredBoxIds": [
-        "401864538"
-      ]
+      "lastPublishedAt": "2026-11-30T02:23:18.808Z",
+      "snapshotGeneratedAt": "2026-11-30T02:21:54.992Z",
+      "inputFingerprint": "1f93c6d57dc2e513a14d321a4e630ef044e7892f313b411a32483f131674a10d",
+      "lastStatsAttemptAt": "2026-11-30T02:21:54.992Z"
     },
     "2026:2026-11-15": {
       "readinessAttempts": 1,
@@ -14202,7 +14199,7 @@
       "readinessAttempts": 1,
       "statsAttempts": 5,
       "nextReadinessAt": "2026-11-29T08:25:46.861Z",
-      "nextStatsAt": "2026-12-07T02:21:54.992Z",
+      "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-11-29T07:26:10.312Z",
       "publishedAt": "2026-11-29T08:02:19.492Z",
       "baseline": false,
@@ -15207,27 +15204,13 @@
       "scheduleChanged": false,
       "missingRequiredBoxIds": [],
       "lastReadinessAttemptAt": "2026-11-29T07:55:46.861Z",
-      "lastPublishedAt": "2026-11-29T08:41:56.333Z",
-      "snapshotGeneratedAt": "2026-11-29T08:40:36.018Z",
-      "inputFingerprint": "b341472591c9ea081f05fb230a77f63585fde36a2e5124a8d813932ed9c363cf",
-      "lastStatsAttemptAt": "2026-11-30T02:21:54.992Z",
-      "stagedMissingRequiredBoxIds": []
+      "lastPublishedAt": "2026-11-30T02:23:18.808Z",
+      "snapshotGeneratedAt": "2026-11-30T02:21:54.992Z",
+      "inputFingerprint": "1f93c6d57dc2e513a14d321a4e630ef044e7892f313b411a32483f131674a10d",
+      "lastStatsAttemptAt": "2026-11-30T02:21:54.992Z"
     }
   },
-  "pendingPublication": {
-    "snapshotGeneratedAt": "2026-11-30T02:21:54.992Z",
-    "inputFingerprint": "1f93c6d57dc2e513a14d321a4e630ef044e7892f313b411a32483f131674a10d",
-    "dayKeys": [
-      "2026:2026-11-14",
-      "2026:2026-11-28"
-    ],
-    "dayKinds": {
-      "2026:2026-11-14": "stats-retry",
-      "2026:2026-11-28": "stats-retry"
-    },
-    "kind": "stats-retry",
-    "stagedAt": "2026-11-30T02:21:54.992Z"
-  },
+  "pendingPublication": null,
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
