@@ -1167,24 +1167,6 @@
           "awayPoints": 38
         },
         {
-          "id": 401874036,
-          "season": 2026,
-          "seasonType": "regular",
-          "week": 6,
-          "startDate": "2026-10-10T21:00:00.000Z",
-          "startTimeTBD": false,
-          "homeTeam": "West Florida",
-          "awayTeam": "Northeastern State",
-          "homeClassification": "fcs",
-          "awayClassification": "ii",
-          "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null,
-          "canceled": true,
-          "status": "canceled"
-        },
-        {
           "id": 401860902,
           "season": 2026,
           "seasonType": "regular",
@@ -1535,6 +1517,24 @@
           "completed": true,
           "homePoints": 31,
           "awayPoints": 38
+        },
+        {
+          "id": 401874036,
+          "season": 2026,
+          "seasonType": "regular",
+          "week": 6,
+          "startDate": "2026-10-10T21:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "West Florida",
+          "awayTeam": "Northeastern State",
+          "homeClassification": "fcs",
+          "awayClassification": "ii",
+          "neutralSite": false,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null,
+          "canceled": true,
+          "status": "canceled"
         }
       ],
       "movedGameIds": [],
@@ -15214,7 +15214,7 @@
       "statsAttempts": 0,
       "nextReadinessAt": null,
       "nextStatsAt": null,
-      "firstAllFinalSeenAt": "2026-12-05T05:14:32.938Z",
+      "firstAllFinalSeenAt": null,
       "publishedAt": null,
       "baseline": false,
       "season": 2026,
@@ -15225,16 +15225,32 @@
           "season": 2026,
           "seasonType": "regular",
           "week": 14,
-          "startDate": "2026-12-05T00:00:00.000Z",
+          "startDate": "2026-12-04T23:00:00.000Z",
           "startTimeTBD": false,
           "homeTeam": "Liberty",
           "awayTeam": "Jacksonville State",
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 17,
+          "awayPoints": 20
+        },
+        {
+          "id": 401869546,
+          "season": 2026,
+          "seasonType": "regular",
+          "week": 14,
+          "startDate": "2026-12-05T00:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Georgia Southern",
+          "awayTeam": "Louisiana Tech",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": false,
+          "completed": true,
+          "homePoints": 41,
+          "awayPoints": 17
         },
         {
           "id": 401869533,
@@ -15248,9 +15264,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 34,
+          "awayPoints": 33
         },
         {
           "id": 401869542,
@@ -15264,6 +15280,22 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": false,
+          "completed": true,
+          "homePoints": 28,
+          "awayPoints": 17
+        },
+        {
+          "id": 401874049,
+          "season": 2026,
+          "seasonType": "regular",
+          "week": 14,
+          "startDate": "2026-12-05T02:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "New Mexico",
+          "awayTeam": "North Dakota State",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": false,
           "completed": false,
           "homePoints": null,
           "awayPoints": null
@@ -15271,8 +15303,15 @@
       ],
       "movedGameIds": [],
       "missingGameIds": [],
-      "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "scheduleChanged": true,
+      "missingRequiredBoxIds": [
+        "401869533",
+        "401869535",
+        "401869542",
+        "401869546"
+      ],
+      "lastReadinessAttemptAt": "2026-12-05T05:40:31.924Z",
+      "completedWithoutGamesAt": null
     }
   },
   "pendingPublication": null,
@@ -15281,11 +15320,316 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-11-29T07:55:46.861Z",
+  "confirmedScheduleOverrides": {
+    "401869532": {
+      "game": {
+        "id": 401869532,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-06T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "UTSA",
+        "awayTeam": "North Texas",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401869533": {
+      "game": {
+        "id": 401869533,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Utah",
+        "awayTeam": "Texas Tech",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 34,
+        "awayPoints": 33
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401869534": {
+      "game": {
+        "id": 401869534,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-06T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Indiana",
+        "awayTeam": "UCLA",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401869535": {
+      "game": {
+        "id": 401869535,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-04T23:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Liberty",
+        "awayTeam": "Jacksonville State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 17,
+        "awayPoints": 20
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401869542": {
+      "game": {
+        "id": 401869542,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Boise State",
+        "awayTeam": "San Diego State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 28,
+        "awayPoints": 17
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401869545": {
+      "game": {
+        "id": 401869545,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Georgia",
+        "awayTeam": "Texas",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401869546": {
+      "game": {
+        "id": 401869546,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T00:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Georgia Southern",
+        "awayTeam": "Louisiana Tech",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 41,
+        "awayPoints": 17
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401874049": {
+      "game": {
+        "id": 401874049,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T02:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "New Mexico",
+        "awayTeam": "North Dakota State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934103": {
+      "game": {
+        "id": 401934103,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-06T03:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "South Dakota",
+        "awayTeam": "Northern Arizona",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934104": {
+      "game": {
+        "id": 401934104,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Mercer",
+        "awayTeam": "North Dakota",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934105": {
+      "game": {
+        "id": 401934105,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T20:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Montana State",
+        "awayTeam": "Harvard",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934106": {
+      "game": {
+        "id": 401934106,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Tarleton State",
+        "awayTeam": "Montana",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934107": {
+      "game": {
+        "id": 401934107,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T20:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "South Dakota State",
+        "awayTeam": "Weber State",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934108": {
+      "game": {
+        "id": 401934108,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Lamar",
+        "awayTeam": "Austin Peay",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934109": {
+      "game": {
+        "id": 401934109,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Stephen F. Austin",
+        "awayTeam": "Lehigh",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    },
+    "401934110": {
+      "game": {
+        "id": 401934110,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Youngstown State",
+        "awayTeam": "Tennessee Tech",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-05T05:40:31.924Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-05T05:40:31.924Z",
   "quota": {
-    "checkedAt": "2026-11-30T02:21:54.992Z",
-    "remainingCalls": 853,
+    "checkedAt": "2026-12-05T05:40:31.924Z",
+    "remainingCalls": 998,
     "reserve": 50
   }
 }
