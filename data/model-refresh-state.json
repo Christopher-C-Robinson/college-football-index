@@ -1167,6 +1167,24 @@
           "awayPoints": 38
         },
         {
+          "id": 401874036,
+          "season": 2026,
+          "seasonType": "regular",
+          "week": 6,
+          "startDate": "2026-10-10T21:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "West Florida",
+          "awayTeam": "Northeastern State",
+          "homeClassification": "fcs",
+          "awayClassification": "ii",
+          "neutralSite": false,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null,
+          "canceled": true,
+          "status": "canceled"
+        },
+        {
           "id": 401860902,
           "season": 2026,
           "seasonType": "regular",
@@ -1517,24 +1535,6 @@
           "completed": true,
           "homePoints": 31,
           "awayPoints": 38
-        },
-        {
-          "id": 401874036,
-          "season": 2026,
-          "seasonType": "regular",
-          "week": 6,
-          "startDate": "2026-10-10T21:00:00.000Z",
-          "startTimeTBD": false,
-          "homeTeam": "West Florida",
-          "awayTeam": "Northeastern State",
-          "homeClassification": "fcs",
-          "awayClassification": "ii",
-          "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null,
-          "canceled": true,
-          "status": "canceled"
         }
       ],
       "movedGameIds": [],
@@ -15237,22 +15237,6 @@
           "awayPoints": 20
         },
         {
-          "id": 401869546,
-          "season": 2026,
-          "seasonType": "regular",
-          "week": 14,
-          "startDate": "2026-12-05T00:00:00.000Z",
-          "startTimeTBD": false,
-          "homeTeam": "Georgia Southern",
-          "awayTeam": "Louisiana Tech",
-          "homeClassification": "fbs",
-          "awayClassification": "fbs",
-          "neutralSite": false,
-          "completed": true,
-          "homePoints": 41,
-          "awayPoints": 17
-        },
-        {
           "id": 401869533,
           "season": 2026,
           "seasonType": "regular",
@@ -15285,6 +15269,22 @@
           "awayPoints": 17
         },
         {
+          "id": 401869546,
+          "season": 2026,
+          "seasonType": "regular",
+          "week": 14,
+          "startDate": "2026-12-05T00:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Georgia Southern",
+          "awayTeam": "Louisiana Tech",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": false,
+          "completed": true,
+          "homePoints": 41,
+          "awayPoints": 17
+        },
+        {
           "id": 401874049,
           "season": 2026,
           "seasonType": "regular",
@@ -15303,7 +15303,7 @@
       ],
       "movedGameIds": [],
       "missingGameIds": [],
-      "scheduleChanged": true,
+      "scheduleChanged": false,
       "missingRequiredBoxIds": [
         "401869533",
         "401869535",
