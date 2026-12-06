@@ -15312,9 +15312,9 @@
       "inputFingerprint": "c1ed0a999f5095419995a324af15b2d5abe23b235ebd61e3de91df1845357735"
     },
     "2026:2026-12-05": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-06T07:44:45.577Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-06T06:36:14.562Z",
       "publishedAt": null,
@@ -15334,9 +15334,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 31,
+          "awayPoints": 34
         },
         {
           "id": 401869536,
@@ -15350,9 +15350,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 16,
+          "awayPoints": 17
         },
         {
           "id": 401934104,
@@ -15366,9 +15366,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 55,
+          "awayPoints": 14
         },
         {
           "id": 401934110,
@@ -15382,9 +15382,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 38,
+          "awayPoints": 35
         },
         {
           "id": 401872642,
@@ -15398,9 +15398,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 59,
+          "awayPoints": 57
         },
         {
           "id": 401934108,
@@ -15414,9 +15414,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 37,
+          "awayPoints": 43
         },
         {
           "id": 401934109,
@@ -15430,9 +15430,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 52,
+          "awayPoints": 7
         },
         {
           "id": 401934105,
@@ -15446,9 +15446,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 48,
+          "awayPoints": 19
         },
         {
           "id": 401934107,
@@ -15462,9 +15462,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 62,
+          "awayPoints": 27
         },
         {
           "id": 401869545,
@@ -15478,9 +15478,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 34,
+          "awayPoints": 17
         },
         {
           "id": 401934106,
@@ -15494,9 +15494,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 49,
+          "awayPoints": 14
         },
         {
           "id": 401869532,
@@ -15510,9 +15510,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 39,
+          "awayPoints": 38
         },
         {
           "id": 401869534,
@@ -15526,9 +15526,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 31,
+          "awayPoints": 21
         },
         {
           "id": 401934103,
@@ -15542,28 +15542,308 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 35,
+          "awayPoints": 28
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-06T07:14:45.577Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-06T07:14:45.577Z",
+    "inputFingerprint": "1a4b6266e40cfaea3b7fc639d64b3482afd99444c0af9856ee9be53e335e4b7b",
+    "dayKeys": [
+      "2026:2026-12-05"
+    ],
+    "dayKinds": {
+      "2026:2026-12-05": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-06T07:14:45.577Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-05T06:46:18.509Z",
+  "confirmedScheduleOverrides": {
+    "401858318": {
+      "game": {
+        "id": 401858318,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Miami",
+        "awayTeam": "Wake Forest",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 31,
+        "awayPoints": 34
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401869532": {
+      "game": {
+        "id": 401869532,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-06T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "UTSA",
+        "awayTeam": "North Texas",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 39,
+        "awayPoints": 38
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401869534": {
+      "game": {
+        "id": 401869534,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-06T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Indiana",
+        "awayTeam": "UCLA",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 31,
+        "awayPoints": 21
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401869536": {
+      "game": {
+        "id": 401869536,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Buffalo",
+        "awayTeam": "Toledo",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 16,
+        "awayPoints": 17
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401869545": {
+      "game": {
+        "id": 401869545,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Georgia",
+        "awayTeam": "Texas",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 34,
+        "awayPoints": 17
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401872642": {
+      "game": {
+        "id": 401872642,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Prairie View A&M",
+        "awayTeam": "Alabama A&M",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 59,
+        "awayPoints": 57
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934103": {
+      "game": {
+        "id": 401934103,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-06T03:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "South Dakota",
+        "awayTeam": "Northern Arizona",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 35,
+        "awayPoints": 28
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934104": {
+      "game": {
+        "id": 401934104,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Mercer",
+        "awayTeam": "North Dakota",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 55,
+        "awayPoints": 14
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934105": {
+      "game": {
+        "id": 401934105,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T20:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Montana State",
+        "awayTeam": "Harvard",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 48,
+        "awayPoints": 19
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934106": {
+      "game": {
+        "id": 401934106,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Tarleton State",
+        "awayTeam": "Montana",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 49,
+        "awayPoints": 14
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934107": {
+      "game": {
+        "id": 401934107,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T20:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "South Dakota State",
+        "awayTeam": "Weber State",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 62,
+        "awayPoints": 27
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934108": {
+      "game": {
+        "id": 401934108,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Lamar",
+        "awayTeam": "Austin Peay",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 37,
+        "awayPoints": 43
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934109": {
+      "game": {
+        "id": 401934109,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Stephen F. Austin",
+        "awayTeam": "Lehigh",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 52,
+        "awayPoints": 7
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    },
+    "401934110": {
+      "game": {
+        "id": 401934110,
+        "season": 2026,
+        "seasonType": "regular",
+        "week": 14,
+        "startDate": "2026-12-05T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Youngstown State",
+        "awayTeam": "Tennessee Tech",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 38,
+        "awayPoints": 35
+      },
+      "checkedAt": "2026-12-06T07:14:45.577Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-06T07:14:45.577Z",
   "quota": {
-    "checkedAt": "2026-12-05T06:46:18.509Z",
-    "remainingCalls": 993,
+    "checkedAt": "2026-12-06T07:14:45.577Z",
+    "remainingCalls": 989,
     "reserve": 50
   }
 }
