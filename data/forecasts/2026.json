@@ -7,11 +7,11 @@
       "2.0.0",
       "2.2.0"
     ],
-    "generatedAt": "2026-12-06T07:14:56.412Z",
-    "datasetGeneratedAt": "2026-12-06T07:14:45.577Z",
+    "generatedAt": "2026-12-07T02:32:37.979Z",
+    "datasetGeneratedAt": "2026-12-07T02:32:31.771Z",
     "resultsThrough": "2026-12-06",
-    "datasetFingerprint": "59cd947dc573816dd35e032dd5ffd5d8401dcb4f972a2771d8e40dd41bbc5bd4",
-    "predictionFingerprint": "9db4f631f3ab4b4228cb76cdaed738544afbf5eab0df80d89f9cb582758546b8",
+    "datasetFingerprint": "e97b4c977e66a3401847d96689f2d9c023ce9a075aafd95ab167a1e53a6e79a6",
+    "predictionFingerprint": "f8931283df2f5d52c07aec493ac8b2762ba325aaadd387afd437910aa9f906fe",
     "retiredPredictionFingerprint": "7557d594244d13a85882a9905698577d296762405a2d9a2a42731ec64dd4b52d",
     "baselineReportFingerprint": "43bccd256b4aeac131584ec39814c78f32d4532decac9b7865e4aec1d1a1e859",
     "counts": {
@@ -46437,8 +46437,8 @@
       "predictedMargin": -0.7539065680979249,
       "homeWinProbability": 0.4689,
       "baseHomeWinProbability": 0.4748909202829643,
-      "generatedAt": "2026-12-06T07:14:56.412Z",
-      "predictionGeneratedAt": "2026-12-06T07:14:45.577Z",
+      "generatedAt": "2026-12-07T02:32:37.979Z",
+      "predictionGeneratedAt": "2026-12-07T02:32:31.771Z",
       "sourceResultsThrough": "2026-12-06",
       "modelVersion": "2.2.0",
       "baselineModelVersion": "2.0.0",
@@ -46456,7 +46456,7 @@
       "unpooledAwayPower": 4.075738810116897,
       "runs": 10000,
       "origin": "snapshot",
-      "sourceFingerprint": "59cd947dc573816dd35e032dd5ffd5d8401dcb4f972a2771d8e40dd41bbc5bd4",
+      "sourceFingerprint": "e97b4c977e66a3401847d96689f2d9c023ce9a075aafd95ab167a1e53a6e79a6",
       "homeColdStart": false,
       "awayColdStart": false
     }
