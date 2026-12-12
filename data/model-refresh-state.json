@@ -15555,6 +15555,39 @@
       "lastPublishedAt": "2026-12-06T07:16:11.776Z",
       "snapshotGeneratedAt": "2026-12-06T07:14:45.577Z",
       "inputFingerprint": "1a4b6266e40cfaea3b7fc639d64b3482afd99444c0af9856ee9be53e335e4b7b"
+    },
+    "2026:2026-12-12": {
+      "readinessAttempts": 0,
+      "statsAttempts": 0,
+      "nextReadinessAt": null,
+      "nextStatsAt": null,
+      "firstAllFinalSeenAt": null,
+      "publishedAt": null,
+      "baseline": false,
+      "season": 2026,
+      "date": "2026-12-12",
+      "expectedGames": [
+        {
+          "id": 401862844,
+          "season": 2026,
+          "seasonType": "regular",
+          "week": 15,
+          "startDate": "2026-12-12T20:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Army",
+          "awayTeam": "Navy",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        }
+      ],
+      "movedGameIds": [],
+      "missingGameIds": [],
+      "scheduleChanged": false,
+      "missingRequiredBoxIds": []
     }
   },
   "pendingPublication": null,
