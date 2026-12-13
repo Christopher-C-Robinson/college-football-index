@@ -15702,27 +15702,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401934113": {
-      "game": {
-        "id": 401934113,
-        "season": 2026,
-        "seasonType": "regular",
-        "week": 15,
-        "startDate": "2026-12-13T00:45:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Tarleton State",
-        "awayTeam": "South Dakota",
-        "homeClassification": "fcs",
-        "awayClassification": "fcs",
-        "neutralSite": false,
-        "completed": true,
-        "homePoints": 31,
-        "awayPoints": 38
-      },
-      "checkedAt": "2026-12-13T04:45:54.777Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-13T04:45:54.777Z",
   "quota": {
     "checkedAt": "2026-12-13T04:45:54.777Z",
