@@ -15650,7 +15650,7 @@
       ],
       "movedGameIds": [],
       "missingGameIds": [],
-      "scheduleChanged": true,
+      "scheduleChanged": false,
       "missingRequiredBoxIds": [
         "401862844",
         "401874421",
@@ -15661,9 +15661,9 @@
       "completedWithoutGamesAt": null
     },
     "2026:2026-12-11": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-13T01:13:46.787Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-12T23:56:03.896Z",
       "publishedAt": null,
@@ -15691,12 +15691,23 @@
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": [
-        "401934111"
-      ]
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-13T00:43:46.787Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-13T00:43:46.787Z",
+    "inputFingerprint": "8d6c0c76d741345874bc207dd860251da1e131671a410b9c82152d25397512a3",
+    "dayKeys": [
+      "2026:2026-12-11"
+    ],
+    "dayKinds": {
+      "2026:2026-12-11": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-13T00:43:46.787Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
@@ -15720,7 +15731,7 @@
         "homePoints": 27,
         "awayPoints": 24
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874295": {
       "game": {
@@ -15739,7 +15750,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874296": {
       "game": {
@@ -15758,7 +15769,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874297": {
       "game": {
@@ -15777,7 +15788,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874298": {
       "game": {
@@ -15796,7 +15807,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874395": {
       "game": {
@@ -15815,7 +15826,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874396": {
       "game": {
@@ -15834,7 +15845,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874403": {
       "game": {
@@ -15853,7 +15864,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874404": {
       "game": {
@@ -15872,7 +15883,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874405": {
       "game": {
@@ -15891,7 +15902,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874406": {
       "game": {
@@ -15910,7 +15921,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874407": {
       "game": {
@@ -15929,7 +15940,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874408": {
       "game": {
@@ -15948,7 +15959,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874409": {
       "game": {
@@ -15967,7 +15978,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874410": {
       "game": {
@@ -15986,7 +15997,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874411": {
       "game": {
@@ -16005,7 +16016,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874412": {
       "game": {
@@ -16024,7 +16035,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874413": {
       "game": {
@@ -16043,7 +16054,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874414": {
       "game": {
@@ -16062,7 +16073,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874415": {
       "game": {
@@ -16081,7 +16092,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874416": {
       "game": {
@@ -16100,7 +16111,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874417": {
       "game": {
@@ -16119,7 +16130,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874418": {
       "game": {
@@ -16138,7 +16149,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874419": {
       "game": {
@@ -16157,7 +16168,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874420": {
       "game": {
@@ -16176,7 +16187,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874421": {
       "game": {
@@ -16195,7 +16206,7 @@
         "homePoints": 34,
         "awayPoints": 51
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874422": {
       "game": {
@@ -16214,7 +16225,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874423": {
       "game": {
@@ -16233,7 +16244,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874424": {
       "game": {
@@ -16252,7 +16263,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874425": {
       "game": {
@@ -16271,7 +16282,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874426": {
       "game": {
@@ -16290,7 +16301,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874427": {
       "game": {
@@ -16309,7 +16320,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874428": {
       "game": {
@@ -16328,7 +16339,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874429": {
       "game": {
@@ -16347,7 +16358,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874430": {
       "game": {
@@ -16366,7 +16377,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874431": {
       "game": {
@@ -16385,7 +16396,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874432": {
       "game": {
@@ -16404,7 +16415,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401874433": {
       "game": {
@@ -16423,7 +16434,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401915245": {
       "game": {
@@ -16442,7 +16453,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401915453": {
       "game": {
@@ -16461,7 +16472,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401923399": {
       "game": {
@@ -16480,7 +16491,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401932016": {
       "game": {
@@ -16499,7 +16510,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401934111": {
       "game": {
@@ -16518,7 +16529,7 @@
         "homePoints": 45,
         "awayPoints": 3
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401934112": {
       "game": {
@@ -16537,7 +16548,7 @@
         "homePoints": 33,
         "awayPoints": 23
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401934113": {
       "game": {
@@ -16556,7 +16567,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     },
     "401934114": {
       "game": {
@@ -16575,13 +16586,13 @@
         "homePoints": 49,
         "awayPoints": 25
       },
-      "checkedAt": "2026-12-12T23:56:03.896Z"
+      "checkedAt": "2026-12-13T00:43:46.787Z"
     }
   },
-  "lastScheduleConfirmationAt": "2026-12-12T23:56:03.896Z",
+  "lastScheduleConfirmationAt": "2026-12-13T00:43:46.787Z",
   "quota": {
-    "checkedAt": "2026-12-12T23:56:03.896Z",
-    "remainingCalls": 985,
+    "checkedAt": "2026-12-13T00:43:46.787Z",
+    "remainingCalls": 980,
     "reserve": 50
   }
 }
