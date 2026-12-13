@@ -15562,7 +15562,7 @@
       "nextReadinessAt": "2026-12-13T05:15:54.777Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-13T04:20:13.206Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-13T04:47:27.334Z",
       "baseline": false,
       "season": 2026,
       "date": "2026-12-12",
@@ -15654,7 +15654,9 @@
       "missingRequiredBoxIds": [],
       "lastReadinessAttemptAt": "2026-12-13T04:45:54.777Z",
       "completedWithoutGamesAt": null,
-      "stagedMissingRequiredBoxIds": []
+      "lastPublishedAt": "2026-12-13T04:47:27.334Z",
+      "snapshotGeneratedAt": "2026-12-13T04:45:54.777Z",
+      "inputFingerprint": "eac14090ea963dbce96f8bf1c46efc0755f3acb5f8f46f2401db15ae7120b79f"
     },
     "2026:2026-12-11": {
       "readinessAttempts": 1,
@@ -15694,18 +15696,7 @@
       "inputFingerprint": "8d6c0c76d741345874bc207dd860251da1e131671a410b9c82152d25397512a3"
     }
   },
-  "pendingPublication": {
-    "snapshotGeneratedAt": "2026-12-13T04:45:54.777Z",
-    "inputFingerprint": "eac14090ea963dbce96f8bf1c46efc0755f3acb5f8f46f2401db15ae7120b79f",
-    "dayKeys": [
-      "2026:2026-12-12"
-    ],
-    "dayKinds": {
-      "2026:2026-12-12": "refresh"
-    },
-    "kind": "refresh",
-    "stagedAt": "2026-12-13T04:45:54.777Z"
-  },
+  "pendingPublication": null,
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
