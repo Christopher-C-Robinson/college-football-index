@@ -15701,7 +15701,7 @@
       "nextReadinessAt": "2026-12-16T06:51:13.311Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-16T05:55:16.235Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-16T06:22:44.942Z",
       "baseline": false,
       "season": 2026,
       "date": "2026-12-15",
@@ -15744,7 +15744,9 @@
       "scheduleChanged": false,
       "missingRequiredBoxIds": [],
       "lastReadinessAttemptAt": "2026-12-16T06:21:13.311Z",
-      "stagedMissingRequiredBoxIds": []
+      "lastPublishedAt": "2026-12-16T06:22:44.942Z",
+      "snapshotGeneratedAt": "2026-12-16T06:21:13.311Z",
+      "inputFingerprint": "9d4cbd4f2488b8932d1d4931ac0609ab4fd7231296d17c3bc73823e245a36ba4"
     },
     "2026:2026-12-16": {
       "readinessAttempts": 0,
@@ -15780,18 +15782,7 @@
       "missingRequiredBoxIds": []
     }
   },
-  "pendingPublication": {
-    "snapshotGeneratedAt": "2026-12-16T06:21:13.311Z",
-    "inputFingerprint": "9d4cbd4f2488b8932d1d4931ac0609ab4fd7231296d17c3bc73823e245a36ba4",
-    "dayKeys": [
-      "2026:2026-12-15"
-    ],
-    "dayKinds": {
-      "2026:2026-12-15": "refresh"
-    },
-    "kind": "refresh",
-    "stagedAt": "2026-12-16T06:21:13.311Z"
-  },
+  "pendingPublication": null,
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
