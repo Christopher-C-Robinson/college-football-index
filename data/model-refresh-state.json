@@ -15754,7 +15754,7 @@
       "nextReadinessAt": "2026-12-17T04:46:21.588Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-17T03:55:47.110Z",
-      "publishedAt": null,
+      "publishedAt": "2026-12-17T04:17:48.289Z",
       "baseline": false,
       "season": 2026,
       "date": "2026-12-16",
@@ -15781,21 +15781,12 @@
       "scheduleChanged": false,
       "missingRequiredBoxIds": [],
       "lastReadinessAttemptAt": "2026-12-17T04:16:21.588Z",
-      "stagedMissingRequiredBoxIds": []
+      "lastPublishedAt": "2026-12-17T04:17:48.289Z",
+      "snapshotGeneratedAt": "2026-12-17T04:16:21.588Z",
+      "inputFingerprint": "68df3c458c1511e0794fa14d280edac9df1d7f3d301e641efa11dc279796e3d0"
     }
   },
-  "pendingPublication": {
-    "snapshotGeneratedAt": "2026-12-17T04:16:21.588Z",
-    "inputFingerprint": "68df3c458c1511e0794fa14d280edac9df1d7f3d301e641efa11dc279796e3d0",
-    "dayKeys": [
-      "2026:2026-12-16"
-    ],
-    "dayKinds": {
-      "2026:2026-12-16": "refresh"
-    },
-    "kind": "refresh",
-    "stagedAt": "2026-12-17T04:16:21.588Z"
-  },
+  "pendingPublication": null,
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
