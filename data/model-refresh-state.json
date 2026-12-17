@@ -15792,27 +15792,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401932016": {
-      "game": {
-        "id": 401932016,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-17T00:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Fresno State",
-        "awayTeam": "South Alabama",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 38,
-        "awayPoints": 7
-      },
-      "checkedAt": "2026-12-17T04:16:21.588Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-17T04:16:21.588Z",
   "quota": {
     "checkedAt": "2026-12-17T04:16:21.588Z",
