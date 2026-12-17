@@ -15749,9 +15749,9 @@
       "inputFingerprint": "9d4cbd4f2488b8932d1d4931ac0609ab4fd7231296d17c3bc73823e245a36ba4"
     },
     "2026:2026-12-16": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-17T04:46:21.588Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-17T03:55:47.110Z",
       "publishedAt": null,
@@ -15771,28 +15771,61 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 38,
+          "awayPoints": 7
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-17T04:16:21.588Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-17T04:16:21.588Z",
+    "inputFingerprint": "68df3c458c1511e0794fa14d280edac9df1d7f3d301e641efa11dc279796e3d0",
+    "dayKeys": [
+      "2026:2026-12-16"
+    ],
+    "dayKinds": {
+      "2026:2026-12-16": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-17T04:16:21.588Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-16T06:21:13.311Z",
+  "confirmedScheduleOverrides": {
+    "401932016": {
+      "game": {
+        "id": 401932016,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-17T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Fresno State",
+        "awayTeam": "South Alabama",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 38,
+        "awayPoints": 7
+      },
+      "checkedAt": "2026-12-17T04:16:21.588Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-17T04:16:21.588Z",
   "quota": {
-    "checkedAt": "2026-12-16T06:21:13.311Z",
-    "remainingCalls": 970,
-    "reserve": 128
+    "checkedAt": "2026-12-17T04:16:21.588Z",
+    "remainingCalls": 966,
+    "reserve": 119
   }
 }
