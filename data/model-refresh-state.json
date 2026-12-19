@@ -15861,65 +15861,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401874295": {
-      "game": {
-        "id": 401874295,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-19T01:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "BYU",
-        "awayTeam": "Indiana",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": false,
-        "completed": true,
-        "homePoints": 31,
-        "awayPoints": 21
-      },
-      "checkedAt": "2026-12-19T04:55:30.338Z"
-    },
-    "401874405": {
-      "game": {
-        "id": 401874405,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-18T16:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Florida Atlantic",
-        "awayTeam": "UConn",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": false,
-        "completed": true,
-        "homePoints": 17,
-        "awayPoints": 42
-      },
-      "checkedAt": "2026-12-19T04:55:30.338Z"
-    },
-    "401874406": {
-      "game": {
-        "id": 401874406,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-18T19:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Alabama",
-        "awayTeam": "Cincinnati",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 37,
-        "awayPoints": 27
-      },
-      "checkedAt": "2026-12-19T04:55:30.338Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-19T04:55:30.338Z",
   "quota": {
     "checkedAt": "2026-12-19T04:55:30.338Z",
