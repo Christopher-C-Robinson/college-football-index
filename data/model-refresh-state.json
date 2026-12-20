@@ -15859,7 +15859,7 @@
       "statsAttempts": 0,
       "nextReadinessAt": null,
       "nextStatsAt": null,
-      "firstAllFinalSeenAt": null,
+      "firstAllFinalSeenAt": "2026-12-20T05:12:52.763Z",
       "publishedAt": null,
       "baseline": false,
       "season": 2026,
