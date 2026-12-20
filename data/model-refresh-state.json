@@ -15855,9 +15855,9 @@
       "inputFingerprint": "8d2402ace482ee5a148c2b18d4fcc171fb0abb1bc48c91ba941379404aa76031"
     },
     "2026:2026-12-19": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-20T06:10:27.347Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-20T05:12:52.763Z",
       "publishedAt": null,
@@ -15877,9 +15877,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 24,
+          "awayPoints": 25
         },
         {
           "id": 401874297,
@@ -15893,9 +15893,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 44,
+          "awayPoints": 18
         },
         {
           "id": 401935634,
@@ -15909,9 +15909,9 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 38,
+          "awayPoints": 14
         },
         {
           "id": 401874298,
@@ -15925,9 +15925,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 35,
+          "awayPoints": 33
         },
         {
           "id": 401935635,
@@ -15941,28 +15941,156 @@
           "homeClassification": "fcs",
           "awayClassification": "fcs",
           "neutralSite": false,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 32,
+          "awayPoints": 20
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-20T05:40:27.347Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-20T05:40:27.347Z",
+    "inputFingerprint": "8b5636ea80e6729136cf54912a324bfb583f95193a0817e54a8550fa5a8197a6",
+    "dayKeys": [
+      "2026:2026-12-19"
+    ],
+    "dayKinds": {
+      "2026:2026-12-19": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-20T05:40:27.347Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-19T04:55:30.338Z",
+  "confirmedScheduleOverrides": {
+    "401874296": {
+      "game": {
+        "id": 401874296,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-19T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Tennessee",
+        "awayTeam": "Iowa",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 24,
+        "awayPoints": 25
+      },
+      "checkedAt": "2026-12-20T05:40:27.347Z"
+    },
+    "401874297": {
+      "game": {
+        "id": 401874297,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-19T20:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Texas",
+        "awayTeam": "Boise State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 44,
+        "awayPoints": 18
+      },
+      "checkedAt": "2026-12-20T05:40:27.347Z"
+    },
+    "401874298": {
+      "game": {
+        "id": 401874298,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-20T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Miami",
+        "awayTeam": "Texas Tech",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 35,
+        "awayPoints": 33
+      },
+      "checkedAt": "2026-12-20T05:40:27.347Z"
+    },
+    "401874342": {
+      "game": {
+        "id": 401874342,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-01T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Georgia",
+        "awayTeam": "BYU",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-20T05:40:27.347Z"
+    },
+    "401935634": {
+      "game": {
+        "id": 401935634,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-19T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "South Dakota State",
+        "awayTeam": "South Dakota",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 38,
+        "awayPoints": 14
+      },
+      "checkedAt": "2026-12-20T05:40:27.347Z"
+    },
+    "401935635": {
+      "game": {
+        "id": 401935635,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-20T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Montana State",
+        "awayTeam": "Stephen F. Austin",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": false,
+        "completed": true,
+        "homePoints": 32,
+        "awayPoints": 20
+      },
+      "checkedAt": "2026-12-20T05:40:27.347Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-20T05:40:27.347Z",
   "quota": {
-    "checkedAt": "2026-12-19T04:55:30.338Z",
-    "remainingCalls": 962,
-    "reserve": 110
+    "checkedAt": "2026-12-20T05:40:27.347Z",
+    "remainingCalls": 957,
+    "reserve": 101
   }
 }
