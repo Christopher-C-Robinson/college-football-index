@@ -15954,6 +15954,55 @@
       "lastPublishedAt": "2026-12-20T05:41:59.399Z",
       "snapshotGeneratedAt": "2026-12-20T05:40:27.347Z",
       "inputFingerprint": "8b5636ea80e6729136cf54912a324bfb583f95193a0817e54a8550fa5a8197a6"
+    },
+    "2026:2026-12-21": {
+      "readinessAttempts": 0,
+      "statsAttempts": 0,
+      "nextReadinessAt": null,
+      "nextStatsAt": null,
+      "firstAllFinalSeenAt": null,
+      "publishedAt": null,
+      "baseline": false,
+      "season": 2026,
+      "date": "2026-12-21",
+      "expectedGames": [
+        {
+          "id": 401874407,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-21T16:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Middle Tennessee",
+          "awayTeam": "App State",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        },
+        {
+          "id": 401874408,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-21T19:30:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Texas State",
+          "awayTeam": "Western Michigan",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        }
+      ],
+      "movedGameIds": [],
+      "missingGameIds": [],
+      "scheduleChanged": false,
+      "missingRequiredBoxIds": []
     }
   },
   "pendingPublication": null,
