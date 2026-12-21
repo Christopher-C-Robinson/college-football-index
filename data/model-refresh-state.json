@@ -15956,9 +15956,9 @@
       "inputFingerprint": "8b5636ea80e6729136cf54912a324bfb583f95193a0817e54a8550fa5a8197a6"
     },
     "2026:2026-12-21": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-22T00:10:51.676Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-21T23:12:28.922Z",
       "publishedAt": null,
@@ -15978,9 +15978,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 10,
+          "awayPoints": 45
         },
         {
           "id": 401874408,
@@ -15994,28 +15994,156 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 65,
+          "awayPoints": 17
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-21T23:40:51.676Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-21T23:40:51.676Z",
+    "inputFingerprint": "9ad81cd0b705838e96bfbb733c5dccc5a437e57b2e8f6372bb4db90be0316767",
+    "dayKeys": [
+      "2026:2026-12-21"
+    ],
+    "dayKinds": {
+      "2026:2026-12-21": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-21T23:40:51.676Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-20T05:40:27.347Z",
+  "confirmedScheduleOverrides": {
+    "401874299": {
+      "game": {
+        "id": 401874299,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-31T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Utah",
+        "awayTeam": "Miami",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-21T23:40:51.676Z"
+    },
+    "401874320": {
+      "game": {
+        "id": 401874320,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-01T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Notre Dame",
+        "awayTeam": "Iowa",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-21T23:40:51.676Z"
+    },
+    "401874321": {
+      "game": {
+        "id": 401874321,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-02T01:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Wake Forest",
+        "awayTeam": "Texas",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-21T23:40:51.676Z"
+    },
+    "401874407": {
+      "game": {
+        "id": 401874407,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-21T16:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Middle Tennessee",
+        "awayTeam": "App State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 10,
+        "awayPoints": 45
+      },
+      "checkedAt": "2026-12-21T23:40:51.676Z"
+    },
+    "401874408": {
+      "game": {
+        "id": 401874408,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-21T19:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Texas State",
+        "awayTeam": "Western Michigan",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 65,
+        "awayPoints": 17
+      },
+      "checkedAt": "2026-12-21T23:40:51.676Z"
+    },
+    "401934117": {
+      "game": {
+        "id": 401934117,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-12T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Montana State",
+        "awayTeam": "South Dakota State",
+        "homeClassification": "fcs",
+        "awayClassification": "fcs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2026-12-21T23:40:51.676Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-21T23:40:51.676Z",
   "quota": {
-    "checkedAt": "2026-12-20T05:40:27.347Z",
-    "remainingCalls": 957,
-    "reserve": 101
+    "checkedAt": "2026-12-21T23:40:51.676Z",
+    "remainingCalls": 953,
+    "reserve": 92
   }
 }
