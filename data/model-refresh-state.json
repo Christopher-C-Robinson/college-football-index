@@ -16084,65 +16084,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401874409": {
-      "game": {
-        "id": 401874409,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-22T18:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Miami (OH)",
-        "awayTeam": "Delaware",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 28,
-        "awayPoints": 9
-      },
-      "checkedAt": "2026-12-23T05:41:13.552Z"
-    },
-    "401874410": {
-      "game": {
-        "id": 401874410,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-22T22:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Georgia Southern",
-        "awayTeam": "Toledo",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 21,
-        "awayPoints": 13
-      },
-      "checkedAt": "2026-12-23T05:41:13.552Z"
-    },
-    "401874411": {
-      "game": {
-        "id": 401874411,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-23T01:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Washington",
-        "awayTeam": "Arizona State",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 41,
-        "awayPoints": 23
-      },
-      "checkedAt": "2026-12-23T05:41:13.552Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-23T05:41:13.552Z",
   "quota": {
     "checkedAt": "2026-12-23T05:41:13.552Z",
