@@ -16078,9 +16078,9 @@
       "inputFingerprint": "ac65ca780a2261700aaea9f812c819109a8d60ce38b25ef29561a504c4dc5968"
     },
     "2026:2026-12-23": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-24T06:52:11.709Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-24T05:40:31.813Z",
       "publishedAt": null,
@@ -16100,9 +16100,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 25,
+          "awayPoints": 31
         },
         {
           "id": 401874413,
@@ -16116,9 +16116,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 31,
+          "awayPoints": 7
         },
         {
           "id": 401915245,
@@ -16132,9 +16132,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 35,
+          "awayPoints": 50
         },
         {
           "id": 401874414,
@@ -16145,6 +16145,57 @@
           "startTimeTBD": false,
           "homeTeam": "New Mexico",
           "awayTeam": "Liberty",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": true,
+          "homePoints": 34,
+          "awayPoints": 20
+        }
+      ],
+      "movedGameIds": [],
+      "missingGameIds": [],
+      "scheduleChanged": false,
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-24T06:22:11.709Z",
+      "stagedMissingRequiredBoxIds": []
+    },
+    "2026:2026-12-24": {
+      "readinessAttempts": 0,
+      "statsAttempts": 0,
+      "nextReadinessAt": null,
+      "nextStatsAt": null,
+      "firstAllFinalSeenAt": null,
+      "publishedAt": null,
+      "baseline": false,
+      "season": 2026,
+      "date": "2026-12-24",
+      "expectedGames": [
+        {
+          "id": 401874415,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-24T19:30:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Tulane",
+          "awayTeam": "Wyoming",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        },
+        {
+          "id": 401874416,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-25T00:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "UNLV",
+          "awayTeam": "San Diego State",
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
@@ -16159,17 +16210,105 @@
       "missingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-24T06:22:11.709Z",
+    "inputFingerprint": "c6e22da597b778176cf88d009b0daa63a10f43faf2432e20f069e1e08111ea92",
+    "dayKeys": [
+      "2026:2026-12-23"
+    ],
+    "dayKinds": {
+      "2026:2026-12-23": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-24T06:22:11.709Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-23T05:41:13.552Z",
+  "confirmedScheduleOverrides": {
+    "401874412": {
+      "game": {
+        "id": 401874412,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-23T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Jacksonville State",
+        "awayTeam": "Louisiana",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 25,
+        "awayPoints": 31
+      },
+      "checkedAt": "2026-12-24T06:22:11.709Z"
+    },
+    "401874413": {
+      "game": {
+        "id": 401874413,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-23T22:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Air Force",
+        "awayTeam": "UTSA",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 31,
+        "awayPoints": 7
+      },
+      "checkedAt": "2026-12-24T06:22:11.709Z"
+    },
+    "401874414": {
+      "game": {
+        "id": 401874414,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-24T02:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "New Mexico",
+        "awayTeam": "Liberty",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 34,
+        "awayPoints": 20
+      },
+      "checkedAt": "2026-12-24T06:22:11.709Z"
+    },
+    "401915245": {
+      "game": {
+        "id": 401915245,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-24T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Oregon State",
+        "awayTeam": "Stanford",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 35,
+        "awayPoints": 50
+      },
+      "checkedAt": "2026-12-24T06:22:11.709Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-24T06:22:11.709Z",
   "quota": {
-    "checkedAt": "2026-12-23T05:41:13.552Z",
-    "remainingCalls": 949,
-    "reserve": 83
+    "checkedAt": "2026-12-24T06:22:11.709Z",
+    "remainingCalls": 945,
+    "reserve": 74
   }
 }
