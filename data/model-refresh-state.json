@@ -16222,46 +16222,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401874415": {
-      "game": {
-        "id": 401874415,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-24T19:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Tulane",
-        "awayTeam": "Wyoming",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 26,
-        "awayPoints": 34
-      },
-      "checkedAt": "2026-12-25T03:55:39.477Z"
-    },
-    "401874416": {
-      "game": {
-        "id": 401874416,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-25T00:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "UNLV",
-        "awayTeam": "San Diego State",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 47,
-        "awayPoints": 25
-      },
-      "checkedAt": "2026-12-25T03:55:39.477Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-25T03:55:39.477Z",
   "quota": {
     "checkedAt": "2026-12-25T03:55:39.477Z",
