@@ -16216,9 +16216,9 @@
       "inputFingerprint": "ca280147dfe4d8a74baac866592dd14a4d6f7b4f7f7a47ea8c1a7865671396e5"
     },
     "2026:2026-12-26": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-27T04:57:48.015Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-27T03:55:54.560Z",
       "publishedAt": null,
@@ -16238,9 +16238,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 20,
+          "awayPoints": 14
         },
         {
           "id": 401874418,
@@ -16254,9 +16254,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 17,
+          "awayPoints": 31
         },
         {
           "id": 401874419,
@@ -16270,9 +16270,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 14,
+          "awayPoints": 35
         },
         {
           "id": 401874420,
@@ -16286,9 +16286,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 24,
+          "awayPoints": 41
         },
         {
           "id": 401874422,
@@ -16302,28 +16302,137 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 24,
+          "awayPoints": 3
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-27T04:27:48.015Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-27T04:27:48.015Z",
+    "inputFingerprint": "470f487eb80b73f1cdf515ccaf8d3e0746b4f9d51b8b84ee32b8c3bbcee6d0bd",
+    "dayKeys": [
+      "2026:2026-12-26"
+    ],
+    "dayKinds": {
+      "2026:2026-12-26": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-27T04:27:48.015Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-25T03:55:39.477Z",
+  "confirmedScheduleOverrides": {
+    "401874417": {
+      "game": {
+        "id": 401874417,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-26T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Northwestern",
+        "awayTeam": "Virginia",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 20,
+        "awayPoints": 14
+      },
+      "checkedAt": "2026-12-27T04:27:48.015Z"
+    },
+    "401874418": {
+      "game": {
+        "id": 401874418,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-26T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Pittsburgh",
+        "awayTeam": "James Madison",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 17,
+        "awayPoints": 31
+      },
+      "checkedAt": "2026-12-27T04:27:48.015Z"
+    },
+    "401874419": {
+      "game": {
+        "id": 401874419,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-26T20:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "North Carolina",
+        "awayTeam": "Illinois",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 14,
+        "awayPoints": 35
+      },
+      "checkedAt": "2026-12-27T04:27:48.015Z"
+    },
+    "401874420": {
+      "game": {
+        "id": 401874420,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-26T22:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Central Michigan",
+        "awayTeam": "Marshall",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 24,
+        "awayPoints": 41
+      },
+      "checkedAt": "2026-12-27T04:27:48.015Z"
+    },
+    "401874422": {
+      "game": {
+        "id": 401874422,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-27T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "UCF",
+        "awayTeam": "Minnesota",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 24,
+        "awayPoints": 3
+      },
+      "checkedAt": "2026-12-27T04:27:48.015Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-27T04:27:48.015Z",
   "quota": {
-    "checkedAt": "2026-12-25T03:55:39.477Z",
-    "remainingCalls": 941,
-    "reserve": 65
+    "checkedAt": "2026-12-27T04:27:48.015Z",
+    "remainingCalls": 937,
+    "reserve": 56
   }
 }

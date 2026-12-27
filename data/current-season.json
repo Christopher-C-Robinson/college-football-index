@@ -3,10 +3,10 @@
     "season": 2026,
     "schemaVersion": 2,
     "modelVersion": "2.0.0",
-    "generatedAt": "2026-12-25T03:55:39.477Z",
-    "asOf": "2026-12-25",
-    "gitCommit": "f0900c6638a00b0f2130f02febbaf44ccd49eb1b",
-    "resultsThrough": "2026-12-25",
+    "generatedAt": "2026-12-27T04:27:48.015Z",
+    "asOf": "2026-12-27",
+    "gitCommit": "088eb5d63dfa428ad6a4adfa2624f076780ee5ca",
+    "resultsThrough": "2026-12-27",
     "provider": "CollegeFootballData.com API",
     "seasonTypes": [
       "regular",
@@ -35,7 +35,7 @@
       "regular:13": "2026-11-30T02:21:54.992Z",
       "regular:14": "2026-12-06T07:14:45.577Z",
       "regular:15": "2026-12-13T04:45:54.777Z",
-      "postseason:1": "2026-12-25T03:55:39.477Z"
+      "postseason:1": "2026-12-27T04:27:48.015Z"
     },
     "statsBatchKeysFetched": [
       "postseason:1"
@@ -44,9 +44,9 @@
     "metadataFetchedAt": "2026-12-20T05:40:27.347Z",
     "coverage": {
       "scheduledGames": 1692,
-      "completedGames": 1666,
-      "ratedGames": 1597,
-      "boxScoreGames": 1597,
+      "completedGames": 1671,
+      "ratedGames": 1602,
+      "boxScoreGames": 1602,
       "boxScoreCoverage": 1,
       "teams": 266
     },
@@ -77,9 +77,9 @@
     "refreshTrigger": {
       "kind": "game-day-complete",
       "gameDays": [
-        "2026:2026-12-24"
+        "2026:2026-12-26"
       ],
-      "confirmedAt": "2026-12-25T03:55:39.477Z"
+      "confirmedAt": "2026-12-27T04:27:48.015Z"
     }
   },
   "games": [
@@ -76896,7 +76896,7 @@
       "seasonType": "postseason",
       "startDate": "2026-12-26T17:00:00.000Z",
       "startTimeTBD": false,
-      "completed": false,
+      "completed": true,
       "neutralSite": true,
       "conferenceGame": false,
       "attendance": null,
@@ -76906,21 +76906,31 @@
       "homeTeam": "Northwestern",
       "homeClassification": "fbs",
       "homeConference": "Big Ten",
-      "homePoints": null,
-      "homeLineScores": null,
-      "homePostgameWinProbability": null,
+      "homePoints": 20,
+      "homeLineScores": [
+        0,
+        7,
+        3,
+        10
+      ],
+      "homePostgameWinProbability": 0.4912344515323639,
       "homePregameElo": 1743,
-      "homePostgameElo": null,
+      "homePostgameElo": 1747,
       "awayId": 258,
       "awayTeam": "Virginia",
       "awayClassification": "fbs",
       "awayConference": "ACC",
-      "awayPoints": null,
-      "awayLineScores": null,
-      "awayPostgameWinProbability": null,
+      "awayPoints": 14,
+      "awayLineScores": [
+        0,
+        7,
+        0,
+        7
+      ],
+      "awayPostgameWinProbability": 0.5087655484676361,
       "awayPregameElo": 1605,
-      "awayPostgameElo": null,
-      "excitementIndex": null,
+      "awayPostgameElo": 1601,
+      "excitementIndex": 5.048259574610305,
       "highlights": "",
       "notes": "Bad Boy Mowers Pinstripe Bowl",
       "playoff": null
@@ -76932,7 +76942,7 @@
       "seasonType": "postseason",
       "startDate": "2026-12-26T19:00:00.000Z",
       "startTimeTBD": false,
-      "completed": false,
+      "completed": true,
       "neutralSite": true,
       "conferenceGame": false,
       "attendance": null,
@@ -76942,21 +76952,31 @@
       "homeTeam": "Pittsburgh",
       "homeClassification": "fbs",
       "homeConference": "ACC",
-      "homePoints": null,
-      "homeLineScores": null,
-      "homePostgameWinProbability": null,
+      "homePoints": 17,
+      "homeLineScores": [
+        0,
+        10,
+        7,
+        0
+      ],
+      "homePostgameWinProbability": 0.06767287850379944,
       "homePregameElo": 1429,
-      "homePostgameElo": null,
+      "homePostgameElo": 1415,
       "awayId": 256,
       "awayTeam": "James Madison",
       "awayClassification": "fbs",
       "awayConference": "Sun Belt",
-      "awayPoints": null,
-      "awayLineScores": null,
-      "awayPostgameWinProbability": null,
+      "awayPoints": 31,
+      "awayLineScores": [
+        7,
+        14,
+        7,
+        3
+      ],
+      "awayPostgameWinProbability": 0.9323271214962006,
       "awayPregameElo": 1805,
-      "awayPostgameElo": null,
-      "excitementIndex": null,
+      "awayPostgameElo": 1819,
+      "excitementIndex": 5.3468107312279685,
       "highlights": "",
       "notes": "Wasabi Fenway Bowl",
       "playoff": null
@@ -76968,7 +76988,7 @@
       "seasonType": "postseason",
       "startDate": "2026-12-26T20:30:00.000Z",
       "startTimeTBD": false,
-      "completed": false,
+      "completed": true,
       "neutralSite": true,
       "conferenceGame": false,
       "attendance": null,
@@ -76978,21 +76998,31 @@
       "homeTeam": "North Carolina",
       "homeClassification": "fbs",
       "homeConference": "ACC",
-      "homePoints": null,
-      "homeLineScores": null,
-      "homePostgameWinProbability": null,
+      "homePoints": 14,
+      "homeLineScores": [
+        7,
+        0,
+        0,
+        7
+      ],
+      "homePostgameWinProbability": 0.07407810539007187,
       "homePregameElo": 1571,
-      "homePostgameElo": null,
+      "homePostgameElo": 1519,
       "awayId": 356,
       "awayTeam": "Illinois",
       "awayClassification": "fbs",
       "awayConference": "Big Ten",
-      "awayPoints": null,
-      "awayLineScores": null,
-      "awayPostgameWinProbability": null,
+      "awayPoints": 35,
+      "awayLineScores": [
+        7,
+        7,
+        14,
+        7
+      ],
+      "awayPostgameWinProbability": 0.9259218946099281,
       "awayPregameElo": 1573,
-      "awayPostgameElo": null,
-      "excitementIndex": null,
+      "awayPostgameElo": 1625,
+      "excitementIndex": 3.344286104643121,
       "highlights": "",
       "notes": "Duke's Mayo Bowl",
       "playoff": null
@@ -77004,7 +77034,7 @@
       "seasonType": "postseason",
       "startDate": "2026-12-26T22:30:00.000Z",
       "startTimeTBD": false,
-      "completed": false,
+      "completed": true,
       "neutralSite": true,
       "conferenceGame": false,
       "attendance": null,
@@ -77014,21 +77044,31 @@
       "homeTeam": "Central Michigan",
       "homeClassification": "fbs",
       "homeConference": "Mid-American",
-      "homePoints": null,
-      "homeLineScores": null,
-      "homePostgameWinProbability": null,
+      "homePoints": 24,
+      "homeLineScores": [
+        7,
+        10,
+        7,
+        0
+      ],
+      "homePostgameWinProbability": 0.04388886317610741,
       "homePregameElo": 1285,
-      "homePostgameElo": null,
+      "homePostgameElo": 1245,
       "awayId": 276,
       "awayTeam": "Marshall",
       "awayClassification": "fbs",
       "awayConference": "Sun Belt",
-      "awayPoints": null,
-      "awayLineScores": null,
-      "awayPostgameWinProbability": null,
+      "awayPoints": 41,
+      "awayLineScores": [
+        7,
+        14,
+        3,
+        17
+      ],
+      "awayPostgameWinProbability": 0.9561111368238926,
       "awayPregameElo": 1267,
-      "awayPostgameElo": null,
-      "excitementIndex": null,
+      "awayPostgameElo": 1307,
+      "excitementIndex": 5.535263673973771,
       "highlights": "",
       "notes": "68 Ventures Bowl",
       "playoff": null
@@ -77040,7 +77080,7 @@
       "seasonType": "postseason",
       "startDate": "2026-12-27T00:30:00.000Z",
       "startTimeTBD": false,
-      "completed": false,
+      "completed": true,
       "neutralSite": true,
       "conferenceGame": false,
       "attendance": null,
@@ -77050,21 +77090,31 @@
       "homeTeam": "UCF",
       "homeClassification": "fbs",
       "homeConference": "Big 12",
-      "homePoints": null,
-      "homeLineScores": null,
-      "homePostgameWinProbability": null,
+      "homePoints": 24,
+      "homeLineScores": [
+        0,
+        10,
+        7,
+        7
+      ],
+      "homePostgameWinProbability": 0.9994613528251648,
       "homePregameElo": 1440,
-      "homePostgameElo": null,
+      "homePostgameElo": 1490,
       "awayId": 135,
       "awayTeam": "Minnesota",
       "awayClassification": "fbs",
       "awayConference": "Big Ten",
-      "awayPoints": null,
-      "awayLineScores": null,
-      "awayPostgameWinProbability": null,
+      "awayPoints": 3,
+      "awayLineScores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "awayPostgameWinProbability": 0.0005386471748352051,
       "awayPregameElo": 1397,
-      "awayPostgameElo": null,
-      "excitementIndex": null,
+      "awayPostgameElo": 1347,
+      "excitementIndex": 3.8527566512338396,
       "highlights": "",
       "notes": "Cactus Bowl",
       "playoff": null
@@ -77633,7 +77683,7 @@
       "awayPostgameElo": null,
       "excitementIndex": null,
       "highlights": "",
-      "notes": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+      "notes": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
       "playoff": {
         "competition": "cfp",
         "format": "twelve_team_2026",
@@ -540223,6 +540273,1122 @@
       ]
     },
     {
+      "id": 401874417,
+      "teams": [
+        {
+          "teamId": 77,
+          "team": "Northwestern",
+          "conference": "Big Ten",
+          "homeAway": "home",
+          "points": 20,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "13"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "5-13"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-1"
+            },
+            {
+              "category": "totalYards",
+              "stat": "271"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "127"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "16-23"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "5.5"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "144"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "30"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "4.8"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "4-30"
+            },
+            {
+              "category": "turnovers",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "interceptions",
+              "stat": "0"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "26:46"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "7"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "3"
+            },
+            {
+              "category": "sacks",
+              "stat": "4"
+            },
+            {
+              "category": "tackles",
+              "stat": "37"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "1"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "5"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "1"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "1"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "20"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "8"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "1"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "17"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "0"
+            }
+          ]
+        },
+        {
+          "teamId": 258,
+          "team": "Virginia",
+          "conference": "ACC",
+          "homeAway": "away",
+          "points": 14,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "25"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "6-13"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-4"
+            },
+            {
+              "category": "totalYards",
+              "stat": "350"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "148"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "20-32"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "4.6"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "202"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "45"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "4.5"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "3-20"
+            },
+            {
+              "category": "turnovers",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "1"
+            },
+            {
+              "category": "interceptions",
+              "stat": "1"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "33:01"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "3"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "4"
+            },
+            {
+              "category": "sacks",
+              "stat": "3"
+            },
+            {
+              "category": "tackles",
+              "stat": "25"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "7"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "2"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "2"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "18"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 401874418,
+      "teams": [
+        {
+          "teamId": 256,
+          "team": "James Madison",
+          "conference": "Sun Belt",
+          "homeAway": "away",
+          "points": 31,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "18"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "6-13"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-1"
+            },
+            {
+              "category": "totalYards",
+              "stat": "357"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "198"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "13-22"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "9.0"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "159"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "40"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "4.0"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "7-74"
+            },
+            {
+              "category": "turnovers",
+              "stat": "3"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "1"
+            },
+            {
+              "category": "interceptions",
+              "stat": "2"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "29:29"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "10"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "11"
+            },
+            {
+              "category": "sacks",
+              "stat": "1"
+            },
+            {
+              "category": "tackles",
+              "stat": "33"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "4"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "1"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "14"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "7"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "2"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "11"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "1"
+            }
+          ]
+        },
+        {
+          "teamId": 221,
+          "team": "Pittsburgh",
+          "conference": "ACC",
+          "homeAway": "home",
+          "points": 17,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "17"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "4-16"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-3"
+            },
+            {
+              "category": "totalYards",
+              "stat": "299"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "228"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "18-40"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "5.7"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "71"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "29"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "2.4"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "10-74"
+            },
+            {
+              "category": "turnovers",
+              "stat": "1"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "interceptions",
+              "stat": "1"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "28:39"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "3"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "4"
+            },
+            {
+              "category": "sacks",
+              "stat": "2"
+            },
+            {
+              "category": "tackles",
+              "stat": "33"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "4"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "1"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "2"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "30"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "5"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "1"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "17"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "2"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "-4"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 401874419,
+      "teams": [
+        {
+          "teamId": 153,
+          "team": "North Carolina",
+          "conference": "ACC",
+          "homeAway": "home",
+          "points": 14,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "18"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "3-7"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-0"
+            },
+            {
+              "category": "totalYards",
+              "stat": "374"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "219"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "15-24"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "9.1"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "155"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "18"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "8.6"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "3-15"
+            },
+            {
+              "category": "turnovers",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "1"
+            },
+            {
+              "category": "interceptions",
+              "stat": "1"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "15:36"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "1"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "4"
+            },
+            {
+              "category": "sacks",
+              "stat": "1"
+            },
+            {
+              "category": "tackles",
+              "stat": "43"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "4"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "1"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "2"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "1"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "12"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "2"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "0"
+            }
+          ]
+        },
+        {
+          "teamId": 356,
+          "team": "Illinois",
+          "conference": "Big Ten",
+          "homeAway": "away",
+          "points": 35,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "28"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "9-14"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "2-2"
+            },
+            {
+              "category": "totalYards",
+              "stat": "483"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "226"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "19-24"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "9.4"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "257"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "56"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "4.6"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "5-30"
+            },
+            {
+              "category": "turnovers",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "interceptions",
+              "stat": "0"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "44:02"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "4"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "3"
+            },
+            {
+              "category": "sacks",
+              "stat": "0"
+            },
+            {
+              "category": "tackles",
+              "stat": "22"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "0"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "1"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "1"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "1"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "0"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "5"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "3"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "0"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 401874420,
+      "teams": [
+        {
+          "teamId": 2117,
+          "team": "Central Michigan",
+          "conference": "Mid-American",
+          "homeAway": "home",
+          "points": 24,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "21"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "8-15"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-2"
+            },
+            {
+              "category": "totalYards",
+              "stat": "351"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "103"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "10-19"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "5.4"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "248"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "47"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "5.3"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "4-25"
+            },
+            {
+              "category": "turnovers",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "1"
+            },
+            {
+              "category": "interceptions",
+              "stat": "1"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "34:40"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "4"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "2"
+            },
+            {
+              "category": "sacks",
+              "stat": "0"
+            },
+            {
+              "category": "tackles",
+              "stat": "27"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "1"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "2"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "1"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "-4"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "6"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "3"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "57"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "-4"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "3"
+            }
+          ]
+        },
+        {
+          "teamId": 276,
+          "team": "Marshall",
+          "conference": "Sun Belt",
+          "homeAway": "away",
+          "points": 41,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "18"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "4-10"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-1"
+            },
+            {
+              "category": "totalYards",
+              "stat": "404"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "170"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "13-19"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "8.9"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "234"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "33"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "7.1"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "4-41"
+            },
+            {
+              "category": "turnovers",
+              "stat": "1"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "interceptions",
+              "stat": "1"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "25:20"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "2"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "0"
+            },
+            {
+              "category": "sacks",
+              "stat": "3"
+            },
+            {
+              "category": "tackles",
+              "stat": "37"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "4"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "1"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "1"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "0"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "11"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "5"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "124"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "1"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 401874421,
       "teams": [
         {
@@ -540472,6 +541638,285 @@
             {
               "category": "rushingTDs",
               "stat": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 401874422,
+      "teams": [
+        {
+          "teamId": 135,
+          "team": "Minnesota",
+          "conference": "Big Ten",
+          "homeAway": "away",
+          "points": 3,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "13"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "3-13"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "0-0"
+            },
+            {
+              "category": "totalYards",
+              "stat": "184"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "122"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "13-27"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "4.5"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "62"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "29"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "2.1"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "5-27"
+            },
+            {
+              "category": "turnovers",
+              "stat": "3"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "1"
+            },
+            {
+              "category": "interceptions",
+              "stat": "2"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "28:35"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "6"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "2"
+            },
+            {
+              "category": "sacks",
+              "stat": "4"
+            },
+            {
+              "category": "tackles",
+              "stat": "44"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "7"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "1"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "0"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "3"
+            },
+            {
+              "category": "kickReturns",
+              "stat": "2"
+            },
+            {
+              "category": "kickReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "kickReturnYards",
+              "stat": "50"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "1"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "11"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "0"
+            }
+          ]
+        },
+        {
+          "teamId": 2116,
+          "team": "UCF",
+          "conference": "Big 12",
+          "homeAway": "home",
+          "points": 24,
+          "stats": [
+            {
+              "category": "firstDowns",
+              "stat": "17"
+            },
+            {
+              "category": "thirdDownEff",
+              "stat": "4-15"
+            },
+            {
+              "category": "fourthDownEff",
+              "stat": "1-2"
+            },
+            {
+              "category": "totalYards",
+              "stat": "379"
+            },
+            {
+              "category": "netPassingYards",
+              "stat": "249"
+            },
+            {
+              "category": "completionAttempts",
+              "stat": "15-30"
+            },
+            {
+              "category": "yardsPerPass",
+              "stat": "8.3"
+            },
+            {
+              "category": "rushingYards",
+              "stat": "130"
+            },
+            {
+              "category": "rushingAttempts",
+              "stat": "40"
+            },
+            {
+              "category": "yardsPerRushAttempt",
+              "stat": "3.3"
+            },
+            {
+              "category": "totalPenaltiesYards",
+              "stat": "6-50"
+            },
+            {
+              "category": "turnovers",
+              "stat": "0"
+            },
+            {
+              "category": "fumblesLost",
+              "stat": "0"
+            },
+            {
+              "category": "interceptions",
+              "stat": "0"
+            },
+            {
+              "category": "possessionTime",
+              "stat": "31:25"
+            },
+            {
+              "category": "passesDeflected",
+              "stat": "2"
+            },
+            {
+              "category": "qbHurries",
+              "stat": "4"
+            },
+            {
+              "category": "sacks",
+              "stat": "2"
+            },
+            {
+              "category": "tackles",
+              "stat": "27"
+            },
+            {
+              "category": "defensiveTDs",
+              "stat": "0"
+            },
+            {
+              "category": "tacklesForLoss",
+              "stat": "10"
+            },
+            {
+              "category": "totalFumbles",
+              "stat": "1"
+            },
+            {
+              "category": "fumblesRecovered",
+              "stat": "1"
+            },
+            {
+              "category": "passesIntercepted",
+              "stat": "2"
+            },
+            {
+              "category": "interceptionTDs",
+              "stat": "0"
+            },
+            {
+              "category": "interceptionYards",
+              "stat": "22"
+            },
+            {
+              "category": "kickingPoints",
+              "stat": "6"
+            },
+            {
+              "category": "passingTDs",
+              "stat": "2"
+            },
+            {
+              "category": "puntReturns",
+              "stat": "7"
+            },
+            {
+              "category": "puntReturnTDs",
+              "stat": "0"
+            },
+            {
+              "category": "puntReturnYards",
+              "stat": "40"
+            },
+            {
+              "category": "rushingTDs",
+              "stat": "1"
             }
           ]
         }
@@ -549060,17 +550505,17 @@
     ],
     "recencyFactor": 0.75,
     "priorGames": 12,
-    "gamesUsed": 7914,
-    "leaguePoints": 2.165,
+    "gamesUsed": 7919,
+    "leaguePoints": 2.166,
     "teams": [
       {
         "id": 2000,
         "name": "Abilene Christian",
-        "homeAdjustment": 0.827,
+        "homeAdjustment": 0.821,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.992,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.158,
+        "homeBoostPoints": 2.987,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.154,
         "homeGames": 27,
         "roadGames": 34,
         "effectiveHomeGames": 17.25,
@@ -549079,11 +550524,11 @@
       {
         "id": 2005,
         "name": "Air Force",
-        "homeAdjustment": 0.421,
+        "homeAdjustment": 0.418,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.587,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.752,
+        "homeBoostPoints": 2.584,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.75,
         "homeGames": 31,
         "roadGames": 26,
         "effectiveHomeGames": 19.2,
@@ -549092,11 +550537,11 @@
       {
         "id": 2006,
         "name": "Akron",
-        "homeAdjustment": -0.207,
+        "homeAdjustment": -0.155,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.959,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.124,
+        "homeBoostPoints": 2.011,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.177,
         "homeGames": 27,
         "roadGames": 33,
         "effectiveHomeGames": 17,
@@ -549105,10 +550550,10 @@
       {
         "id": 333,
         "name": "Alabama",
-        "homeAdjustment": -0.233,
+        "homeAdjustment": -0.235,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.933,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 1.931,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 4.098,
         "homeGames": 35,
         "roadGames": 26,
@@ -549118,11 +550563,11 @@
       {
         "id": 2010,
         "name": "Alabama A&M",
-        "homeAdjustment": 2.678,
+        "homeAdjustment": 2.683,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.843,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.009,
+        "homeBoostPoints": 4.849,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.015,
         "homeGames": 18,
         "roadGames": 22,
         "effectiveHomeGames": 11.22,
@@ -549131,11 +550576,11 @@
       {
         "id": 2011,
         "name": "Alabama State",
-        "homeAdjustment": -1.936,
+        "homeAdjustment": -1.944,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.229,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.395,
+        "homeBoostPoints": 0.222,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.388,
         "homeGames": 19,
         "roadGames": 20,
         "effectiveHomeGames": 11.35,
@@ -549144,11 +550589,11 @@
       {
         "id": 2016,
         "name": "Alcorn State",
-        "homeAdjustment": 0.975,
+        "homeAdjustment": 0.968,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.14,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.306,
+        "homeBoostPoints": 3.135,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.301,
         "homeGames": 21,
         "roadGames": 30,
         "effectiveHomeGames": 12.13,
@@ -549160,8 +550605,8 @@
         "homeAdjustment": -0.542,
         "roadAdjustment": 0,
         "homeBoostPoints": 1.624,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.789,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.791,
         "homeGames": 30,
         "roadGames": 29,
         "effectiveHomeGames": 18.06,
@@ -549170,10 +550615,10 @@
       {
         "id": 12,
         "name": "Arizona",
-        "homeAdjustment": 1.146,
+        "homeAdjustment": 1.144,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.311,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 3.31,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 5.477,
         "homeGames": 34,
         "roadGames": 26,
@@ -549183,11 +550628,11 @@
       {
         "id": 9,
         "name": "Arizona State",
-        "homeAdjustment": -1.19,
+        "homeAdjustment": -1.213,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.976,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.141,
+        "homeBoostPoints": 0.953,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.119,
         "homeGames": 33,
         "roadGames": 26,
         "effectiveHomeGames": 19.9,
@@ -549196,11 +550641,11 @@
       {
         "id": 8,
         "name": "Arkansas",
-        "homeAdjustment": -1.987,
+        "homeAdjustment": -1.993,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.178,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.343,
+        "homeBoostPoints": 0.173,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.339,
         "homeGames": 32,
         "roadGames": 22,
         "effectiveHomeGames": 19.62,
@@ -549209,11 +550654,11 @@
       {
         "id": 2032,
         "name": "Arkansas State",
-        "homeAdjustment": 0.669,
+        "homeAdjustment": 0.676,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.834,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5,
+        "homeBoostPoints": 2.842,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.009,
         "homeGames": 30,
         "roadGames": 29,
         "effectiveHomeGames": 18.3,
@@ -549222,11 +550667,11 @@
       {
         "id": 2029,
         "name": "Arkansas-Pine Bluff",
-        "homeAdjustment": -1.728,
+        "homeAdjustment": -1.723,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.438,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.603,
+        "homeBoostPoints": 0.444,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.61,
         "homeGames": 17,
         "roadGames": 26,
         "effectiveHomeGames": 10.38,
@@ -549235,11 +550680,11 @@
       {
         "id": 349,
         "name": "Army",
-        "homeAdjustment": -0.906,
+        "homeAdjustment": -0.914,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.259,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.425,
+        "homeBoostPoints": 1.252,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.418,
         "homeGames": 30,
         "roadGames": 23,
         "effectiveHomeGames": 18.12,
@@ -549250,9 +550695,9 @@
         "name": "Auburn",
         "homeAdjustment": -2.811,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.646,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.52,
+        "homeBoostPoints": -0.645,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.521,
         "homeGames": 36,
         "roadGames": 23,
         "effectiveHomeGames": 21.23,
@@ -549261,11 +550706,11 @@
       {
         "id": 2046,
         "name": "Austin Peay",
-        "homeAdjustment": 0.656,
+        "homeAdjustment": 0.657,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.821,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.987,
+        "homeBoostPoints": 2.824,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.99,
         "homeGames": 32,
         "roadGames": 30,
         "effectiveHomeGames": 20.55,
@@ -549274,11 +550719,11 @@
       {
         "id": 2050,
         "name": "Ball State",
-        "homeAdjustment": 1.468,
+        "homeAdjustment": 1.396,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.634,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.799,
+        "homeBoostPoints": 3.562,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.728,
         "homeGames": 27,
         "roadGames": 33,
         "effectiveHomeGames": 15.99,
@@ -549287,11 +550732,11 @@
       {
         "id": 239,
         "name": "Baylor",
-        "homeAdjustment": -1.029,
+        "homeAdjustment": -1.061,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.137,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.302,
+        "homeBoostPoints": 1.105,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.271,
         "homeGames": 33,
         "roadGames": 26,
         "effectiveHomeGames": 19.9,
@@ -549300,11 +550745,11 @@
       {
         "id": 2065,
         "name": "Bethune-Cookman",
-        "homeAdjustment": 1.666,
+        "homeAdjustment": 1.635,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.831,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.997,
+        "homeBoostPoints": 3.801,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.967,
         "homeGames": 20,
         "roadGames": 28,
         "effectiveHomeGames": 12.78,
@@ -549313,11 +550758,11 @@
       {
         "id": 68,
         "name": "Boise State",
-        "homeAdjustment": 0.827,
+        "homeAdjustment": 0.834,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.992,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.158,
+        "homeBoostPoints": 3,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.166,
         "homeGames": 34,
         "roadGames": 32,
         "effectiveHomeGames": 20.93,
@@ -549326,11 +550771,11 @@
       {
         "id": 103,
         "name": "Boston College",
-        "homeAdjustment": -0.827,
+        "homeAdjustment": -0.843,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.338,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.503,
+        "homeBoostPoints": 1.324,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.49,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 20.04,
@@ -549339,11 +550784,11 @@
       {
         "id": 189,
         "name": "Bowling Green",
-        "homeAdjustment": -2.419,
+        "homeAdjustment": -2.428,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.254,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.911,
+        "homeBoostPoints": -0.262,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.904,
         "homeGames": 29,
         "roadGames": 31,
         "effectiveHomeGames": 17.88,
@@ -549352,11 +550797,11 @@
       {
         "id": 225,
         "name": "Brown",
-        "homeAdjustment": 2.052,
+        "homeAdjustment": 2.048,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.217,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.383,
+        "homeBoostPoints": 4.214,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.381,
         "homeGames": 25,
         "roadGames": 25,
         "effectiveHomeGames": 15.25,
@@ -549365,11 +550810,11 @@
       {
         "id": 2803,
         "name": "Bryant",
-        "homeAdjustment": -0.193,
+        "homeAdjustment": -0.195,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.972,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.138,
+        "homeBoostPoints": 1.971,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.137,
         "homeGames": 23,
         "roadGames": 32,
         "effectiveHomeGames": 14.62,
@@ -549378,11 +550823,11 @@
       {
         "id": 2083,
         "name": "Bucknell",
-        "homeAdjustment": -1.673,
+        "homeAdjustment": -1.668,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.492,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.658,
+        "homeBoostPoints": 0.498,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.664,
         "homeGames": 27,
         "roadGames": 31,
         "effectiveHomeGames": 16.57,
@@ -549391,11 +550836,11 @@
       {
         "id": 2084,
         "name": "Buffalo",
-        "homeAdjustment": -1.489,
+        "homeAdjustment": -1.548,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.676,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.842,
+        "homeBoostPoints": 0.618,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.784,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.74,
@@ -549404,11 +550849,11 @@
       {
         "id": 2086,
         "name": "Butler",
-        "homeAdjustment": -0.091,
+        "homeAdjustment": -0.09,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.074,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.24,
+        "homeBoostPoints": 2.076,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.242,
         "homeGames": 21,
         "roadGames": 26,
         "effectiveHomeGames": 13.2,
@@ -549417,11 +550862,11 @@
       {
         "id": 252,
         "name": "BYU",
-        "homeAdjustment": 1.744,
+        "homeAdjustment": 1.706,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.909,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.074,
+        "homeBoostPoints": 3.872,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.038,
         "homeGames": 32,
         "roadGames": 28,
         "effectiveHomeGames": 20.3,
@@ -549430,11 +550875,11 @@
       {
         "id": 13,
         "name": "Cal Poly",
-        "homeAdjustment": -2.939,
+        "homeAdjustment": -2.935,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.773,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.392,
+        "homeBoostPoints": -0.769,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.397,
         "homeGames": 23,
         "roadGames": 30,
         "effectiveHomeGames": 13.94,
@@ -549443,11 +550888,11 @@
       {
         "id": 25,
         "name": "California",
-        "homeAdjustment": 1.912,
+        "homeAdjustment": 1.903,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.078,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.243,
+        "homeBoostPoints": 4.069,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.235,
         "homeGames": 33,
         "roadGames": 28,
         "effectiveHomeGames": 20.18,
@@ -549459,8 +550904,8 @@
         "homeAdjustment": -1.286,
         "roadAdjustment": 0,
         "homeBoostPoints": 0.88,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.045,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.046,
         "homeGames": 26,
         "roadGames": 32,
         "effectiveHomeGames": 16.14,
@@ -549469,11 +550914,11 @@
       {
         "id": 2110,
         "name": "Central Arkansas",
-        "homeAdjustment": -1.946,
+        "homeAdjustment": -1.942,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.219,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.385,
+        "homeBoostPoints": 0.225,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.391,
         "homeGames": 25,
         "roadGames": 31,
         "effectiveHomeGames": 15.25,
@@ -549482,11 +550927,11 @@
       {
         "id": 2115,
         "name": "Central Connecticut",
-        "homeAdjustment": 1.761,
+        "homeAdjustment": 1.759,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.926,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.092,
+        "homeBoostPoints": 3.925,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.091,
         "homeGames": 24,
         "roadGames": 31,
         "effectiveHomeGames": 14.58,
@@ -549495,11 +550940,11 @@
       {
         "id": 2117,
         "name": "Central Michigan",
-        "homeAdjustment": 2.199,
+        "homeAdjustment": 2.617,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.365,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.53,
+        "homeBoostPoints": 4.784,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.95,
         "homeGames": 28,
         "roadGames": 30,
         "effectiveHomeGames": 17.13,
@@ -549508,11 +550953,11 @@
       {
         "id": 2127,
         "name": "Charleston Southern",
-        "homeAdjustment": -1.34,
+        "homeAdjustment": -1.332,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.825,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.991,
+        "homeBoostPoints": 0.834,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3,
         "homeGames": 24,
         "roadGames": 31,
         "effectiveHomeGames": 14.94,
@@ -549521,11 +550966,11 @@
       {
         "id": 2429,
         "name": "Charlotte",
-        "homeAdjustment": -3.389,
+        "homeAdjustment": -3.401,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.223,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 0.942,
+        "homeBoostPoints": -1.235,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 0.931,
         "homeGames": 30,
         "roadGames": 29,
         "effectiveHomeGames": 18.3,
@@ -549536,9 +550981,9 @@
         "name": "Chattanooga",
         "homeAdjustment": -0.041,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.124,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.289,
+        "homeBoostPoints": 2.125,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.291,
         "homeGames": 25,
         "roadGames": 35,
         "effectiveHomeGames": 15.25,
@@ -549550,8 +550995,8 @@
         "homeAdjustment": -0.559,
         "roadAdjustment": 0,
         "homeBoostPoints": 1.607,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.772,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.773,
         "homeGames": 1,
         "roadGames": 6,
         "effectiveHomeGames": 1,
@@ -549560,11 +551005,11 @@
       {
         "id": 2132,
         "name": "Cincinnati",
-        "homeAdjustment": 2.498,
+        "homeAdjustment": 2.484,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.663,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.828,
+        "homeBoostPoints": 4.65,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.816,
         "homeGames": 33,
         "roadGames": 25,
         "effectiveHomeGames": 20.48,
@@ -549573,11 +551018,11 @@
       {
         "id": 228,
         "name": "Clemson",
-        "homeAdjustment": -2.327,
+        "homeAdjustment": -2.359,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.162,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.004,
+        "homeBoostPoints": -0.193,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.973,
         "homeGames": 35,
         "roadGames": 24,
         "effectiveHomeGames": 21.36,
@@ -549586,11 +551031,11 @@
       {
         "id": 324,
         "name": "Coastal Carolina",
-        "homeAdjustment": -0.829,
+        "homeAdjustment": -0.864,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.337,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.502,
+        "homeBoostPoints": 1.302,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.468,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 18.62,
@@ -549599,11 +551044,11 @@
       {
         "id": 2142,
         "name": "Colgate",
-        "homeAdjustment": 0.81,
+        "homeAdjustment": 0.836,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.975,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.141,
+        "homeBoostPoints": 3.002,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.169,
         "homeGames": 25,
         "roadGames": 33,
         "effectiveHomeGames": 15.69,
@@ -549612,11 +551057,11 @@
       {
         "id": 38,
         "name": "Colorado",
-        "homeAdjustment": 3.873,
+        "homeAdjustment": 3.916,
         "roadAdjustment": 0,
-        "homeBoostPoints": 6.039,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 8.204,
+        "homeBoostPoints": 6.082,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 8.248,
         "homeGames": 31,
         "roadGames": 28,
         "effectiveHomeGames": 19.05,
@@ -549625,10 +551070,10 @@
       {
         "id": 36,
         "name": "Colorado State",
-        "homeAdjustment": 1.169,
+        "homeAdjustment": 1.167,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.334,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 3.333,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 5.499,
         "homeGames": 33,
         "roadGames": 27,
@@ -549638,11 +551083,11 @@
       {
         "id": 171,
         "name": "Columbia",
-        "homeAdjustment": -1.305,
+        "homeAdjustment": -1.307,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.86,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.026,
+        "homeBoostPoints": 0.859,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.025,
         "homeGames": 25,
         "roadGames": 25,
         "effectiveHomeGames": 15.25,
@@ -549651,11 +551096,11 @@
       {
         "id": 172,
         "name": "Cornell",
-        "homeAdjustment": -0.368,
+        "homeAdjustment": -0.365,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.798,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.963,
+        "homeBoostPoints": 1.801,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.968,
         "homeGames": 25,
         "roadGames": 25,
         "effectiveHomeGames": 15.25,
@@ -549664,11 +551109,11 @@
       {
         "id": 159,
         "name": "Dartmouth",
-        "homeAdjustment": 1.973,
+        "homeAdjustment": 1.975,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.138,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.303,
+        "homeBoostPoints": 4.141,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.307,
         "homeGames": 25,
         "roadGames": 25,
         "effectiveHomeGames": 15.25,
@@ -549677,11 +551122,11 @@
       {
         "id": 2166,
         "name": "Davidson",
-        "homeAdjustment": 0.953,
+        "homeAdjustment": 0.949,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.118,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.283,
+        "homeBoostPoints": 3.116,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.282,
         "homeGames": 23,
         "roadGames": 26,
         "effectiveHomeGames": 14.95,
@@ -549692,9 +551137,9 @@
         "name": "Dayton",
         "homeAdjustment": 0.421,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.586,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.752,
+        "homeBoostPoints": 2.587,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.753,
         "homeGames": 21,
         "roadGames": 28,
         "effectiveHomeGames": 12.77,
@@ -549703,11 +551148,11 @@
       {
         "id": 48,
         "name": "Delaware",
-        "homeAdjustment": 2.06,
+        "homeAdjustment": 2.084,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.226,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.391,
+        "homeBoostPoints": 4.25,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.416,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 19.61,
@@ -549716,11 +551161,11 @@
       {
         "id": 2169,
         "name": "Delaware State",
-        "homeAdjustment": -1.146,
+        "homeAdjustment": -1.145,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.019,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.185,
+        "homeBoostPoints": 1.021,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.187,
         "homeGames": 20,
         "roadGames": 28,
         "effectiveHomeGames": 11.91,
@@ -549729,11 +551174,11 @@
       {
         "id": 2181,
         "name": "Drake",
-        "homeAdjustment": -1.865,
+        "homeAdjustment": -1.868,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.3,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.466,
+        "homeBoostPoints": 0.298,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.465,
         "homeGames": 20,
         "roadGames": 32,
         "effectiveHomeGames": 12.2,
@@ -549742,11 +551187,11 @@
       {
         "id": 150,
         "name": "Duke",
-        "homeAdjustment": -0.113,
+        "homeAdjustment": -0.202,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.052,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.218,
+        "homeBoostPoints": 1.964,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.13,
         "homeGames": 31,
         "roadGames": 28,
         "effectiveHomeGames": 18.73,
@@ -549758,8 +551203,8 @@
         "homeAdjustment": 0.751,
         "roadAdjustment": 0,
         "homeBoostPoints": 2.917,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.082,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.083,
         "homeGames": 20,
         "roadGames": 32,
         "effectiveHomeGames": 12.53,
@@ -549768,11 +551213,11 @@
       {
         "id": 151,
         "name": "East Carolina",
-        "homeAdjustment": -0.459,
+        "homeAdjustment": -0.464,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.706,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.872,
+        "homeBoostPoints": 1.702,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.868,
         "homeGames": 31,
         "roadGames": 28,
         "effectiveHomeGames": 18.62,
@@ -549781,11 +551226,11 @@
       {
         "id": 2193,
         "name": "East Tennessee State",
-        "homeAdjustment": -0.106,
+        "homeAdjustment": -0.057,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.059,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.225,
+        "homeBoostPoints": 2.109,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.275,
         "homeGames": 25,
         "roadGames": 29,
         "effectiveHomeGames": 16.27,
@@ -549794,11 +551239,11 @@
       {
         "id": 2837,
         "name": "East Texas A&M",
-        "homeAdjustment": -1.417,
+        "homeAdjustment": -1.415,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.748,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.914,
+        "homeBoostPoints": 0.751,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.918,
         "homeGames": 24,
         "roadGames": 32,
         "effectiveHomeGames": 15.08,
@@ -549807,11 +551252,11 @@
       {
         "id": 2197,
         "name": "Eastern Illinois",
-        "homeAdjustment": -0.264,
+        "homeAdjustment": -0.239,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.902,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.067,
+        "homeBoostPoints": 1.927,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.094,
         "homeGames": 26,
         "roadGames": 31,
         "effectiveHomeGames": 16,
@@ -549820,11 +551265,11 @@
       {
         "id": 2198,
         "name": "Eastern Kentucky",
-        "homeAdjustment": 1.682,
+        "homeAdjustment": 1.683,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.847,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.012,
+        "homeBoostPoints": 3.849,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.015,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.2,
@@ -549833,11 +551278,11 @@
       {
         "id": 2199,
         "name": "Eastern Michigan",
-        "homeAdjustment": -1.2,
+        "homeAdjustment": -1.169,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.966,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.131,
+        "homeBoostPoints": 0.997,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.164,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 17.73,
@@ -549848,9 +551293,9 @@
         "name": "Eastern Washington",
         "homeAdjustment": 1.444,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.609,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.775,
+        "homeBoostPoints": 3.61,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.777,
         "homeGames": 27,
         "roadGames": 30,
         "effectiveHomeGames": 16.82,
@@ -549859,11 +551304,11 @@
       {
         "id": 2210,
         "name": "Elon",
-        "homeAdjustment": 1.624,
+        "homeAdjustment": 1.627,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.79,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.955,
+        "homeBoostPoints": 3.793,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.959,
         "homeGames": 26,
         "roadGames": 32,
         "effectiveHomeGames": 15.82,
@@ -549872,11 +551317,11 @@
       {
         "id": 57,
         "name": "Florida",
-        "homeAdjustment": 0.214,
+        "homeAdjustment": 0.216,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.38,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.545,
+        "homeBoostPoints": 2.382,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.548,
         "homeGames": 32,
         "roadGames": 23,
         "effectiveHomeGames": 19.18,
@@ -549885,11 +551330,11 @@
       {
         "id": 50,
         "name": "Florida A&M",
-        "homeAdjustment": -1.197,
+        "homeAdjustment": -1.189,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.969,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.134,
+        "homeBoostPoints": 0.977,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.143,
         "homeGames": 21,
         "roadGames": 23,
         "effectiveHomeGames": 13.34,
@@ -549898,11 +551343,11 @@
       {
         "id": 2226,
         "name": "Florida Atlantic",
-        "homeAdjustment": 0.281,
+        "homeAdjustment": 0.274,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.446,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.612,
+        "homeBoostPoints": 2.441,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.607,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 19.3,
@@ -549911,11 +551356,11 @@
       {
         "id": 2229,
         "name": "Florida International",
-        "homeAdjustment": -0.382,
+        "homeAdjustment": -0.384,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.784,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.949,
+        "homeBoostPoints": 1.782,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.948,
         "homeGames": 24,
         "roadGames": 29,
         "effectiveHomeGames": 14.93,
@@ -549924,11 +551369,11 @@
       {
         "id": 52,
         "name": "Florida State",
-        "homeAdjustment": 0.804,
+        "homeAdjustment": 0.829,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.97,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.135,
+        "homeBoostPoints": 2.995,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.161,
         "homeGames": 34,
         "roadGames": 23,
         "effectiveHomeGames": 20.93,
@@ -549937,11 +551382,11 @@
       {
         "id": 2230,
         "name": "Fordham",
-        "homeAdjustment": -0.633,
+        "homeAdjustment": -0.65,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.533,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.698,
+        "homeBoostPoints": 1.517,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.683,
         "homeGames": 26,
         "roadGames": 33,
         "effectiveHomeGames": 16.25,
@@ -549950,11 +551395,11 @@
       {
         "id": 278,
         "name": "Fresno State",
-        "homeAdjustment": -1.549,
+        "homeAdjustment": -1.563,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.617,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.782,
+        "homeBoostPoints": 0.603,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.769,
         "homeGames": 30,
         "roadGames": 31,
         "effectiveHomeGames": 18.3,
@@ -549963,11 +551408,11 @@
       {
         "id": 231,
         "name": "Furman",
-        "homeAdjustment": -0.925,
+        "homeAdjustment": -0.921,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.241,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.406,
+        "homeBoostPoints": 1.245,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.411,
         "homeGames": 27,
         "roadGames": 32,
         "effectiveHomeGames": 16.43,
@@ -549976,11 +551421,11 @@
       {
         "id": 2241,
         "name": "Gardner-Webb",
-        "homeAdjustment": -3.87,
+        "homeAdjustment": -3.903,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.705,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 0.461,
+        "homeBoostPoints": -1.736,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 0.43,
         "homeGames": 22,
         "roadGames": 38,
         "effectiveHomeGames": 13.62,
@@ -549989,11 +551434,11 @@
       {
         "id": 46,
         "name": "Georgetown",
-        "homeAdjustment": 0.162,
+        "homeAdjustment": 0.165,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.327,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.493,
+        "homeBoostPoints": 2.331,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.497,
         "homeGames": 29,
         "roadGames": 25,
         "effectiveHomeGames": 17.3,
@@ -550002,11 +551447,11 @@
       {
         "id": 61,
         "name": "Georgia",
-        "homeAdjustment": -3.438,
+        "homeAdjustment": -3.435,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.272,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 0.893,
+        "homeBoostPoints": -1.269,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 0.897,
         "homeGames": 33,
         "roadGames": 19,
         "effectiveHomeGames": 20.48,
@@ -550015,11 +551460,11 @@
       {
         "id": 290,
         "name": "Georgia Southern",
-        "homeAdjustment": 2.679,
+        "homeAdjustment": 2.758,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.844,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.009,
+        "homeBoostPoints": 4.924,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.09,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 19.3,
@@ -550028,11 +551473,11 @@
       {
         "id": 2247,
         "name": "Georgia State",
-        "homeAdjustment": -1.569,
+        "homeAdjustment": -1.635,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.596,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.761,
+        "homeBoostPoints": 0.531,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.697,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.3,
@@ -550041,11 +551486,11 @@
       {
         "id": 59,
         "name": "Georgia Tech",
-        "homeAdjustment": -0.981,
+        "homeAdjustment": -0.97,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.184,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.35,
+        "homeBoostPoints": 1.196,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.362,
         "homeGames": 29,
         "roadGames": 26,
         "effectiveHomeGames": 18.43,
@@ -550054,10 +551499,10 @@
       {
         "id": 2755,
         "name": "Grambling",
-        "homeAdjustment": 1.924,
+        "homeAdjustment": 1.923,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.09,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 4.089,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 6.255,
         "homeGames": 17,
         "roadGames": 20,
@@ -550067,11 +551512,11 @@
       {
         "id": 2261,
         "name": "Hampton",
-        "homeAdjustment": -1.472,
+        "homeAdjustment": -1.476,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.694,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.859,
+        "homeBoostPoints": 0.69,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.856,
         "homeGames": 24,
         "roadGames": 25,
         "effectiveHomeGames": 14.25,
@@ -550080,11 +551525,11 @@
       {
         "id": 108,
         "name": "Harvard",
-        "homeAdjustment": 1.559,
+        "homeAdjustment": 1.549,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.724,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.89,
+        "homeBoostPoints": 3.715,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.881,
         "homeGames": 26,
         "roadGames": 24,
         "effectiveHomeGames": 15.24,
@@ -550093,11 +551538,11 @@
       {
         "id": 62,
         "name": "Hawai'i",
-        "homeAdjustment": 2.757,
+        "homeAdjustment": 2.745,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.922,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.088,
+        "homeBoostPoints": 4.911,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.078,
         "homeGames": 35,
         "roadGames": 28,
         "effectiveHomeGames": 21.11,
@@ -550106,11 +551551,11 @@
       {
         "id": 107,
         "name": "Holy Cross",
-        "homeAdjustment": -1.048,
+        "homeAdjustment": -1.043,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.118,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.283,
+        "homeBoostPoints": 1.123,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.289,
         "homeGames": 25,
         "roadGames": 33,
         "effectiveHomeGames": 15.4,
@@ -550119,11 +551564,11 @@
       {
         "id": 248,
         "name": "Houston",
-        "homeAdjustment": -0.947,
+        "homeAdjustment": -0.912,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.218,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.383,
+        "homeBoostPoints": 1.254,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.42,
         "homeGames": 31,
         "roadGames": 28,
         "effectiveHomeGames": 18.73,
@@ -550132,11 +551577,11 @@
       {
         "id": 2277,
         "name": "Houston Christian",
-        "homeAdjustment": -0.068,
+        "homeAdjustment": -0.065,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.097,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.263,
+        "homeBoostPoints": 2.101,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.268,
         "homeGames": 23,
         "roadGames": 31,
         "effectiveHomeGames": 13.83,
@@ -550145,11 +551590,11 @@
       {
         "id": 47,
         "name": "Howard",
-        "homeAdjustment": 0.774,
+        "homeAdjustment": 0.77,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.939,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.104,
+        "homeBoostPoints": 2.936,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.102,
         "homeGames": 15,
         "roadGames": 29,
         "effectiveHomeGames": 9.21,
@@ -550158,11 +551603,11 @@
       {
         "id": 70,
         "name": "Idaho",
-        "homeAdjustment": -1.745,
+        "homeAdjustment": -1.749,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.42,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.586,
+        "homeBoostPoints": 0.417,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.583,
         "homeGames": 29,
         "roadGames": 34,
         "effectiveHomeGames": 17.99,
@@ -550171,11 +551616,11 @@
       {
         "id": 304,
         "name": "Idaho State",
-        "homeAdjustment": 0.318,
+        "homeAdjustment": 0.313,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.483,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.649,
+        "homeBoostPoints": 2.479,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.645,
         "homeGames": 26,
         "roadGames": 31,
         "effectiveHomeGames": 16.5,
@@ -550184,11 +551629,11 @@
       {
         "id": 356,
         "name": "Illinois",
-        "homeAdjustment": 0.544,
+        "homeAdjustment": -0.026,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.709,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.875,
+        "homeBoostPoints": 2.14,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.306,
         "homeGames": 35,
         "roadGames": 24,
         "effectiveHomeGames": 21.36,
@@ -550197,11 +551642,11 @@
       {
         "id": 2287,
         "name": "Illinois State",
-        "homeAdjustment": -3.556,
+        "homeAdjustment": -3.561,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.39,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 0.775,
+        "homeBoostPoints": -1.395,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 0.772,
         "homeGames": 29,
         "roadGames": 35,
         "effectiveHomeGames": 17.3,
@@ -550210,11 +551655,11 @@
       {
         "id": 2916,
         "name": "Incarnate Word",
-        "homeAdjustment": 1.315,
+        "homeAdjustment": 1.317,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.48,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.646,
+        "homeBoostPoints": 3.483,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.65,
         "homeGames": 28,
         "roadGames": 33,
         "effectiveHomeGames": 17.27,
@@ -550223,11 +551668,11 @@
       {
         "id": 84,
         "name": "Indiana",
-        "homeAdjustment": -1.501,
+        "homeAdjustment": -1.528,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.664,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.829,
+        "homeBoostPoints": 0.638,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.804,
         "homeGames": 36,
         "roadGames": 24,
         "effectiveHomeGames": 22.5,
@@ -550236,11 +551681,11 @@
       {
         "id": 282,
         "name": "Indiana State",
-        "homeAdjustment": -1.556,
+        "homeAdjustment": -1.545,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.609,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.774,
+        "homeBoostPoints": 0.621,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.787,
         "homeGames": 28,
         "roadGames": 29,
         "effectiveHomeGames": 17.13,
@@ -550249,11 +551694,11 @@
       {
         "id": 2294,
         "name": "Iowa",
-        "homeAdjustment": -0.871,
+        "homeAdjustment": -0.863,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.294,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.459,
+        "homeBoostPoints": 1.303,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.469,
         "homeGames": 35,
         "roadGames": 25,
         "effectiveHomeGames": 21.36,
@@ -550262,11 +551707,11 @@
       {
         "id": 66,
         "name": "Iowa State",
-        "homeAdjustment": 3.394,
+        "homeAdjustment": 3.357,
         "roadAdjustment": 0,
-        "homeBoostPoints": 5.56,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.725,
+        "homeBoostPoints": 5.523,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.689,
         "homeGames": 34,
         "roadGames": 25,
         "effectiveHomeGames": 20.61,
@@ -550275,11 +551720,11 @@
       {
         "id": 2296,
         "name": "Jackson State",
-        "homeAdjustment": 0.269,
+        "homeAdjustment": 0.266,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.434,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.599,
+        "homeBoostPoints": 2.432,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.598,
         "homeGames": 21,
         "roadGames": 24,
         "effectiveHomeGames": 12.08,
@@ -550288,11 +551733,11 @@
       {
         "id": 55,
         "name": "Jacksonville State",
-        "homeAdjustment": 1.152,
+        "homeAdjustment": 1.175,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.317,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.482,
+        "homeBoostPoints": 3.341,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.507,
         "homeGames": 29,
         "roadGames": 30,
         "effectiveHomeGames": 18.23,
@@ -550301,11 +551746,11 @@
       {
         "id": 256,
         "name": "James Madison",
-        "homeAdjustment": 0.521,
+        "homeAdjustment": 0.472,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.686,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.852,
+        "homeBoostPoints": 2.638,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.804,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 19.05,
@@ -550314,11 +551759,11 @@
       {
         "id": 2305,
         "name": "Kansas",
-        "homeAdjustment": 0.61,
+        "homeAdjustment": 0.655,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.776,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.941,
+        "homeBoostPoints": 2.821,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.987,
         "homeGames": 26,
         "roadGames": 27,
         "effectiveHomeGames": 16.1,
@@ -550327,11 +551772,11 @@
       {
         "id": 2306,
         "name": "Kansas State",
-        "homeAdjustment": 0.564,
+        "homeAdjustment": 0.563,
         "roadAdjustment": 0,
         "homeBoostPoints": 2.729,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.894,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.896,
         "homeGames": 33,
         "roadGames": 26,
         "effectiveHomeGames": 20.04,
@@ -550340,11 +551785,11 @@
       {
         "id": 338,
         "name": "Kennesaw State",
-        "homeAdjustment": -1.043,
+        "homeAdjustment": -1.04,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.123,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.288,
+        "homeBoostPoints": 1.126,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.292,
         "homeGames": 26,
         "roadGames": 28,
         "effectiveHomeGames": 16.62,
@@ -550353,11 +551798,11 @@
       {
         "id": 2309,
         "name": "Kent State",
-        "homeAdjustment": 0.889,
+        "homeAdjustment": 0.869,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.055,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.22,
+        "homeBoostPoints": 3.035,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.201,
         "homeGames": 25,
         "roadGames": 35,
         "effectiveHomeGames": 15.25,
@@ -550366,11 +551811,11 @@
       {
         "id": 96,
         "name": "Kentucky",
-        "homeAdjustment": 1.437,
+        "homeAdjustment": 1.434,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.603,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.768,
+        "homeBoostPoints": 3.6,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.766,
         "homeGames": 37,
         "roadGames": 23,
         "effectiveHomeGames": 22.23,
@@ -550379,11 +551824,11 @@
       {
         "id": 322,
         "name": "Lafayette",
-        "homeAdjustment": -0.705,
+        "homeAdjustment": -0.7,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.461,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.626,
+        "homeBoostPoints": 1.466,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.632,
         "homeGames": 27,
         "roadGames": 31,
         "effectiveHomeGames": 16.32,
@@ -550392,11 +551837,11 @@
       {
         "id": 2320,
         "name": "Lamar",
-        "homeAdjustment": -0.158,
+        "homeAdjustment": -0.164,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.008,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.173,
+        "homeBoostPoints": 2.002,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.168,
         "homeGames": 29,
         "roadGames": 30,
         "effectiveHomeGames": 18.57,
@@ -550405,11 +551850,11 @@
       {
         "id": 2329,
         "name": "Lehigh",
-        "homeAdjustment": 0.538,
+        "homeAdjustment": 0.531,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.703,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.868,
+        "homeBoostPoints": 2.697,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.863,
         "homeGames": 29,
         "roadGames": 32,
         "effectiveHomeGames": 18.32,
@@ -550418,11 +551863,11 @@
       {
         "id": 2335,
         "name": "Liberty",
-        "homeAdjustment": -0.377,
+        "homeAdjustment": -0.4,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.788,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.953,
+        "homeBoostPoints": 1.767,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.933,
         "homeGames": 33,
         "roadGames": 28,
         "effectiveHomeGames": 20.15,
@@ -550431,11 +551876,11 @@
       {
         "id": 2815,
         "name": "Lindenwood",
-        "homeAdjustment": 1.205,
+        "homeAdjustment": 1.209,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.371,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.536,
+        "homeBoostPoints": 3.376,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.542,
         "homeGames": 22,
         "roadGames": 28,
         "effectiveHomeGames": 14.45,
@@ -550444,11 +551889,11 @@
       {
         "id": 2341,
         "name": "Long Island University",
-        "homeAdjustment": -0.461,
+        "homeAdjustment": -0.481,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.704,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.869,
+        "homeBoostPoints": 1.685,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.851,
         "homeGames": 18,
         "roadGames": 35,
         "effectiveHomeGames": 11.6,
@@ -550457,11 +551902,11 @@
       {
         "id": 309,
         "name": "Louisiana",
-        "homeAdjustment": 0.739,
+        "homeAdjustment": 0.748,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.904,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.069,
+        "homeBoostPoints": 2.914,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.08,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 18.87,
@@ -550470,11 +551915,11 @@
       {
         "id": 2348,
         "name": "Louisiana Tech",
-        "homeAdjustment": 2.911,
+        "homeAdjustment": 2.899,
         "roadAdjustment": 0,
-        "homeBoostPoints": 5.077,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.242,
+        "homeBoostPoints": 5.065,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.231,
         "homeGames": 29,
         "roadGames": 31,
         "effectiveHomeGames": 17.99,
@@ -550483,11 +551928,11 @@
       {
         "id": 97,
         "name": "Louisville",
-        "homeAdjustment": 2.575,
+        "homeAdjustment": 2.6,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.741,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.906,
+        "homeBoostPoints": 4.766,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.932,
         "homeGames": 33,
         "roadGames": 24,
         "effectiveHomeGames": 20.23,
@@ -550496,11 +551941,11 @@
       {
         "id": 99,
         "name": "LSU",
-        "homeAdjustment": 0.241,
+        "homeAdjustment": 0.238,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.407,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.572,
+        "homeBoostPoints": 2.405,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.571,
         "homeGames": 35,
         "roadGames": 22,
         "effectiveHomeGames": 21.36,
@@ -550509,11 +551954,11 @@
       {
         "id": 311,
         "name": "Maine",
-        "homeAdjustment": -1.638,
+        "homeAdjustment": -1.646,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.527,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.693,
+        "homeBoostPoints": 0.52,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.686,
         "homeGames": 25,
         "roadGames": 32,
         "effectiveHomeGames": 15.25,
@@ -550524,9 +551969,9 @@
         "name": "Marist",
         "homeAdjustment": -2.198,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.033,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.132,
+        "homeBoostPoints": -0.032,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.134,
         "homeGames": 27,
         "roadGames": 29,
         "effectiveHomeGames": 16.32,
@@ -550535,11 +551980,11 @@
       {
         "id": 276,
         "name": "Marshall",
-        "homeAdjustment": 1.242,
+        "homeAdjustment": 0.83,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.407,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.572,
+        "homeBoostPoints": 2.997,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.163,
         "homeGames": 30,
         "roadGames": 31,
         "effectiveHomeGames": 18.3,
@@ -550548,11 +551993,11 @@
       {
         "id": 120,
         "name": "Maryland",
-        "homeAdjustment": -1.831,
+        "homeAdjustment": -1.79,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.335,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.5,
+        "homeBoostPoints": 0.377,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.543,
         "homeGames": 35,
         "roadGames": 24,
         "effectiveHomeGames": 21.36,
@@ -550561,11 +552006,11 @@
       {
         "id": 113,
         "name": "Massachusetts",
-        "homeAdjustment": -3.145,
+        "homeAdjustment": -3.158,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.979,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.186,
+        "homeBoostPoints": -0.992,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.174,
         "homeGames": 29,
         "roadGames": 31,
         "effectiveHomeGames": 17.99,
@@ -550576,9 +552021,9 @@
         "name": "McNeese",
         "homeAdjustment": 1.917,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.082,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.247,
+        "homeBoostPoints": 4.083,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.249,
         "homeGames": 25,
         "roadGames": 30,
         "effectiveHomeGames": 15.25,
@@ -550587,11 +552032,11 @@
       {
         "id": 235,
         "name": "Memphis",
-        "homeAdjustment": -0.811,
+        "homeAdjustment": -0.796,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.354,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.52,
+        "homeBoostPoints": 1.37,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.536,
         "homeGames": 32,
         "roadGames": 27,
         "effectiveHomeGames": 19.18,
@@ -550600,11 +552045,11 @@
       {
         "id": 2382,
         "name": "Mercer",
-        "homeAdjustment": -1.508,
+        "homeAdjustment": -1.507,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.657,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.822,
+        "homeBoostPoints": 0.659,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.825,
         "homeGames": 31,
         "roadGames": 32,
         "effectiveHomeGames": 19.55,
@@ -550613,11 +552058,11 @@
       {
         "id": 2385,
         "name": "Mercyhurst",
-        "homeAdjustment": -0.078,
+        "homeAdjustment": -0.076,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.087,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.252,
+        "homeBoostPoints": 2.09,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.256,
         "homeGames": 9,
         "roadGames": 21,
         "effectiveHomeGames": 7.31,
@@ -550626,11 +552071,11 @@
       {
         "id": 2771,
         "name": "Merrimack",
-        "homeAdjustment": -3.257,
+        "homeAdjustment": -3.254,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.092,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.074,
+        "homeBoostPoints": -1.087,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.079,
         "homeGames": 23,
         "roadGames": 31,
         "effectiveHomeGames": 14.08,
@@ -550639,11 +552084,11 @@
       {
         "id": 2390,
         "name": "Miami",
-        "homeAdjustment": -2.58,
+        "homeAdjustment": -2.571,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.415,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.751,
+        "homeBoostPoints": -0.405,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.761,
         "homeGames": 36,
         "roadGames": 26,
         "effectiveHomeGames": 22.54,
@@ -550652,11 +552097,11 @@
       {
         "id": 193,
         "name": "Miami (OH)",
-        "homeAdjustment": 0.515,
+        "homeAdjustment": 0.534,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.68,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.846,
+        "homeBoostPoints": 2.701,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.867,
         "homeGames": 28,
         "roadGames": 30,
         "effectiveHomeGames": 17.57,
@@ -550665,11 +552110,11 @@
       {
         "id": 130,
         "name": "Michigan",
-        "homeAdjustment": 0.941,
+        "homeAdjustment": 0.966,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.106,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.271,
+        "homeBoostPoints": 3.132,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.299,
         "homeGames": 37,
         "roadGames": 22,
         "effectiveHomeGames": 22.48,
@@ -550678,11 +552123,11 @@
       {
         "id": 127,
         "name": "Michigan State",
-        "homeAdjustment": -1.301,
+        "homeAdjustment": -1.249,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.864,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.03,
+        "homeBoostPoints": 0.917,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.083,
         "homeGames": 33,
         "roadGames": 25,
         "effectiveHomeGames": 20.18,
@@ -550691,11 +552136,11 @@
       {
         "id": 2393,
         "name": "Middle Tennessee",
-        "homeAdjustment": -0.617,
+        "homeAdjustment": -0.663,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.548,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.714,
+        "homeBoostPoints": 1.503,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.669,
         "homeGames": 29,
         "roadGames": 30,
         "effectiveHomeGames": 17.99,
@@ -550704,11 +552149,11 @@
       {
         "id": 135,
         "name": "Minnesota",
-        "homeAdjustment": 1.87,
+        "homeAdjustment": 2.291,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.035,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.201,
+        "homeBoostPoints": 4.458,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.624,
         "homeGames": 35,
         "roadGames": 24,
         "effectiveHomeGames": 21.36,
@@ -550717,11 +552162,11 @@
       {
         "id": 344,
         "name": "Mississippi State",
-        "homeAdjustment": -0.934,
+        "homeAdjustment": -0.894,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.231,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.397,
+        "homeBoostPoints": 1.272,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.438,
         "homeGames": 36,
         "roadGames": 24,
         "effectiveHomeGames": 21.78,
@@ -550730,11 +552175,11 @@
       {
         "id": 2400,
         "name": "Mississippi Valley State",
-        "homeAdjustment": 0.158,
+        "homeAdjustment": 0.17,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.324,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.489,
+        "homeBoostPoints": 2.337,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.503,
         "homeGames": 21,
         "roadGames": 30,
         "effectiveHomeGames": 12.95,
@@ -550743,11 +552188,11 @@
       {
         "id": 142,
         "name": "Missouri",
-        "homeAdjustment": 0.748,
+        "homeAdjustment": 0.745,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.913,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.079,
+        "homeBoostPoints": 2.911,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.077,
         "homeGames": 36,
         "roadGames": 23,
         "effectiveHomeGames": 22.11,
@@ -550756,11 +552201,11 @@
       {
         "id": 2623,
         "name": "Missouri State",
-        "homeAdjustment": 0.835,
+        "homeAdjustment": 0.895,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.166,
+        "homeBoostPoints": 3.061,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.227,
         "homeGames": 27,
         "roadGames": 31,
         "effectiveHomeGames": 17,
@@ -550769,11 +552214,11 @@
       {
         "id": 2405,
         "name": "Monmouth",
-        "homeAdjustment": -1.393,
+        "homeAdjustment": -1.387,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.772,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.937,
+        "homeBoostPoints": 0.779,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.945,
         "homeGames": 28,
         "roadGames": 30,
         "effectiveHomeGames": 17.13,
@@ -550782,11 +552227,11 @@
       {
         "id": 149,
         "name": "Montana",
-        "homeAdjustment": 2.052,
+        "homeAdjustment": 2.053,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.217,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.383,
+        "homeBoostPoints": 4.219,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.385,
         "homeGames": 40,
         "roadGames": 28,
         "effectiveHomeGames": 24.84,
@@ -550795,11 +552240,11 @@
       {
         "id": 147,
         "name": "Montana State",
-        "homeAdjustment": 2.01,
+        "homeAdjustment": 2.008,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.176,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.341,
+        "homeBoostPoints": 4.174,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.34,
         "homeGames": 43,
         "roadGames": 27,
         "effectiveHomeGames": 27.05,
@@ -550810,9 +552255,9 @@
         "name": "Morehead State",
         "homeAdjustment": -0.088,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.077,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.242,
+        "homeBoostPoints": 2.078,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.244,
         "homeGames": 20,
         "roadGames": 30,
         "effectiveHomeGames": 12.2,
@@ -550821,11 +552266,11 @@
       {
         "id": 2415,
         "name": "Morgan State",
-        "homeAdjustment": -2.438,
+        "homeAdjustment": -2.443,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.273,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.893,
+        "homeBoostPoints": -0.277,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.89,
         "homeGames": 19,
         "roadGames": 31,
         "effectiveHomeGames": 11.45,
@@ -550834,11 +552279,11 @@
       {
         "id": 93,
         "name": "Murray State",
-        "homeAdjustment": -0.231,
+        "homeAdjustment": -0.244,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.934,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.1,
+        "homeBoostPoints": 1.922,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.088,
         "homeGames": 27,
         "roadGames": 31,
         "effectiveHomeGames": 16.82,
@@ -550847,11 +552292,11 @@
       {
         "id": 2426,
         "name": "Navy",
-        "homeAdjustment": -1.364,
+        "homeAdjustment": -1.361,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.802,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.967,
+        "homeBoostPoints": 0.805,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.971,
         "homeGames": 27,
         "roadGames": 24,
         "effectiveHomeGames": 16.43,
@@ -550860,11 +552305,11 @@
       {
         "id": 152,
         "name": "NC State",
-        "homeAdjustment": 1.328,
+        "homeAdjustment": 1.36,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.493,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.658,
+        "homeBoostPoints": 3.526,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.693,
         "homeGames": 35,
         "roadGames": 24,
         "effectiveHomeGames": 21.36,
@@ -550873,11 +552318,11 @@
       {
         "id": 158,
         "name": "Nebraska",
-        "homeAdjustment": 1.779,
+        "homeAdjustment": 1.716,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.944,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.11,
+        "homeBoostPoints": 3.882,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.048,
         "homeGames": 35,
         "roadGames": 23,
         "effectiveHomeGames": 21.36,
@@ -550886,11 +552331,11 @@
       {
         "id": 2440,
         "name": "Nevada",
-        "homeAdjustment": -0.023,
+        "homeAdjustment": -0.035,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.142,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.307,
+        "homeBoostPoints": 2.131,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.298,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 18.87,
@@ -550899,11 +552344,11 @@
       {
         "id": 160,
         "name": "New Hampshire",
-        "homeAdjustment": -1.026,
+        "homeAdjustment": -1.023,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.139,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.304,
+        "homeBoostPoints": 1.143,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.309,
         "homeGames": 28,
         "roadGames": 34,
         "effectiveHomeGames": 17.13,
@@ -550912,11 +552357,11 @@
       {
         "id": 2441,
         "name": "New Haven",
-        "homeAdjustment": 0.09,
+        "homeAdjustment": 0.085,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.255,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.42,
+        "homeBoostPoints": 2.251,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.417,
         "homeGames": 6,
         "roadGames": 13,
         "effectiveHomeGames": 5.75,
@@ -550925,11 +552370,11 @@
       {
         "id": 167,
         "name": "New Mexico",
-        "homeAdjustment": -0.227,
+        "homeAdjustment": -0.277,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.938,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.104,
+        "homeBoostPoints": 1.89,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.056,
         "homeGames": 30,
         "roadGames": 31,
         "effectiveHomeGames": 18.74,
@@ -550938,11 +552383,11 @@
       {
         "id": 166,
         "name": "New Mexico State",
-        "homeAdjustment": 0.797,
+        "homeAdjustment": 0.791,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.962,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.127,
+        "homeBoostPoints": 2.957,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.123,
         "homeGames": 30,
         "roadGames": 31,
         "effectiveHomeGames": 18.3,
@@ -550951,11 +552396,11 @@
       {
         "id": 2447,
         "name": "Nicholls",
-        "homeAdjustment": 1.096,
+        "homeAdjustment": 1.092,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.261,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.426,
+        "homeBoostPoints": 3.258,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.424,
         "homeGames": 26,
         "roadGames": 33,
         "effectiveHomeGames": 16.25,
@@ -550964,11 +552409,11 @@
       {
         "id": 2450,
         "name": "Norfolk State",
-        "homeAdjustment": -0.728,
+        "homeAdjustment": -0.73,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.438,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.603,
+        "homeBoostPoints": 1.436,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.602,
         "homeGames": 19,
         "roadGames": 29,
         "effectiveHomeGames": 11.1,
@@ -550979,9 +552424,9 @@
         "name": "North Alabama",
         "homeAdjustment": 0.428,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.593,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.758,
+        "homeBoostPoints": 2.595,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.761,
         "homeGames": 24,
         "roadGames": 28,
         "effectiveHomeGames": 15.43,
@@ -550990,11 +552435,11 @@
       {
         "id": 153,
         "name": "North Carolina",
-        "homeAdjustment": 0.316,
+        "homeAdjustment": 0.782,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.481,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.647,
+        "homeBoostPoints": 2.948,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.114,
         "homeGames": 32,
         "roadGames": 26,
         "effectiveHomeGames": 19.29,
@@ -551003,11 +552448,11 @@
       {
         "id": 2448,
         "name": "North Carolina A&T",
-        "homeAdjustment": -1.816,
+        "homeAdjustment": -1.825,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.349,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.515,
+        "homeBoostPoints": 0.341,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.507,
         "homeGames": 26,
         "roadGames": 29,
         "effectiveHomeGames": 16.44,
@@ -551016,11 +552461,11 @@
       {
         "id": 2428,
         "name": "North Carolina Central",
-        "homeAdjustment": -0.459,
+        "homeAdjustment": -0.476,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.706,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.871,
+        "homeBoostPoints": 1.69,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.856,
         "homeGames": 19,
         "roadGames": 28,
         "effectiveHomeGames": 12.57,
@@ -551029,11 +552474,11 @@
       {
         "id": 155,
         "name": "North Dakota",
-        "homeAdjustment": 3.263,
+        "homeAdjustment": 3.265,
         "roadAdjustment": 0,
-        "homeBoostPoints": 5.428,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.594,
+        "homeBoostPoints": 5.431,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.597,
         "homeGames": 32,
         "roadGames": 32,
         "effectiveHomeGames": 19.97,
@@ -551042,11 +552487,11 @@
       {
         "id": 2449,
         "name": "North Dakota State",
-        "homeAdjustment": 0.428,
+        "homeAdjustment": 0.441,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.594,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.759,
+        "homeBoostPoints": 2.607,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.774,
         "homeGames": 38,
         "roadGames": 31,
         "effectiveHomeGames": 22.11,
@@ -551055,11 +552500,11 @@
       {
         "id": 249,
         "name": "North Texas",
-        "homeAdjustment": 2.993,
+        "homeAdjustment": 3.005,
         "roadAdjustment": 0,
-        "homeBoostPoints": 5.159,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.324,
+        "homeBoostPoints": 5.171,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.337,
         "homeGames": 31,
         "roadGames": 32,
         "effectiveHomeGames": 19.05,
@@ -551068,10 +552513,10 @@
       {
         "id": 2464,
         "name": "Northern Arizona",
-        "homeAdjustment": -0.124,
+        "homeAdjustment": -0.126,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.041,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 2.04,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 4.206,
         "homeGames": 27,
         "roadGames": 33,
@@ -551081,11 +552526,11 @@
       {
         "id": 2458,
         "name": "Northern Colorado",
-        "homeAdjustment": 0.974,
+        "homeAdjustment": 0.978,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.139,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.305,
+        "homeBoostPoints": 3.144,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.31,
         "homeGames": 24,
         "roadGames": 32,
         "effectiveHomeGames": 14.5,
@@ -551094,11 +552539,11 @@
       {
         "id": 2459,
         "name": "Northern Illinois",
-        "homeAdjustment": -3.496,
+        "homeAdjustment": -3.515,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.331,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 0.834,
+        "homeBoostPoints": -1.349,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 0.817,
         "homeGames": 29,
         "roadGames": 31,
         "effectiveHomeGames": 17.3,
@@ -551107,11 +552552,11 @@
       {
         "id": 2460,
         "name": "Northern Iowa",
-        "homeAdjustment": 2.694,
+        "homeAdjustment": 2.689,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.859,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.025,
+        "homeBoostPoints": 4.855,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.021,
         "homeGames": 27,
         "roadGames": 30,
         "effectiveHomeGames": 16.32,
@@ -551120,11 +552565,11 @@
       {
         "id": 77,
         "name": "Northwestern",
-        "homeAdjustment": 1.079,
+        "homeAdjustment": 1.231,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.244,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.409,
+        "homeBoostPoints": 3.397,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.563,
         "homeGames": 24,
         "roadGames": 25,
         "effectiveHomeGames": 15.18,
@@ -551133,11 +552578,11 @@
       {
         "id": 2466,
         "name": "Northwestern State",
-        "homeAdjustment": -3.379,
+        "homeAdjustment": -3.385,
         "roadAdjustment": 0,
-        "homeBoostPoints": -1.214,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 0.951,
+        "homeBoostPoints": -1.218,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 0.948,
         "homeGames": 24,
         "roadGames": 32,
         "effectiveHomeGames": 14.94,
@@ -551146,11 +552591,11 @@
       {
         "id": 87,
         "name": "Notre Dame",
-        "homeAdjustment": -2.19,
+        "homeAdjustment": -2.17,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.025,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.14,
+        "homeBoostPoints": -0.004,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.162,
         "homeGames": 32,
         "roadGames": 21,
         "effectiveHomeGames": 19.62,
@@ -551159,11 +552604,11 @@
       {
         "id": 195,
         "name": "Ohio",
-        "homeAdjustment": 1.442,
+        "homeAdjustment": 1.397,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.607,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.773,
+        "homeBoostPoints": 3.563,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.729,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.3,
@@ -551172,11 +552617,11 @@
       {
         "id": 194,
         "name": "Ohio State",
-        "homeAdjustment": -1.698,
+        "homeAdjustment": -1.667,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.467,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.632,
+        "homeBoostPoints": 0.499,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.665,
         "homeGames": 37,
         "roadGames": 23,
         "effectiveHomeGames": 22.38,
@@ -551185,11 +552630,11 @@
       {
         "id": 201,
         "name": "Oklahoma",
-        "homeAdjustment": 0.538,
+        "homeAdjustment": 0.533,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.703,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.869,
+        "homeBoostPoints": 2.699,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.865,
         "homeGames": 33,
         "roadGames": 23,
         "effectiveHomeGames": 20.37,
@@ -551198,11 +552643,11 @@
       {
         "id": 197,
         "name": "Oklahoma State",
-        "homeAdjustment": -0.231,
+        "homeAdjustment": -0.188,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.934,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.1,
+        "homeBoostPoints": 1.979,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.145,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 19.79,
@@ -551211,11 +552656,11 @@
       {
         "id": 295,
         "name": "Old Dominion",
-        "homeAdjustment": -1.304,
+        "homeAdjustment": -1.232,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.861,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.027,
+        "homeBoostPoints": 0.934,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.101,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.3,
@@ -551224,11 +552669,11 @@
       {
         "id": 145,
         "name": "Ole Miss",
-        "homeAdjustment": -0.078,
+        "homeAdjustment": -0.069,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.087,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.253,
+        "homeBoostPoints": 2.097,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.263,
         "homeGames": 37,
         "roadGames": 23,
         "effectiveHomeGames": 22.86,
@@ -551237,11 +552682,11 @@
       {
         "id": 2483,
         "name": "Oregon",
-        "homeAdjustment": -1.771,
+        "homeAdjustment": -1.832,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.394,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.56,
+        "homeBoostPoints": 0.334,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.5,
         "homeGames": 35,
         "roadGames": 25,
         "effectiveHomeGames": 21.79,
@@ -551250,11 +552695,11 @@
       {
         "id": 204,
         "name": "Oregon State",
-        "homeAdjustment": 1.513,
+        "homeAdjustment": 1.516,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.678,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.844,
+        "homeBoostPoints": 3.682,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.849,
         "homeGames": 32,
         "roadGames": 27,
         "effectiveHomeGames": 19.62,
@@ -551263,11 +552708,11 @@
       {
         "id": 213,
         "name": "Penn State",
-        "homeAdjustment": 1.126,
+        "homeAdjustment": 1.119,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.291,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.456,
+        "homeBoostPoints": 3.285,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.451,
         "homeGames": 36,
         "roadGames": 24,
         "effectiveHomeGames": 21.92,
@@ -551276,11 +552721,11 @@
       {
         "id": 219,
         "name": "Pennsylvania",
-        "homeAdjustment": -2.584,
+        "homeAdjustment": -2.583,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.418,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.747,
+        "homeBoostPoints": -0.417,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.75,
         "homeGames": 25,
         "roadGames": 25,
         "effectiveHomeGames": 15.25,
@@ -551289,11 +552734,11 @@
       {
         "id": 221,
         "name": "Pittsburgh",
-        "homeAdjustment": 3.164,
+        "homeAdjustment": 3.279,
         "roadAdjustment": 0,
-        "homeBoostPoints": 5.329,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.495,
+        "homeBoostPoints": 5.445,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.611,
         "homeGames": 34,
         "roadGames": 25,
         "effectiveHomeGames": 20.93,
@@ -551302,11 +552747,11 @@
       {
         "id": 2502,
         "name": "Portland State",
-        "homeAdjustment": -1.939,
+        "homeAdjustment": -1.943,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.227,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.392,
+        "homeBoostPoints": 0.223,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.389,
         "homeGames": 22,
         "roadGames": 33,
         "effectiveHomeGames": 13.95,
@@ -551315,11 +552760,11 @@
       {
         "id": 2504,
         "name": "Prairie View A&M",
-        "homeAdjustment": -0.776,
+        "homeAdjustment": -0.778,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.39,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.555,
+        "homeBoostPoints": 1.388,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.554,
         "homeGames": 25,
         "roadGames": 30,
         "effectiveHomeGames": 15.83,
@@ -551328,11 +552773,11 @@
       {
         "id": 2506,
         "name": "Presbyterian",
-        "homeAdjustment": 1.494,
+        "homeAdjustment": 1.495,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.659,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.825,
+        "homeBoostPoints": 3.661,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.827,
         "homeGames": 21,
         "roadGames": 29,
         "effectiveHomeGames": 12.77,
@@ -551341,11 +552786,11 @@
       {
         "id": 163,
         "name": "Princeton",
-        "homeAdjustment": -0.119,
+        "homeAdjustment": -0.123,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.046,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.212,
+        "homeBoostPoints": 2.043,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.21,
         "homeGames": 25,
         "roadGames": 25,
         "effectiveHomeGames": 15.25,
@@ -551354,11 +552799,11 @@
       {
         "id": 2509,
         "name": "Purdue",
-        "homeAdjustment": 0.023,
+        "homeAdjustment": -0.058,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.188,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.354,
+        "homeBoostPoints": 2.108,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.274,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 20.48,
@@ -551367,11 +552812,11 @@
       {
         "id": 227,
         "name": "Rhode Island",
-        "homeAdjustment": -0.26,
+        "homeAdjustment": -0.263,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.906,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.071,
+        "homeBoostPoints": 1.903,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.069,
         "homeGames": 28,
         "roadGames": 33,
         "effectiveHomeGames": 17.13,
@@ -551380,11 +552825,11 @@
       {
         "id": 242,
         "name": "Rice",
-        "homeAdjustment": 0.376,
+        "homeAdjustment": 0.375,
         "roadAdjustment": 0,
         "homeBoostPoints": 2.541,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.706,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.707,
         "homeGames": 32,
         "roadGames": 28,
         "effectiveHomeGames": 19.48,
@@ -551393,11 +552838,11 @@
       {
         "id": 257,
         "name": "Richmond",
-        "homeAdjustment": 0.757,
+        "homeAdjustment": 0.755,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.923,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.088,
+        "homeBoostPoints": 2.921,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.087,
         "homeGames": 31,
         "roadGames": 32,
         "effectiveHomeGames": 18.54,
@@ -551406,11 +552851,11 @@
       {
         "id": 2523,
         "name": "Robert Morris",
-        "homeAdjustment": -0.578,
+        "homeAdjustment": -0.564,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.587,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.752,
+        "homeBoostPoints": 1.602,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.768,
         "homeGames": 25,
         "roadGames": 29,
         "effectiveHomeGames": 15.07,
@@ -551419,11 +552864,11 @@
       {
         "id": 164,
         "name": "Rutgers",
-        "homeAdjustment": -1.262,
+        "homeAdjustment": -1.26,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.903,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.069,
+        "homeBoostPoints": 0.906,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.072,
         "homeGames": 34,
         "roadGames": 26,
         "effectiveHomeGames": 21.04,
@@ -551432,11 +552877,11 @@
       {
         "id": 16,
         "name": "Sacramento State",
-        "homeAdjustment": -0.52,
+        "homeAdjustment": -0.483,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.645,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.811,
+        "homeBoostPoints": 1.683,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.849,
         "homeGames": 29,
         "roadGames": 33,
         "effectiveHomeGames": 17.64,
@@ -551445,11 +552890,11 @@
       {
         "id": 2529,
         "name": "Sacred Heart",
-        "homeAdjustment": -0.932,
+        "homeAdjustment": -0.929,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.234,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.399,
+        "homeBoostPoints": 1.238,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.404,
         "homeGames": 25,
         "roadGames": 29,
         "effectiveHomeGames": 15.25,
@@ -551461,8 +552906,8 @@
         "homeAdjustment": 0.341,
         "roadAdjustment": 0,
         "homeBoostPoints": 2.507,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.672,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.673,
         "homeGames": 15,
         "roadGames": 28,
         "effectiveHomeGames": 8.07,
@@ -551471,11 +552916,11 @@
       {
         "id": 2534,
         "name": "Sam Houston",
-        "homeAdjustment": -1.072,
+        "homeAdjustment": -1.077,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.093,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.259,
+        "homeBoostPoints": 1.09,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.256,
         "homeGames": 20,
         "roadGames": 28,
         "effectiveHomeGames": 12.19,
@@ -551484,10 +552929,10 @@
       {
         "id": 2535,
         "name": "Samford",
-        "homeAdjustment": -2.378,
+        "homeAdjustment": -2.379,
         "roadAdjustment": 0,
         "homeBoostPoints": -0.213,
-        "roadBoostPoints": -2.165,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 1.953,
         "homeGames": 27,
         "roadGames": 30,
@@ -551497,10 +552942,10 @@
       {
         "id": 301,
         "name": "San Diego",
-        "homeAdjustment": 1.87,
+        "homeAdjustment": 1.868,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.035,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 4.034,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 6.201,
         "homeGames": 24,
         "roadGames": 28,
@@ -551510,11 +552955,11 @@
       {
         "id": 21,
         "name": "San Diego State",
-        "homeAdjustment": 2.817,
+        "homeAdjustment": 2.839,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.983,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.148,
+        "homeBoostPoints": 5.005,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.171,
         "homeGames": 32,
         "roadGames": 29,
         "effectiveHomeGames": 19.04,
@@ -551523,10 +552968,10 @@
       {
         "id": 23,
         "name": "San José State",
-        "homeAdjustment": 0.334,
+        "homeAdjustment": 0.333,
         "roadAdjustment": 0,
         "homeBoostPoints": 2.499,
-        "roadBoostPoints": -2.165,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 4.665,
         "homeGames": 32,
         "roadGames": 28,
@@ -551536,11 +552981,11 @@
       {
         "id": 2545,
         "name": "SE Louisiana",
-        "homeAdjustment": -0.422,
+        "homeAdjustment": -0.433,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.744,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.909,
+        "homeBoostPoints": 1.734,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.9,
         "homeGames": 28,
         "roadGames": 33,
         "effectiveHomeGames": 16.88,
@@ -551549,11 +552994,11 @@
       {
         "id": 2567,
         "name": "SMU",
-        "homeAdjustment": 1.444,
+        "homeAdjustment": 1.467,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.609,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.775,
+        "homeBoostPoints": 3.633,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.799,
         "homeGames": 32,
         "roadGames": 30,
         "effectiveHomeGames": 19.87,
@@ -551562,11 +553007,11 @@
       {
         "id": 6,
         "name": "South Alabama",
-        "homeAdjustment": -0.762,
+        "homeAdjustment": -0.79,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.403,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.569,
+        "homeBoostPoints": 1.376,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.542,
         "homeGames": 30,
         "roadGames": 31,
         "effectiveHomeGames": 18.3,
@@ -551575,11 +553020,11 @@
       {
         "id": 2579,
         "name": "South Carolina",
-        "homeAdjustment": -1.008,
+        "homeAdjustment": -1.004,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.157,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.323,
+        "homeBoostPoints": 1.162,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.328,
         "homeGames": 35,
         "roadGames": 23,
         "effectiveHomeGames": 21.36,
@@ -551588,11 +553033,11 @@
       {
         "id": 2569,
         "name": "South Carolina State",
-        "homeAdjustment": 0.089,
+        "homeAdjustment": 0.085,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.254,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.419,
+        "homeBoostPoints": 2.251,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.417,
         "homeGames": 20,
         "roadGames": 29,
         "effectiveHomeGames": 12.2,
@@ -551601,11 +553046,11 @@
       {
         "id": 233,
         "name": "South Dakota",
-        "homeAdjustment": 1.496,
+        "homeAdjustment": 1.499,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.662,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.827,
+        "homeBoostPoints": 3.665,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.832,
         "homeGames": 34,
         "roadGames": 33,
         "effectiveHomeGames": 21.14,
@@ -551614,11 +553059,11 @@
       {
         "id": 2571,
         "name": "South Dakota State",
-        "homeAdjustment": -1.361,
+        "homeAdjustment": -1.368,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.804,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.969,
+        "homeBoostPoints": 0.799,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.965,
         "homeGames": 42,
         "roadGames": 27,
         "effectiveHomeGames": 26.16,
@@ -551627,11 +553072,11 @@
       {
         "id": 58,
         "name": "South Florida",
-        "homeAdjustment": 1.075,
+        "homeAdjustment": 1.079,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.24,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.406,
+        "homeBoostPoints": 3.245,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.411,
         "homeGames": 29,
         "roadGames": 29,
         "effectiveHomeGames": 18.43,
@@ -551640,10 +553085,10 @@
       {
         "id": 2546,
         "name": "Southeast Missouri State",
-        "homeAdjustment": -1.14,
+        "homeAdjustment": -1.141,
         "roadAdjustment": 0,
         "homeBoostPoints": 1.025,
-        "roadBoostPoints": -2.165,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 3.191,
         "homeGames": 26,
         "roadGames": 33,
@@ -551653,11 +553098,11 @@
       {
         "id": 2582,
         "name": "Southern",
-        "homeAdjustment": -0.636,
+        "homeAdjustment": -0.635,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.529,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.694,
+        "homeBoostPoints": 1.531,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.697,
         "homeGames": 20,
         "roadGames": 25,
         "effectiveHomeGames": 12.06,
@@ -551666,11 +553111,11 @@
       {
         "id": 79,
         "name": "Southern Illinois",
-        "homeAdjustment": -0.486,
+        "homeAdjustment": -0.517,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.68,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.845,
+        "homeBoostPoints": 1.649,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.815,
         "homeGames": 26,
         "roadGames": 33,
         "effectiveHomeGames": 15.49,
@@ -551679,11 +553124,11 @@
       {
         "id": 2572,
         "name": "Southern Miss",
-        "homeAdjustment": 0.12,
+        "homeAdjustment": 0.122,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.285,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.451,
+        "homeBoostPoints": 2.288,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.454,
         "homeGames": 31,
         "roadGames": 29,
         "effectiveHomeGames": 19.05,
@@ -551692,11 +553137,11 @@
       {
         "id": 253,
         "name": "Southern Utah",
-        "homeAdjustment": 1.905,
+        "homeAdjustment": 1.904,
         "roadAdjustment": 0,
         "homeBoostPoints": 4.071,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.236,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.237,
         "homeGames": 25,
         "roadGames": 31,
         "effectiveHomeGames": 16.27,
@@ -551708,8 +553153,8 @@
         "homeAdjustment": 3.435,
         "roadAdjustment": 0,
         "homeBoostPoints": 5.601,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.766,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.767,
         "homeGames": 23,
         "roadGames": 27,
         "effectiveHomeGames": 14.52,
@@ -551718,11 +553163,11 @@
       {
         "id": 24,
         "name": "Stanford",
-        "homeAdjustment": -0.075,
+        "homeAdjustment": -0.083,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.091,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.256,
+        "homeBoostPoints": 2.084,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.25,
         "homeGames": 31,
         "roadGames": 29,
         "effectiveHomeGames": 18.73,
@@ -551731,11 +553176,11 @@
       {
         "id": 2617,
         "name": "Stephen F. Austin",
-        "homeAdjustment": 2.083,
+        "homeAdjustment": 2.079,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.248,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.414,
+        "homeBoostPoints": 4.245,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.411,
         "homeGames": 27,
         "roadGames": 30,
         "effectiveHomeGames": 17.69,
@@ -551744,11 +553189,11 @@
       {
         "id": 56,
         "name": "Stetson",
-        "homeAdjustment": -0.146,
+        "homeAdjustment": -0.15,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.02,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.185,
+        "homeBoostPoints": 2.016,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.182,
         "homeGames": 21,
         "roadGames": 26,
         "effectiveHomeGames": 12.71,
@@ -551757,11 +553202,11 @@
       {
         "id": 284,
         "name": "Stonehill",
-        "homeAdjustment": -0.594,
+        "homeAdjustment": -0.58,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.571,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.737,
+        "homeBoostPoints": 1.586,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.753,
         "homeGames": 22,
         "roadGames": 29,
         "effectiveHomeGames": 13.95,
@@ -551770,11 +553215,11 @@
       {
         "id": 2619,
         "name": "Stony Brook",
-        "homeAdjustment": 0.911,
+        "homeAdjustment": 0.921,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.076,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.241,
+        "homeBoostPoints": 3.088,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.254,
         "homeGames": 27,
         "roadGames": 30,
         "effectiveHomeGames": 16.57,
@@ -551783,11 +553228,11 @@
       {
         "id": 183,
         "name": "Syracuse",
-        "homeAdjustment": -1.022,
+        "homeAdjustment": -0.986,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.144,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.309,
+        "homeBoostPoints": 1.181,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.347,
         "homeGames": 32,
         "roadGames": 26,
         "effectiveHomeGames": 19.18,
@@ -551796,11 +553241,11 @@
       {
         "id": 2627,
         "name": "Tarleton State",
-        "homeAdjustment": -0.657,
+        "homeAdjustment": -0.655,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.509,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.674,
+        "homeBoostPoints": 1.511,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.677,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 20.89,
@@ -551809,11 +553254,11 @@
       {
         "id": 2628,
         "name": "TCU",
-        "homeAdjustment": 0.176,
+        "homeAdjustment": 0.213,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.342,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.507,
+        "homeBoostPoints": 2.379,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.545,
         "homeGames": 32,
         "roadGames": 26,
         "effectiveHomeGames": 19.73,
@@ -551822,11 +553267,11 @@
       {
         "id": 218,
         "name": "Temple",
-        "homeAdjustment": -1.558,
+        "homeAdjustment": -1.555,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.607,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.773,
+        "homeBoostPoints": 0.611,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.777,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 20.04,
@@ -551835,11 +553280,11 @@
       {
         "id": 2633,
         "name": "Tennessee",
-        "homeAdjustment": 0.526,
+        "homeAdjustment": 0.527,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.691,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.857,
+        "homeBoostPoints": 2.693,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.859,
         "homeGames": 36,
         "roadGames": 23,
         "effectiveHomeGames": 22.36,
@@ -551848,11 +553293,11 @@
       {
         "id": 2634,
         "name": "Tennessee State",
-        "homeAdjustment": -0.371,
+        "homeAdjustment": -0.376,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.794,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.96,
+        "homeBoostPoints": 1.791,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.957,
         "homeGames": 27,
         "roadGames": 27,
         "effectiveHomeGames": 17.77,
@@ -551861,11 +553306,11 @@
       {
         "id": 2635,
         "name": "Tennessee Tech",
-        "homeAdjustment": 0.16,
+        "homeAdjustment": 0.162,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.325,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.491,
+        "homeBoostPoints": 2.328,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.495,
         "homeGames": 29,
         "roadGames": 31,
         "effectiveHomeGames": 18.75,
@@ -551877,8 +553322,8 @@
         "homeAdjustment": 0.951,
         "roadAdjustment": 0,
         "homeBoostPoints": 3.117,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.282,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.284,
         "homeGames": 35,
         "roadGames": 22,
         "effectiveHomeGames": 21.75,
@@ -551887,11 +553332,11 @@
       {
         "id": 245,
         "name": "Texas A&M",
-        "homeAdjustment": 1.901,
+        "homeAdjustment": 1.909,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.066,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.232,
+        "homeBoostPoints": 4.075,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.241,
         "homeGames": 36,
         "roadGames": 22,
         "effectiveHomeGames": 22.11,
@@ -551900,11 +553345,11 @@
       {
         "id": 2640,
         "name": "Texas Southern",
-        "homeAdjustment": 1.03,
+        "homeAdjustment": 1.036,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.195,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.361,
+        "homeBoostPoints": 3.202,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.368,
         "homeGames": 22,
         "roadGames": 28,
         "effectiveHomeGames": 14.64,
@@ -551913,11 +553358,11 @@
       {
         "id": 326,
         "name": "Texas State",
-        "homeAdjustment": -0.518,
+        "homeAdjustment": -0.508,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.647,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.812,
+        "homeBoostPoints": 1.658,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.824,
         "homeGames": 32,
         "roadGames": 27,
         "effectiveHomeGames": 19.87,
@@ -551926,11 +553371,11 @@
       {
         "id": 2641,
         "name": "Texas Tech",
-        "homeAdjustment": -1.505,
+        "homeAdjustment": -1.497,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.66,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.826,
+        "homeBoostPoints": 0.67,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.836,
         "homeGames": 34,
         "roadGames": 27,
         "effectiveHomeGames": 20.93,
@@ -551939,11 +553384,11 @@
       {
         "id": 2643,
         "name": "The Citadel",
-        "homeAdjustment": -2.494,
+        "homeAdjustment": -2.502,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.328,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.837,
+        "homeBoostPoints": -0.336,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.83,
         "homeGames": 24,
         "roadGames": 31,
         "effectiveHomeGames": 14.94,
@@ -551952,11 +553397,11 @@
       {
         "id": 2649,
         "name": "Toledo",
-        "homeAdjustment": 2.2,
+        "homeAdjustment": 2.198,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.366,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.531,
+        "homeBoostPoints": 4.364,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.53,
         "homeGames": 31,
         "roadGames": 29,
         "effectiveHomeGames": 19.3,
@@ -551965,10 +553410,10 @@
       {
         "id": 119,
         "name": "Towson",
-        "homeAdjustment": -3.446,
+        "homeAdjustment": -3.447,
         "roadAdjustment": 0,
         "homeBoostPoints": -1.281,
-        "roadBoostPoints": -2.165,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 0.885,
         "homeGames": 25,
         "roadGames": 33,
@@ -551978,11 +553423,11 @@
       {
         "id": 2653,
         "name": "Troy",
-        "homeAdjustment": -1.985,
+        "homeAdjustment": -1.988,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.181,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.346,
+        "homeBoostPoints": 0.178,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.344,
         "homeGames": 32,
         "roadGames": 31,
         "effectiveHomeGames": 19.04,
@@ -551991,11 +553436,11 @@
       {
         "id": 2655,
         "name": "Tulane",
-        "homeAdjustment": 0.744,
+        "homeAdjustment": 0.764,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.909,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.075,
+        "homeBoostPoints": 2.93,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.097,
         "homeGames": 35,
         "roadGames": 30,
         "effectiveHomeGames": 20.53,
@@ -552004,11 +553449,11 @@
       {
         "id": 202,
         "name": "Tulsa",
-        "homeAdjustment": 1.121,
+        "homeAdjustment": 1.127,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.287,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.452,
+        "homeBoostPoints": 3.293,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.459,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.3,
@@ -552017,11 +553462,11 @@
       {
         "id": 5,
         "name": "UAB",
-        "homeAdjustment": 2.717,
+        "homeAdjustment": 2.682,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.883,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.048,
+        "homeBoostPoints": 4.848,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.014,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.3,
@@ -552030,11 +553475,11 @@
       {
         "id": 399,
         "name": "UAlbany",
-        "homeAdjustment": -0.463,
+        "homeAdjustment": -0.458,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.702,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.868,
+        "homeBoostPoints": 1.708,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.874,
         "homeGames": 27,
         "roadGames": 36,
         "effectiveHomeGames": 16.43,
@@ -552043,11 +553488,11 @@
       {
         "id": 302,
         "name": "UC Davis",
-        "homeAdjustment": 1.323,
+        "homeAdjustment": 1.324,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.488,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.653,
+        "homeBoostPoints": 3.49,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.656,
         "homeGames": 30,
         "roadGames": 31,
         "effectiveHomeGames": 18.88,
@@ -552056,11 +553501,11 @@
       {
         "id": 2116,
         "name": "UCF",
-        "homeAdjustment": 2.124,
+        "homeAdjustment": 1.706,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.29,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.455,
+        "homeBoostPoints": 3.873,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.039,
         "homeGames": 34,
         "roadGames": 27,
         "effectiveHomeGames": 20.93,
@@ -552069,11 +553514,11 @@
       {
         "id": 26,
         "name": "UCLA",
-        "homeAdjustment": -3.022,
+        "homeAdjustment": -2.943,
         "roadAdjustment": 0,
-        "homeBoostPoints": -0.856,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 1.309,
+        "homeBoostPoints": -0.777,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 1.389,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 19.94,
@@ -552082,11 +553527,11 @@
       {
         "id": 41,
         "name": "UConn",
-        "homeAdjustment": 0.357,
+        "homeAdjustment": 0.331,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.523,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.688,
+        "homeBoostPoints": 2.497,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.663,
         "homeGames": 32,
         "roadGames": 29,
         "effectiveHomeGames": 19.87,
@@ -552095,11 +553540,11 @@
       {
         "id": 2433,
         "name": "UL Monroe",
-        "homeAdjustment": -1.388,
+        "homeAdjustment": -1.347,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.777,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.942,
+        "homeBoostPoints": 0.819,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.986,
         "homeGames": 28,
         "roadGames": 32,
         "effectiveHomeGames": 17.24,
@@ -552108,11 +553553,11 @@
       {
         "id": 2439,
         "name": "UNLV",
-        "homeAdjustment": -0.829,
+        "homeAdjustment": -0.827,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.336,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.501,
+        "homeBoostPoints": 1.339,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.505,
         "homeGames": 31,
         "roadGames": 30,
         "effectiveHomeGames": 18.73,
@@ -552121,11 +553566,11 @@
       {
         "id": 30,
         "name": "USC",
-        "homeAdjustment": 2.171,
+        "homeAdjustment": 2.19,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.337,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.502,
+        "homeBoostPoints": 4.356,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.522,
         "homeGames": 34,
         "roadGames": 25,
         "effectiveHomeGames": 20.79,
@@ -552134,11 +553579,11 @@
       {
         "id": 2630,
         "name": "UT Martin",
-        "homeAdjustment": -0.85,
+        "homeAdjustment": -0.858,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.315,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.481,
+        "homeBoostPoints": 1.308,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.474,
         "homeGames": 26,
         "roadGames": 34,
         "effectiveHomeGames": 15.82,
@@ -552147,11 +553592,11 @@
       {
         "id": 292,
         "name": "UT Rio Grande Valley",
-        "homeAdjustment": 0.722,
+        "homeAdjustment": 0.724,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.887,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.053,
+        "homeBoostPoints": 2.891,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.057,
         "homeGames": 8,
         "roadGames": 12,
         "effectiveHomeGames": 7,
@@ -552160,11 +553605,11 @@
       {
         "id": 254,
         "name": "Utah",
-        "homeAdjustment": 0.244,
+        "homeAdjustment": 0.247,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.41,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.575,
+        "homeBoostPoints": 2.414,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.58,
         "homeGames": 32,
         "roadGames": 28,
         "effectiveHomeGames": 19.73,
@@ -552173,11 +553618,11 @@
       {
         "id": 328,
         "name": "Utah State",
-        "homeAdjustment": 2.421,
+        "homeAdjustment": 2.425,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.586,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.752,
+        "homeBoostPoints": 4.591,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.757,
         "homeGames": 30,
         "roadGames": 30,
         "effectiveHomeGames": 18.3,
@@ -552186,11 +553631,11 @@
       {
         "id": 3101,
         "name": "Utah Tech",
-        "homeAdjustment": -0.091,
+        "homeAdjustment": -0.095,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.075,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.24,
+        "homeBoostPoints": 2.071,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.237,
         "homeGames": 25,
         "roadGames": 32,
         "effectiveHomeGames": 15.83,
@@ -552199,11 +553644,11 @@
       {
         "id": 2638,
         "name": "UTEP",
-        "homeAdjustment": -0.499,
+        "homeAdjustment": -0.493,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.666,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.832,
+        "homeBoostPoints": 1.673,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.839,
         "homeGames": 29,
         "roadGames": 30,
         "effectiveHomeGames": 17.74,
@@ -552212,11 +553657,11 @@
       {
         "id": 2636,
         "name": "UTSA",
-        "homeAdjustment": 4.443,
+        "homeAdjustment": 4.44,
         "roadAdjustment": 0,
-        "homeBoostPoints": 6.608,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 8.774,
+        "homeBoostPoints": 6.606,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 8.773,
         "homeGames": 33,
         "roadGames": 30,
         "effectiveHomeGames": 20.18,
@@ -552225,11 +553670,11 @@
       {
         "id": 2674,
         "name": "Valparaiso",
-        "homeAdjustment": -0.388,
+        "homeAdjustment": -0.39,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.778,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.943,
+        "homeBoostPoints": 1.776,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.942,
         "homeGames": 20,
         "roadGames": 29,
         "effectiveHomeGames": 12.2,
@@ -552238,10 +553683,10 @@
       {
         "id": 238,
         "name": "Vanderbilt",
-        "homeAdjustment": -1.379,
+        "homeAdjustment": -1.38,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.787,
-        "roadBoostPoints": -2.165,
+        "homeBoostPoints": 0.786,
+        "roadBoostPoints": -2.166,
         "homeFieldPoints": 2.952,
         "homeGames": 33,
         "roadGames": 27,
@@ -552251,11 +553696,11 @@
       {
         "id": 222,
         "name": "Villanova",
-        "homeAdjustment": -0.484,
+        "homeAdjustment": -0.48,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.682,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.847,
+        "homeBoostPoints": 1.686,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.852,
         "homeGames": 32,
         "roadGames": 33,
         "effectiveHomeGames": 20.05,
@@ -552264,11 +553709,11 @@
       {
         "id": 258,
         "name": "Virginia",
-        "homeAdjustment": 1.276,
+        "homeAdjustment": 1.154,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.441,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.607,
+        "homeBoostPoints": 3.32,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.486,
         "homeGames": 32,
         "roadGames": 24,
         "effectiveHomeGames": 20.05,
@@ -552277,11 +553722,11 @@
       {
         "id": 259,
         "name": "Virginia Tech",
-        "homeAdjustment": -0.688,
+        "homeAdjustment": -0.676,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.477,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.643,
+        "homeBoostPoints": 1.49,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.656,
         "homeGames": 30,
         "roadGames": 28,
         "effectiveHomeGames": 18.74,
@@ -552290,11 +553735,11 @@
       {
         "id": 2678,
         "name": "VMI",
-        "homeAdjustment": -0.87,
+        "homeAdjustment": -0.881,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.295,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.46,
+        "homeBoostPoints": 1.285,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.451,
         "homeGames": 26,
         "roadGames": 31,
         "effectiveHomeGames": 15.38,
@@ -552303,11 +553748,11 @@
       {
         "id": 2681,
         "name": "Wagner",
-        "homeAdjustment": 0.03,
+        "homeAdjustment": 0.013,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.195,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.361,
+        "homeBoostPoints": 2.179,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.345,
         "homeGames": 22,
         "roadGames": 32,
         "effectiveHomeGames": 13.7,
@@ -552316,11 +553761,11 @@
       {
         "id": 154,
         "name": "Wake Forest",
-        "homeAdjustment": -2.003,
+        "homeAdjustment": -2.01,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.162,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.328,
+        "homeBoostPoints": 0.156,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.322,
         "homeGames": 33,
         "roadGames": 27,
         "effectiveHomeGames": 19.93,
@@ -552329,11 +553774,11 @@
       {
         "id": 264,
         "name": "Washington",
-        "homeAdjustment": -1.419,
+        "homeAdjustment": -1.465,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.747,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.912,
+        "homeBoostPoints": 0.701,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.867,
         "homeGames": 34,
         "roadGames": 25,
         "effectiveHomeGames": 20.79,
@@ -552342,11 +553787,11 @@
       {
         "id": 265,
         "name": "Washington State",
-        "homeAdjustment": 2.392,
+        "homeAdjustment": 2.394,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.557,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.723,
+        "homeBoostPoints": 4.56,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.726,
         "homeGames": 31,
         "roadGames": 28,
         "effectiveHomeGames": 18.62,
@@ -552355,11 +553800,11 @@
       {
         "id": 2692,
         "name": "Weber State",
-        "homeAdjustment": 0.259,
+        "homeAdjustment": 0.256,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.425,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.59,
+        "homeBoostPoints": 2.422,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.588,
         "homeGames": 27,
         "roadGames": 33,
         "effectiveHomeGames": 17.15,
@@ -552368,11 +553813,11 @@
       {
         "id": 110242,
         "name": "West Florida",
-        "homeAdjustment": -0.817,
+        "homeAdjustment": -0.811,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.348,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.513,
+        "homeBoostPoints": 1.355,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.521,
         "homeGames": 3,
         "roadGames": 6,
         "effectiveHomeGames": 3,
@@ -552381,11 +553826,11 @@
       {
         "id": 2698,
         "name": "West Georgia",
-        "homeAdjustment": -0.086,
+        "homeAdjustment": -0.091,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.08,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.245,
+        "homeBoostPoints": 2.075,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.242,
         "homeGames": 14,
         "roadGames": 17,
         "effectiveHomeGames": 11,
@@ -552394,11 +553839,11 @@
       {
         "id": 277,
         "name": "West Virginia",
-        "homeAdjustment": -1.981,
+        "homeAdjustment": -1.957,
         "roadAdjustment": 0,
-        "homeBoostPoints": 0.184,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 2.35,
+        "homeBoostPoints": 0.209,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 2.375,
         "homeGames": 32,
         "roadGames": 27,
         "effectiveHomeGames": 19.87,
@@ -552409,9 +553854,9 @@
         "name": "Western Carolina",
         "homeAdjustment": 1.193,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.359,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.524,
+        "homeBoostPoints": 3.36,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.526,
         "homeGames": 27,
         "roadGames": 30,
         "effectiveHomeGames": 17,
@@ -552420,11 +553865,11 @@
       {
         "id": 2710,
         "name": "Western Illinois",
-        "homeAdjustment": -0.78,
+        "homeAdjustment": -0.769,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.385,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.551,
+        "homeBoostPoints": 1.397,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.564,
         "homeGames": 24,
         "roadGames": 33,
         "effectiveHomeGames": 14.69,
@@ -552433,11 +553878,11 @@
       {
         "id": 98,
         "name": "Western Kentucky",
-        "homeAdjustment": 0.956,
+        "homeAdjustment": 0.96,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.121,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.286,
+        "homeBoostPoints": 3.126,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.293,
         "homeGames": 29,
         "roadGames": 33,
         "effectiveHomeGames": 17.3,
@@ -552446,11 +553891,11 @@
       {
         "id": 2711,
         "name": "Western Michigan",
-        "homeAdjustment": 0.74,
+        "homeAdjustment": 0.763,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.905,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.071,
+        "homeBoostPoints": 2.929,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.095,
         "homeGames": 28,
         "roadGames": 32,
         "effectiveHomeGames": 17.32,
@@ -552459,11 +553904,11 @@
       {
         "id": 2729,
         "name": "William & Mary",
-        "homeAdjustment": -0.643,
+        "homeAdjustment": -0.637,
         "roadAdjustment": 0,
-        "homeBoostPoints": 1.522,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 3.688,
+        "homeBoostPoints": 1.529,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 3.696,
         "homeGames": 29,
         "roadGames": 31,
         "effectiveHomeGames": 17.88,
@@ -552472,11 +553917,11 @@
       {
         "id": 275,
         "name": "Wisconsin",
-        "homeAdjustment": 2.034,
+        "homeAdjustment": 1.986,
         "roadAdjustment": 0,
-        "homeBoostPoints": 4.199,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 6.365,
+        "homeBoostPoints": 4.152,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 6.319,
         "homeGames": 34,
         "roadGames": 24,
         "effectiveHomeGames": 20.36,
@@ -552485,11 +553930,11 @@
       {
         "id": 2747,
         "name": "Wofford",
-        "homeAdjustment": 0.399,
+        "homeAdjustment": 0.4,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.565,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.73,
+        "homeBoostPoints": 2.566,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.732,
         "homeGames": 26,
         "roadGames": 32,
         "effectiveHomeGames": 16,
@@ -552498,11 +553943,11 @@
       {
         "id": 2751,
         "name": "Wyoming",
-        "homeAdjustment": 2.969,
+        "homeAdjustment": 2.999,
         "roadAdjustment": 0,
-        "homeBoostPoints": 5.134,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 7.3,
+        "homeBoostPoints": 5.165,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 7.331,
         "homeGames": 31,
         "roadGames": 29,
         "effectiveHomeGames": 18.73,
@@ -552511,11 +553956,11 @@
       {
         "id": 43,
         "name": "Yale",
-        "homeAdjustment": 0.327,
+        "homeAdjustment": 0.332,
         "roadAdjustment": 0,
-        "homeBoostPoints": 2.492,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 4.657,
+        "homeBoostPoints": 2.498,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 4.664,
         "homeGames": 28,
         "roadGames": 23,
         "effectiveHomeGames": 16.85,
@@ -552524,11 +553969,11 @@
       {
         "id": 2754,
         "name": "Youngstown State",
-        "homeAdjustment": 1.021,
+        "homeAdjustment": 1.013,
         "roadAdjustment": 0,
-        "homeBoostPoints": 3.186,
-        "roadBoostPoints": -2.165,
-        "homeFieldPoints": 5.352,
+        "homeBoostPoints": 3.179,
+        "roadBoostPoints": -2.166,
+        "homeFieldPoints": 5.345,
         "homeGames": 33,
         "roadGames": 29,
         "effectiveHomeGames": 20.48,
@@ -552541,16 +553986,16 @@
       "iterations": 86,
       "maxIterations": 5000,
       "tolerance": 0.000001,
-      "maxParameterChange": 6.8e-7,
-      "maxScaledGradient": 3.345e-7,
+      "maxParameterChange": 7.2e-7,
+      "maxScaledGradient": 3.338e-7,
       "gradientTolerance": 0.000009999999999999999,
-      "objective": 563311.609154,
+      "objective": 564454.647218,
       "relaxation": 1.8,
       "strengthPriorGames": 0.001
     },
     "replacedLegacyEstimate": {
       "method": "five-season opponent-adjusted home and road effects with partial pooling",
-      "leaguePoints": -25318.736,
+      "leaguePoints": -25433.785,
       "fitStatus": null,
       "fallbackReason": null
     }
