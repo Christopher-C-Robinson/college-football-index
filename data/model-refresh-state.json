@@ -16315,6 +16315,55 @@
       "lastPublishedAt": "2026-12-27T04:29:16.563Z",
       "snapshotGeneratedAt": "2026-12-27T04:27:48.015Z",
       "inputFingerprint": "470f487eb80b73f1cdf515ccaf8d3e0746b4f9d51b8b84ee32b8c3bbcee6d0bd"
+    },
+    "2026:2026-12-28": {
+      "readinessAttempts": 0,
+      "statsAttempts": 0,
+      "nextReadinessAt": null,
+      "nextStatsAt": null,
+      "firstAllFinalSeenAt": null,
+      "publishedAt": null,
+      "baseline": false,
+      "season": 2026,
+      "date": "2026-12-28",
+      "expectedGames": [
+        {
+          "id": 401874423,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-28T19:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Virginia Tech",
+          "awayTeam": "Army",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        },
+        {
+          "id": 401915453,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-28T22:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Arizona",
+          "awayTeam": "Duke",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        }
+      ],
+      "movedGameIds": [],
+      "missingGameIds": [],
+      "scheduleChanged": false,
+      "missingRequiredBoxIds": []
     }
   },
   "pendingPublication": null,
