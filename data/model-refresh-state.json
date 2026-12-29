@@ -16317,9 +16317,9 @@
       "inputFingerprint": "470f487eb80b73f1cdf515ccaf8d3e0746b4f9d51b8b84ee32b8c3bbcee6d0bd"
     },
     "2026:2026-12-28": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-29T02:29:43.112Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-29T01:38:25.297Z",
       "publishedAt": null,
@@ -16339,9 +16339,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 18,
+          "awayPoints": 34
         },
         {
           "id": 401915453,
@@ -16355,28 +16355,80 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 24,
+          "awayPoints": 14
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-29T01:59:43.112Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-29T01:59:43.112Z",
+    "inputFingerprint": "f497c6edb47801d3e0352a9030e604f43ad51a3b5879fa932a8eb9be6e212e8b",
+    "dayKeys": [
+      "2026:2026-12-28"
+    ],
+    "dayKinds": {
+      "2026:2026-12-28": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-29T01:59:43.112Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-27T04:27:48.015Z",
+  "confirmedScheduleOverrides": {
+    "401874423": {
+      "game": {
+        "id": 401874423,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-28T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Virginia Tech",
+        "awayTeam": "Army",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 18,
+        "awayPoints": 34
+      },
+      "checkedAt": "2026-12-29T01:59:43.112Z"
+    },
+    "401915453": {
+      "game": {
+        "id": 401915453,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-28T22:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Arizona",
+        "awayTeam": "Duke",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 24,
+        "awayPoints": 14
+      },
+      "checkedAt": "2026-12-29T01:59:43.112Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-29T01:59:43.112Z",
   "quota": {
-    "checkedAt": "2026-12-27T04:27:48.015Z",
-    "remainingCalls": 937,
-    "reserve": 56
+    "checkedAt": "2026-12-29T01:59:43.112Z",
+    "remainingCalls": 932,
+    "reserve": 50
   }
 }
