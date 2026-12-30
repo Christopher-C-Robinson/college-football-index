@@ -16370,9 +16370,9 @@
       "inputFingerprint": "f497c6edb47801d3e0352a9030e604f43ad51a3b5879fa932a8eb9be6e212e8b"
     },
     "2026:2026-12-29": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-30T06:52:19.506Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-30T05:40:34.048Z",
       "publishedAt": null,
@@ -16392,9 +16392,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 35,
+          "awayPoints": 27
         },
         {
           "id": 401874425,
@@ -16408,9 +16408,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 21,
+          "awayPoints": 44
         },
         {
           "id": 401874426,
@@ -16421,6 +16421,73 @@
           "startTimeTBD": false,
           "homeTeam": "Oregon",
           "awayTeam": "Houston",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": true,
+          "homePoints": 38,
+          "awayPoints": 16
+        }
+      ],
+      "movedGameIds": [],
+      "missingGameIds": [],
+      "scheduleChanged": false,
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-30T06:22:19.506Z",
+      "stagedMissingRequiredBoxIds": []
+    },
+    "2026:2026-12-30": {
+      "readinessAttempts": 0,
+      "statsAttempts": 0,
+      "nextReadinessAt": null,
+      "nextStatsAt": null,
+      "firstAllFinalSeenAt": null,
+      "publishedAt": null,
+      "baseline": false,
+      "season": 2026,
+      "date": "2026-12-30",
+      "expectedGames": [
+        {
+          "id": 401874427,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-30T16:30:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Auburn",
+          "awayTeam": "Louisville",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        },
+        {
+          "id": 401874428,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-30T20:00:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Kentucky",
+          "awayTeam": "Penn State",
+          "homeClassification": "fbs",
+          "awayClassification": "fbs",
+          "neutralSite": true,
+          "completed": false,
+          "homePoints": null,
+          "awayPoints": null
+        },
+        {
+          "id": 401874299,
+          "season": 2026,
+          "seasonType": "postseason",
+          "week": 1,
+          "startDate": "2026-12-31T00:30:00.000Z",
+          "startTimeTBD": false,
+          "homeTeam": "Utah",
+          "awayTeam": "Miami",
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
@@ -16435,17 +16502,86 @@
       "missingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-30T06:22:19.506Z",
+    "inputFingerprint": "6eeb131691a9a967a0006aa398c3e62f2c181fc3858b8e272d807b828307db24",
+    "dayKeys": [
+      "2026:2026-12-29"
+    ],
+    "dayKinds": {
+      "2026:2026-12-29": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-30T06:22:19.506Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-29T01:59:43.112Z",
+  "confirmedScheduleOverrides": {
+    "401874424": {
+      "game": {
+        "id": 401874424,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-29T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "South Carolina",
+        "awayTeam": "East Carolina",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 35,
+        "awayPoints": 27
+      },
+      "checkedAt": "2026-12-30T06:22:19.506Z"
+    },
+    "401874425": {
+      "game": {
+        "id": 401874425,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-29T22:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Clemson",
+        "awayTeam": "Oklahoma State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 21,
+        "awayPoints": 44
+      },
+      "checkedAt": "2026-12-30T06:22:19.506Z"
+    },
+    "401874426": {
+      "game": {
+        "id": 401874426,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-30T02:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Oregon",
+        "awayTeam": "Houston",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 38,
+        "awayPoints": 16
+      },
+      "checkedAt": "2026-12-30T06:22:19.506Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-30T06:22:19.506Z",
   "quota": {
-    "checkedAt": "2026-12-29T01:59:43.112Z",
-    "remainingCalls": 932,
+    "checkedAt": "2026-12-30T06:22:19.506Z",
+    "remainingCalls": 928,
     "reserve": 50
   }
 }
