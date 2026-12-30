@@ -16510,65 +16510,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401874424": {
-      "game": {
-        "id": 401874424,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-29T19:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "South Carolina",
-        "awayTeam": "East Carolina",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 35,
-        "awayPoints": 27
-      },
-      "checkedAt": "2026-12-30T06:22:19.506Z"
-    },
-    "401874425": {
-      "game": {
-        "id": 401874425,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-29T22:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Clemson",
-        "awayTeam": "Oklahoma State",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 21,
-        "awayPoints": 44
-      },
-      "checkedAt": "2026-12-30T06:22:19.506Z"
-    },
-    "401874426": {
-      "game": {
-        "id": 401874426,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-30T02:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Oregon",
-        "awayTeam": "Houston",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 38,
-        "awayPoints": 16
-      },
-      "checkedAt": "2026-12-30T06:22:19.506Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-30T06:22:19.506Z",
   "quota": {
     "checkedAt": "2026-12-30T06:22:19.506Z",
