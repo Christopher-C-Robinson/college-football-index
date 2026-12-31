@@ -16439,9 +16439,9 @@
       "inputFingerprint": "6eeb131691a9a967a0006aa398c3e62f2c181fc3858b8e272d807b828307db24"
     },
     "2026:2026-12-30": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2026-12-31T05:10:35.870Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2026-12-31T04:16:52.330Z",
       "publishedAt": null,
@@ -16461,9 +16461,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 61,
+          "awayPoints": 17
         },
         {
           "id": 401874428,
@@ -16477,9 +16477,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 20,
+          "awayPoints": 27
         },
         {
           "id": 401874299,
@@ -16493,28 +16493,99 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 35,
+          "awayPoints": 18
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2026-12-31T04:40:35.870Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2026-12-31T04:40:35.870Z",
+    "inputFingerprint": "0e44f10c36465d3c45424f73688246288baa9ee6d1a8c6edbeff2ee4c2be3374",
+    "dayKeys": [
+      "2026:2026-12-30"
+    ],
+    "dayKinds": {
+      "2026:2026-12-30": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2026-12-31T04:40:35.870Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-30T06:22:19.506Z",
+  "confirmedScheduleOverrides": {
+    "401874299": {
+      "game": {
+        "id": 401874299,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-31T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Utah",
+        "awayTeam": "Miami",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 35,
+        "awayPoints": 18
+      },
+      "checkedAt": "2026-12-31T04:40:35.870Z"
+    },
+    "401874427": {
+      "game": {
+        "id": 401874427,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-30T16:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Auburn",
+        "awayTeam": "Louisville",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 61,
+        "awayPoints": 17
+      },
+      "checkedAt": "2026-12-31T04:40:35.870Z"
+    },
+    "401874428": {
+      "game": {
+        "id": 401874428,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-30T20:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Kentucky",
+        "awayTeam": "Penn State",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 20,
+        "awayPoints": 27
+      },
+      "checkedAt": "2026-12-31T04:40:35.870Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2026-12-31T04:40:35.870Z",
   "quota": {
-    "checkedAt": "2026-12-30T06:22:19.506Z",
-    "remainingCalls": 928,
+    "checkedAt": "2026-12-31T04:40:35.870Z",
+    "remainingCalls": 924,
     "reserve": 50
   }
 }
