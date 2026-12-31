@@ -16514,65 +16514,7 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {
-    "401874299": {
-      "game": {
-        "id": 401874299,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-31T00:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Utah",
-        "awayTeam": "Miami",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 35,
-        "awayPoints": 18
-      },
-      "checkedAt": "2026-12-31T04:40:35.870Z"
-    },
-    "401874427": {
-      "game": {
-        "id": 401874427,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-30T16:30:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Auburn",
-        "awayTeam": "Louisville",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 61,
-        "awayPoints": 17
-      },
-      "checkedAt": "2026-12-31T04:40:35.870Z"
-    },
-    "401874428": {
-      "game": {
-        "id": 401874428,
-        "season": 2026,
-        "seasonType": "postseason",
-        "week": 1,
-        "startDate": "2026-12-30T20:00:00.000Z",
-        "startTimeTBD": false,
-        "homeTeam": "Kentucky",
-        "awayTeam": "Penn State",
-        "homeClassification": "fbs",
-        "awayClassification": "fbs",
-        "neutralSite": true,
-        "completed": true,
-        "homePoints": 20,
-        "awayPoints": 27
-      },
-      "checkedAt": "2026-12-31T04:40:35.870Z"
-    }
-  },
+  "confirmedScheduleOverrides": {},
   "lastScheduleConfirmationAt": "2026-12-31T04:40:35.870Z",
   "quota": {
     "checkedAt": "2026-12-31T04:40:35.870Z",
