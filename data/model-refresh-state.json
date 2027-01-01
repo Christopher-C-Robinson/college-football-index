@@ -16508,9 +16508,9 @@
       "inputFingerprint": "0e44f10c36465d3c45424f73688246288baa9ee6d1a8c6edbeff2ee4c2be3374"
     },
     "2026:2026-12-31": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2027-01-01T05:10:33.985Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2027-01-01T04:16:27.627Z",
       "publishedAt": null,
@@ -16530,9 +16530,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 22,
+          "awayPoints": 18
         },
         {
           "id": 401874396,
@@ -16546,9 +16546,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 30,
+          "awayPoints": 0
         },
         {
           "id": 401874430,
@@ -16562,9 +16562,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 35,
+          "awayPoints": 24
         },
         {
           "id": 401874431,
@@ -16578,28 +16578,118 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 31,
+          "awayPoints": 28
         }
       ],
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2027-01-01T04:40:33.985Z",
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2027-01-01T04:40:33.985Z",
+    "inputFingerprint": "740235ccf0943eff0bd80581282cf486c9d85caf376db23f62da877f44d76901",
+    "dayKeys": [
+      "2026:2026-12-31"
+    ],
+    "dayKinds": {
+      "2026:2026-12-31": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2027-01-01T04:40:33.985Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2026-12-31T04:40:35.870Z",
+  "confirmedScheduleOverrides": {
+    "401874396": {
+      "game": {
+        "id": 401874396,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-31T19:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "UCLA",
+        "awayTeam": "SMU",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 30,
+        "awayPoints": 0
+      },
+      "checkedAt": "2027-01-01T04:40:33.985Z"
+    },
+    "401874429": {
+      "game": {
+        "id": 401874429,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-31T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Nebraska",
+        "awayTeam": "Florida",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 22,
+        "awayPoints": 18
+      },
+      "checkedAt": "2027-01-01T04:40:33.985Z"
+    },
+    "401874430": {
+      "game": {
+        "id": 401874430,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2026-12-31T20:45:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Ole Miss",
+        "awayTeam": "USC",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 35,
+        "awayPoints": 24
+      },
+      "checkedAt": "2027-01-01T04:40:33.985Z"
+    },
+    "401874431": {
+      "game": {
+        "id": 401874431,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-01T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Missouri",
+        "awayTeam": "Baylor",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 31,
+        "awayPoints": 28
+      },
+      "checkedAt": "2027-01-01T04:40:33.985Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2027-01-01T04:40:33.985Z",
   "quota": {
-    "checkedAt": "2026-12-31T04:40:35.870Z",
-    "remainingCalls": 924,
+    "checkedAt": "2027-01-01T04:40:33.985Z",
+    "remainingCalls": 996,
     "reserve": 50
   }
 }
