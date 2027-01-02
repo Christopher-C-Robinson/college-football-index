@@ -16597,7 +16597,7 @@
       "statsAttempts": 0,
       "nextReadinessAt": null,
       "nextStatsAt": null,
-      "firstAllFinalSeenAt": null,
+      "firstAllFinalSeenAt": "2027-01-02T04:55:41.694Z",
       "publishedAt": null,
       "baseline": false,
       "season": 2026,
@@ -16615,9 +16615,9 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 34,
+          "awayPoints": 21
         },
         {
           "id": 401874342,
@@ -16631,31 +16631,22 @@
           "homeClassification": "fbs",
           "awayClassification": "fbs",
           "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
-        },
-        {
-          "id": 401874321,
-          "season": 2026,
-          "seasonType": "postseason",
-          "week": 1,
-          "startDate": "2027-01-02T01:00:00.000Z",
-          "startTimeTBD": false,
-          "homeTeam": "Wake Forest",
-          "awayTeam": "Texas",
-          "homeClassification": "fbs",
-          "awayClassification": "fbs",
-          "neutralSite": true,
-          "completed": false,
-          "homePoints": null,
-          "awayPoints": null
+          "completed": true,
+          "homePoints": 31,
+          "awayPoints": 15
         }
       ],
-      "movedGameIds": [],
+      "movedGameIds": [
+        "401874321"
+      ],
       "missingGameIds": [],
-      "scheduleChanged": false,
-      "missingRequiredBoxIds": []
+      "scheduleChanged": true,
+      "missingRequiredBoxIds": [
+        "401874320",
+        "401874342"
+      ],
+      "lastReadinessAttemptAt": "2027-01-02T04:55:41.694Z",
+      "completedWithoutGamesAt": null
     }
   },
   "pendingPublication": null,
@@ -16664,11 +16655,107 @@
   },
   "activeSeason": 2026,
   "confirmedMissingGameIds": [],
-  "confirmedScheduleOverrides": {},
-  "lastScheduleConfirmationAt": "2027-01-01T04:40:33.985Z",
+  "confirmedScheduleOverrides": {
+    "401874301": {
+      "game": {
+        "id": 401874301,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-16T00:30:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Utah",
+        "awayTeam": "Notre Dame",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2027-01-02T04:55:41.694Z"
+    },
+    "401874320": {
+      "game": {
+        "id": 401874320,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-01T17:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Notre Dame",
+        "awayTeam": "Iowa",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 34,
+        "awayPoints": 21
+      },
+      "checkedAt": "2027-01-02T04:55:41.694Z"
+    },
+    "401874321": {
+      "game": {
+        "id": 401874321,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-02T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Wake Forest",
+        "awayTeam": "Texas",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2027-01-02T04:55:41.694Z"
+    },
+    "401874342": {
+      "game": {
+        "id": 401874342,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-01T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Georgia",
+        "awayTeam": "BYU",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": true,
+        "homePoints": 31,
+        "awayPoints": 15
+      },
+      "checkedAt": "2027-01-02T04:55:41.694Z"
+    },
+    "401874433": {
+      "game": {
+        "id": 401874433,
+        "season": 2026,
+        "seasonType": "postseason",
+        "week": 1,
+        "startDate": "2027-01-02T21:00:00.000Z",
+        "startTimeTBD": false,
+        "homeTeam": "Louisiana Tech",
+        "awayTeam": "Memphis",
+        "homeClassification": "fbs",
+        "awayClassification": "fbs",
+        "neutralSite": true,
+        "completed": false,
+        "homePoints": null,
+        "awayPoints": null
+      },
+      "checkedAt": "2027-01-02T04:55:41.694Z"
+    }
+  },
+  "lastScheduleConfirmationAt": "2027-01-02T04:55:41.694Z",
   "quota": {
-    "checkedAt": "2027-01-01T04:40:33.985Z",
-    "remainingCalls": 996,
+    "checkedAt": "2027-01-02T04:55:41.694Z",
+    "remainingCalls": 994,
     "reserve": 50
   }
 }
