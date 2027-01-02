@@ -16598,7 +16598,7 @@
       "nextReadinessAt": "2027-01-02T05:55:55.215Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2027-01-02T04:55:41.694Z",
-      "publishedAt": null,
+      "publishedAt": "2027-01-02T05:27:22.339Z",
       "baseline": false,
       "season": 2026,
       "date": "2027-01-01",
@@ -16642,21 +16642,12 @@
       "missingRequiredBoxIds": [],
       "lastReadinessAttemptAt": "2027-01-02T05:25:55.215Z",
       "completedWithoutGamesAt": null,
-      "stagedMissingRequiredBoxIds": []
+      "lastPublishedAt": "2027-01-02T05:27:22.339Z",
+      "snapshotGeneratedAt": "2027-01-02T05:25:55.215Z",
+      "inputFingerprint": "44b1a6b7565a41f5aab0098925f7cd3b37bcb66b1ec3b7b7e194493725e56912"
     }
   },
-  "pendingPublication": {
-    "snapshotGeneratedAt": "2027-01-02T05:25:55.215Z",
-    "inputFingerprint": "44b1a6b7565a41f5aab0098925f7cd3b37bcb66b1ec3b7b7e194493725e56912",
-    "dayKeys": [
-      "2026:2027-01-01"
-    ],
-    "dayKinds": {
-      "2026:2027-01-01": "refresh"
-    },
-    "kind": "refresh",
-    "stagedAt": "2027-01-02T05:25:55.215Z"
-  },
+  "pendingPublication": null,
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
