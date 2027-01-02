@@ -16593,9 +16593,9 @@
       "inputFingerprint": "740235ccf0943eff0bd80581282cf486c9d85caf376db23f62da877f44d76901"
     },
     "2026:2027-01-01": {
-      "readinessAttempts": 0,
+      "readinessAttempts": 1,
       "statsAttempts": 0,
-      "nextReadinessAt": null,
+      "nextReadinessAt": "2027-01-02T05:55:55.215Z",
       "nextStatsAt": null,
       "firstAllFinalSeenAt": "2027-01-02T04:55:41.694Z",
       "publishedAt": null,
@@ -16639,15 +16639,24 @@
       "movedGameIds": [],
       "missingGameIds": [],
       "scheduleChanged": false,
-      "missingRequiredBoxIds": [
-        "401874320",
-        "401874342"
-      ],
-      "lastReadinessAttemptAt": "2027-01-02T04:55:41.694Z",
-      "completedWithoutGamesAt": null
+      "missingRequiredBoxIds": [],
+      "lastReadinessAttemptAt": "2027-01-02T05:25:55.215Z",
+      "completedWithoutGamesAt": null,
+      "stagedMissingRequiredBoxIds": []
     }
   },
-  "pendingPublication": null,
+  "pendingPublication": {
+    "snapshotGeneratedAt": "2027-01-02T05:25:55.215Z",
+    "inputFingerprint": "44b1a6b7565a41f5aab0098925f7cd3b37bcb66b1ec3b7b7e194493725e56912",
+    "dayKeys": [
+      "2026:2027-01-01"
+    ],
+    "dayKinds": {
+      "2026:2027-01-01": "refresh"
+    },
+    "kind": "refresh",
+    "stagedAt": "2027-01-02T05:25:55.215Z"
+  },
   "bootstrapDates": {
     "2026": "2026-10-10"
   },
@@ -16671,7 +16680,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2027-01-02T04:55:41.694Z"
+      "checkedAt": "2027-01-02T05:25:55.215Z"
     },
     "401874320": {
       "game": {
@@ -16690,7 +16699,7 @@
         "homePoints": 34,
         "awayPoints": 21
       },
-      "checkedAt": "2027-01-02T04:55:41.694Z"
+      "checkedAt": "2027-01-02T05:25:55.215Z"
     },
     "401874321": {
       "game": {
@@ -16709,7 +16718,7 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2027-01-02T04:55:41.694Z"
+      "checkedAt": "2027-01-02T05:25:55.215Z"
     },
     "401874342": {
       "game": {
@@ -16728,7 +16737,7 @@
         "homePoints": 31,
         "awayPoints": 15
       },
-      "checkedAt": "2027-01-02T04:55:41.694Z"
+      "checkedAt": "2027-01-02T05:25:55.215Z"
     },
     "401874433": {
       "game": {
@@ -16747,13 +16756,13 @@
         "homePoints": null,
         "awayPoints": null
       },
-      "checkedAt": "2027-01-02T04:55:41.694Z"
+      "checkedAt": "2027-01-02T05:25:55.215Z"
     }
   },
-  "lastScheduleConfirmationAt": "2027-01-02T04:55:41.694Z",
+  "lastScheduleConfirmationAt": "2027-01-02T05:25:55.215Z",
   "quota": {
-    "checkedAt": "2027-01-02T04:55:41.694Z",
-    "remainingCalls": 994,
+    "checkedAt": "2027-01-02T05:25:55.215Z",
+    "remainingCalls": 990,
     "reserve": 50
   }
 }
