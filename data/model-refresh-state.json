@@ -16636,11 +16636,9 @@
           "awayPoints": 15
         }
       ],
-      "movedGameIds": [
-        "401874321"
-      ],
+      "movedGameIds": [],
       "missingGameIds": [],
-      "scheduleChanged": true,
+      "scheduleChanged": false,
       "missingRequiredBoxIds": [
         "401874320",
         "401874342"
